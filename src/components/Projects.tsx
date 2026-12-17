@@ -4,17 +4,39 @@ import { Check, Search, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { groupLabel, groupOrder, library, type GroupId, type Project } from "@/lib/data";
+import { askToBuy, flagships, groupLabel, groupOrder, library, type GroupId, type Kind, type Project } from "@/lib/data";
 import { useMounted } from "@/hooks/useMounted";
-import { Chips, Cover, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { Chips, Cover, DownloadsChip, ForSaleTag, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Reveal, SectionHeading } from "./Reveal";
 
-const GROUP_BLURB: Record<GroupId, string> = {
-  apps: "Utilities, wellness, finance and ambient apps with public Google Play listings.",
-  games: "Phone and living-room games, plus an ambient TV display.",
-  ai: "Machine-learning, retrieval, NLP and analytics builds — most are portfolio demos on fictional data.",
-  biz: "Marketplace, ticketing, logistics and developer-platform builds.",
-  web: "Company websites with live product registries and private admin consoles.",
+const SECTIONS: Record<Kind, { id: string; index: string; eyebrow: string; noun: string; title: (n: number) => string; blurb: string; groups: Partial<Record<GroupId, string>> }> = {
+  product: {
+    id: "products",
+    index: "05",
+    eyebrow: "Products",
+    noun: "products",
+    title: (n) => `${n} more products of our own.`,
+    blurb: "Our own apps and games: the ones in the stores, with Google Play download counts for the 5K+ ones, and the ones coming soon.",
+    groups: {
+      apps: "Utilities, wellness, finance, learning and ambient apps.",
+      games: "Phone and living-room games, plus sound and horror fun.",
+    },
+  },
+  service: {
+    id: "client-work",
+    index: "07",
+    eyebrow: "Services",
+    noun: "services",
+    title: (n) => `${n} more pieces of work for others.`,
+    blurb: "Work we build for others: client projects, websites, and data, AI and business builds. Links are attached where they exist.",
+    groups: {
+      apps: "Mobile and TV apps.",
+      games: "Games and ambient TV displays.",
+      ai: "Machine-learning, retrieval, NLP and analytics builds.",
+      biz: "Marketplace, ticketing, logistics, reporting and developer-platform work.",
+      web: "Websites, web apps and the work around them.",
+    },
+  },
 };
 
 type Filter = "all" | GroupId;
@@ -25,6 +47,8 @@ function Card({ p, onOpen }: { p: Project; onOpen: (p: Project) => void }) {
       <button onClick={() => onOpen(p)} aria-label={`${p.name}: view details`} className="relative block text-left focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-neon">
         <Cover p={p} sizes="(min-width:1280px) 400px, (min-width:768px) 33vw, 100vw" />
         <StatusBadge status={p.status} className="absolute bottom-3 left-3 !bg-void/75" />
+        <DownloadsChip value={p.downloads} className="absolute bottom-3 right-3 !bg-void/75" />
+        {p.forSale && <ForSaleTag className="absolute left-3 top-3 !bg-void/75 backdrop-blur-md" />}
       </button>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center gap-3">
@@ -80,6 +104,8 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         </div>
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <StatusBadge status={p.status} />
+          <DownloadsChip value={p.downloads} />
+          {p.forSale && <ForSaleTag />}
           <Chips items={p.platforms} tone="platform" />
         </div>
         <p className="mt-5 text-base font-medium text-white/90">{p.tagline}</p>
@@ -103,13 +129,26 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         </ul>
         <h4 className="mt-6 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">Stack</h4>
         <div className="mt-3"><Chips items={p.stack} /></div>
+        {p.forSale && (
+          <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-violet/30 bg-violet/10 p-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h4 className="font-display text-base font-bold text-white">Interested in buying {p.name}?</h4>
+              <p className="mt-1 text-sm leading-relaxed text-white/65">This is a Future Watch product and it is available to acquire, or to license for your own business. Get in touch and we&apos;ll talk it through.</p>
+            </div>
+            <button onClick={() => { close(); setTimeout(() => askToBuy(p.name), 250); }} className="inline-flex shrink-0 items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-void transition hover:bg-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon">
+              Ask about buying
+            </button>
+          </div>
+        )}
         <div className="mt-8"><ProjectLinks p={p} size="lg" /></div>
       </motion.div>
     </motion.div>
   );
 }
 
-export function Projects() {
+export function Projects({ kind }: { kind: Kind }) {
+  const section = SECTIONS[kind];
+  const items = useMemo(() => library.filter((p) => p.kind === kind), [kind]);
   const [filter, setFilter] = useState<Filter>("all");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<Project | null>(null);
@@ -118,27 +157,27 @@ export function Projects() {
   // Lets other sections (e.g. Services) open a project's detail view by id.
   useEffect(() => {
     const onOpen = (e: Event) => {
-      const p = library.find((x) => x.id === (e as CustomEvent<string>).detail);
+      const p = items.find((x) => x.id === (e as CustomEvent<string>).detail);
       if (p) setOpen(p);
     };
     window.addEventListener("open-project", onOpen);
     return () => window.removeEventListener("open-project", onOpen);
-  }, []);
+  }, [items]);
 
   const tabs = useMemo(
-    () => [{ id: "all" as Filter, label: "All", n: library.length }, ...groupOrder.map((g) => ({ id: g as Filter, label: groupLabel[g], n: library.filter((p) => p.group === g).length }))],
-    [],
+    () => [{ id: "all" as Filter, label: "All", n: items.length }, ...groupOrder.map((g) => ({ id: g as Filter, label: groupLabel[g], n: items.filter((p) => p.group === g).length })).filter((t) => t.n > 0)],
+    [items],
   );
 
   const query = q.trim().toLowerCase();
   const matches = useMemo(
     () =>
-      library.filter((p) => {
+      items.filter((p) => {
         if (filter !== "all" && p.group !== filter) return false;
         if (!query) return true;
         return [p.name, p.tagline, p.summary, p.platforms.join(" "), p.stack.join(" "), groupLabel[p.group]].join(" ").toLowerCase().includes(query);
       }),
-    [filter, query],
+    [filter, query, items],
   );
   // Sectioned view for "All" without a search; flat grid otherwise.
   const sectioned = filter === "all" && !query;
@@ -161,20 +200,20 @@ export function Projects() {
   );
 
   return (
-    <section id="projects" className="relative px-5 py-28 md:px-10 md:py-40">
+    <section id={section.id} className="relative px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          index="05"
-          eyebrow="Project library"
-          title={`${library.length} more projects, organised.`}
+          index={section.index}
+          eyebrow={section.eyebrow}
+          title={section.title(items.length)}
           gradientFrom={2}
-          blurb="Published apps, games, AI and data builds, business systems and web platforms. Cards say plainly what each one is — store apps, live sites, or portfolio demos on fictional data."
+          blurb={section.blurb}
         />
 
         {/* plain wrapper (not Reveal) so the toolbar can actually stick while the library scrolls */}
         <div className="contents">
           <div className="sticky top-20 z-30 -mx-2 mb-10 flex flex-col gap-3 rounded-2xl bg-void/80 px-2 py-3 backdrop-blur-xl md:flex-row md:items-center md:justify-between">
-            <div role="group" aria-label="Filter projects by category" className="flex flex-wrap gap-2">
+            <div role="group" aria-label={`Filter ${section.noun} by category`} className="flex flex-wrap gap-2">
               {tabs.map((t) => (
                 <button
                   key={t.id}
@@ -187,29 +226,29 @@ export function Projects() {
               ))}
             </div>
             <label className="relative block md:w-72">
-              <span className="sr-only">Search projects</span>
+              <span className="sr-only">Search {section.noun}</span>
               <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50" />
               <input
-                type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search projects…"
+                type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${section.noun}…`}
                 className="w-full rounded-full border border-white/15 bg-white/[0.04] py-2.5 pl-10 pr-4 text-sm text-white outline-none placeholder:text-white/40 focus:border-neon"
               />
             </label>
           </div>
         </div>
 
-        <p className="sr-only" role="status" aria-live="polite">{matches.length} projects shown</p>
+        <p className="sr-only" role="status" aria-live="polite">{matches.length} {section.noun} shown</p>
 
         <div key={`${filter}|${query}`}>
-          {matches.length === 0 && <p className="py-20 text-center text-white/60">No projects match “{q}”. Try a technology or platform, like Flutter or Android TV.</p>}
+          {matches.length === 0 && <p className="py-20 text-center text-white/60">No {section.noun} match “{q}”. Try a technology or platform, like Flutter or Android TV.</p>}
           {sectioned
-            ? groupOrder.map((g) => {
-                const list = library.filter((p) => p.group === g);
+            ? groupOrder.filter((g) => items.some((p) => p.group === g)).map((g) => {
+                const list = items.filter((p) => p.group === g);
                 return (
                   <div key={g} className="mb-16 last:mb-0">
                     <div className="mb-6 flex flex-wrap items-baseline gap-x-4 gap-y-1">
                       <h3 className="font-display text-2xl font-bold text-white md:text-3xl">{groupLabel[g]}</h3>
                       <span className="font-mono text-xs text-neon">{list.length}</span>
-                      <p className="basis-full text-sm text-white/60">{GROUP_BLURB[g]}</p>
+                      <p className="basis-full text-sm text-white/60">{section.groups[g]}</p>
                     </div>
                     {grid(list)}
                   </div>
@@ -218,7 +257,7 @@ export function Projects() {
             : grid(matches)}
         </div>
 
-        <p className="mt-16 text-center text-sm text-white/55">Kalendra, Hearthboard and Al Noor are featured above.</p>
+        <p className="mt-16 text-center text-sm text-white/55">{flagships.filter((p) => p.kind === kind).map((p) => p.name).join(", ")}: featured above.</p>
         {mounted && createPortal(<AnimatePresence>{open && <Modal p={open} close={() => setOpen(null)} />}</AnimatePresence>, document.body)}
       </div>
     </section>

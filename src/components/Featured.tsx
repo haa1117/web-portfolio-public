@@ -4,7 +4,7 @@ import { Check, Link2 } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { flagships, type Project } from "@/lib/data";
-import { Chips, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { Chips, DownloadsChip, ForSaleTag, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const ACCENT: Record<string, string> = {
@@ -20,7 +20,10 @@ const HOST: Record<string, string> = {
   "hik-textiles": "hiktextiles.com",
 };
 
-const featured = flagships;
+const FEATURED_GROUPS = [
+  { title: "Products", list: flagships.filter((p) => p.kind === "product") },
+  { title: "Services", list: flagships.filter((p) => p.kind === "service") },
+];
 
 /** Desktop browser frame with a thumbnail switcher (web flagships). */
 function BrowserVisual({ p, accent }: { p: Project; accent: string }) {
@@ -108,10 +111,14 @@ function FlagshipBlock({ p, i }: { p: Project; i: number }) {
               <span className="h-px w-8" style={{ background: accent }} />
               {p.id === "hik-textiles" ? "Website" : "Flagship"}
               <StatusBadge status={p.status} />
+              <DownloadsChip value={p.downloads} />
+              {p.forSale && <ForSaleTag />}
             </div>
             <h3 id={`t-${p.id}`} className="font-display text-4xl font-bold tracking-tight text-white md:text-5xl">{p.name}</h3>
             <p className="mt-3 text-lg font-medium leading-snug text-white/85 md:text-xl">{p.tagline}</p>
             <p className="mt-4 text-[0.9375rem] leading-relaxed text-white/65">{p.summary}</p>
+
+            {p.caveat && <p className="mt-4 text-sm leading-relaxed text-white/55">{p.caveat}</p>}
 
             {p.relation && (
               <p className="mt-5 flex gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-3.5 text-sm leading-relaxed text-white/70">
@@ -158,13 +165,18 @@ export function Featured() {
         <SectionHeading
           index="03"
           eyebrow="Featured work"
-          title="Five projects, built end to end."
+          title="Built end to end."
           gradientFrom={2}
-          blurb="A calendar assistant and its launch site, a social widget app, a ledger system that replaced a spreadsheet, and a corporate site for a yarn manufacturer. Each links to the live product or store listing and, where there is a portfolio repo, its source."
+          blurb="Two of our own products, then work built for others: a launch site, a ledger system that replaced a spreadsheet and a corporate site for a yarn manufacturer."
         />
-        <div className="space-y-8 md:space-y-12">
-          {featured.map((p, i) => <FlagshipBlock key={p.id} p={p} i={i} />)}
-        </div>
+        {FEATURED_GROUPS.map((g) => (
+          <div key={g.title} className="mb-16 last:mb-0">
+            <h3 className="mb-6 font-display text-2xl font-bold text-white md:text-3xl">{g.title}</h3>
+            <div className="space-y-8 md:space-y-12">
+              {g.list.map((p, i) => <FlagshipBlock key={p.id} p={p} i={i} />)}
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );

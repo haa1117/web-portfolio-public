@@ -21,7 +21,7 @@ const GROUPS = [
     title: "Mobile & TV",
     icon: Smartphone,
     color: "#f0abfc",
-    items: ["Flutter", "Android", "Android TV", "SwiftUI", "Apple TV (tvOS)", "React Native", "Expo", "Google Play Billing", "AdMob", "Firebase Auth", "Firestore"],
+    items: ["Flutter", "Android", "Android TV", "SwiftUI", "Apple TV (tvOS)", "React Native", "Expo", "Google Play Billing", "AdMob", "Firebase Auth", "Firestore", "ASO & localisation", "App campaigns"],
   },
   {
     title: "AI & Machine Learning",
@@ -48,7 +48,7 @@ export function Skills() {
     <section id="skills" className="relative px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          index="07"
+          index="09"
           eyebrow="Skills"
           title="Languages, frameworks and tools."
           gradientFrom={3}

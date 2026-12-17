@@ -141,11 +141,11 @@ function HeroInner({ delay }: { delay: number }) {
             </Magnetic>
             <Magnetic>
               <a
-                href="#projects"
-                onClick={(e) => { e.preventDefault(); document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" }); }}
+                href="#products"
+                onClick={(e) => { e.preventDefault(); document.getElementById("products")?.scrollIntoView({ behavior: "smooth" }); }}
                 className="glass flex items-center gap-2.5 rounded-full px-7 py-4 text-sm font-semibold text-white transition hover:border-neon/50"
               >
-                <Briefcase className="h-4 w-4" /> All projects
+                <Briefcase className="h-4 w-4" /> All products
               </a>
             </Magnetic>
             <Magnetic>
@@ -176,8 +176,8 @@ function HeroInner({ delay }: { delay: number }) {
             className="mt-10 grid max-w-xl grid-cols-3 sm:mt-14 gap-6 border-t border-white/10 pt-6"
           >
             {[
-              [stats.projects, "Projects"],
-              [stats.play, "On Google Play"],
+              [stats.products, "Products"],
+              [stats.services, "Services"],
               [stats.websites, "Websites"],
             ].map(([n, l]) => (
               <div key={l as string}>
@@ -222,7 +222,7 @@ function HeroInner({ delay }: { delay: number }) {
               </div>
               <div className="absolute inset-[7px] overflow-hidden rounded-full ring-1 ring-white/20">
                 <div className="absolute inset-0 bg-gradient-to-br from-neon/20 via-violet/20 to-magenta/20" />
-                <Image src="/hassan.webp" alt={site.name} fill priority sizes="260px" className="object-cover object-[50%_28%]" />
+                <Image src="/hassan.webp" alt={site.name} fill priority sizes="260px" className="origin-[48%_27%] translate-y-[6%] scale-[1.25] object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-void/40 via-transparent to-neon/10 mix-blend-overlay" />
               </div>
             </div>

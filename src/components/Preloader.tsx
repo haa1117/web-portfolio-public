@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 const LINES = [
   "boot  ▸ initialising hassan.alvi/portfolio",
-  `load  ▸ ${stats.projects} projects · ${stats.platforms} platforms`,
+  `load  ▸ ${stats.products} products · ${stats.services} services`,
   `load  ▸ ${stats.play} apps on Google Play`,
   `load  ▸ ${stats.websites} websites · web, AI & data systems`,
   "link  ▸ rendering interface",

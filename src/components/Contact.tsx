@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import { ArrowUpRight, Briefcase, CheckCircle2, Copy, Download, Loader2, Mail, Send } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { stats } from "@/lib/data";
 import { site } from "@/lib/site";
 import { Magnetic } from "./Magnetic";
@@ -13,6 +13,16 @@ import { toast } from "./Toaster";
 export function Contact() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "", company: "" });
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+  // "Ask about buying" buttons elsewhere on the page pre-fill the subject and message, then scroll here.
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<{ subject?: string; message?: string }>).detail ?? {};
+      setStatus("idle");
+      setForm((f) => ({ ...f, subject: d.subject ?? f.subject, message: d.message ?? f.message }));
+    };
+    window.addEventListener("contact-prefill", on);
+    return () => window.removeEventListener("contact-prefill", on);
+  }, []);
   const input =
     "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-neon/70 focus:bg-white/[0.06] focus:shadow-[0_0_0_4px_rgba(34,211,238,0.1)]";
 
@@ -50,7 +60,7 @@ export function Contact() {
   return (
     <section id="contact" className="relative overflow-hidden px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="09" eyebrow="Contact" title="Let's build something remarkable." gradientFrom={2} blurb="Have a product idea, an app to ship or a site to elevate? I'd love to hear about it." />
+        <SectionHeading index="11" eyebrow="Contact" title="Let's build something remarkable." gradientFrom={2} blurb="Have a product idea, an app to ship or a site to elevate? Or want to buy or license one of our products? I'd love to hear about it." />
 
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
@@ -81,13 +91,13 @@ export function Contact() {
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
               </a>
 
-              <a href="#projects" onClick={(e) => { e.preventDefault(); document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" }); }} className="glass beam group flex items-center gap-5 rounded-2xl p-6">
+              <a href="#products" onClick={(e) => { e.preventDefault(); document.getElementById("products")?.scrollIntoView({ behavior: "smooth" }); }} className="glass beam group flex items-center gap-5 rounded-2xl p-6">
                 <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/[0.06] text-white ring-1 ring-white/15">
                   <Briefcase className="h-6 w-6" />
                 </span>
                 <span className="flex-1">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Projects</span>
-                  <span className="mt-1 block font-display text-lg font-semibold text-white">{stats.projects} projects · {stats.play} on Google Play</span>
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Portfolio</span>
+                  <span className="mt-1 block font-display text-lg font-semibold text-white">{stats.products} products · {stats.services} services · {stats.forSale} for sale</span>
                 </span>
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
               </a>
@@ -115,7 +125,7 @@ export function Contact() {
                   <span className="absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-lime" />
                   <span className="relative inline-flex h-3 w-3 rounded-full bg-lime" />
                 </span>
-                Open to project enquiries and collaborations
+                Open to project enquiries, collaborations and product sales
               </div>
             </div>
           </Reveal>

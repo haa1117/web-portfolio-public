@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUpRight, Briefcase, Brain, Gamepad2, Globe2, Smartphone } from "lucide-react";
+import { ArrowUpRight, Briefcase, Brain, Download, Gamepad2, Globe2, Smartphone, Tag } from "lucide-react";
 import Image from "next/image";
 import { statusLabel, type GroupId, type Project, type Status } from "@/lib/data";
 import { AppleIcon, GithubIcon } from "./icons";
@@ -10,16 +10,34 @@ function PlayLogo({ className = "h-4 w-4" }: { className?: string }) {
 
 const statusStyle: Record<Status, string> = {
   store: "bg-lime/10 text-lime ring-lime/30",
-  live: "bg-neon/10 text-neon ring-neon/30",
-  build: "bg-white/[0.07] text-white/75 ring-white/15",
-  unreleased: "bg-violet/15 text-[#c4b5fd] ring-violet/35",
+  soon: "bg-amber-400/10 text-amber-300 ring-amber-300/30",
 };
 
-export function StatusBadge({ status, className = "" }: { status: Status; className?: string }) {
+export function StatusBadge({ status, className = "" }: { status: Status | null; className?: string }) {
+  if (!status) return null;
   return (
     <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-[0.625rem] uppercase tracking-wider ring-1 backdrop-blur-md ${statusStyle[status]} ${className}`}>
-      {(status === "store" || status === "live") && <span className="h-1.5 w-1.5 rounded-full bg-current" />}
+      {status === "store" && <span className="h-1.5 w-1.5 rounded-full bg-current" />}
       {statusLabel[status]}
+    </span>
+  );
+}
+
+/** "10K+ downloads" — the Google Play download count, shown only for apps that have reached 5K+. */
+export function DownloadsChip({ value, className = "" }: { value?: string | null; className?: string }) {
+  if (!value || value === "0+") return null;
+  return (
+    <span title="Downloads on Google Play" className={`inline-flex items-center gap-1.5 rounded-full bg-white/[0.07] px-2.5 py-1 font-mono text-[0.625rem] uppercase tracking-wider text-white ring-1 ring-white/20 backdrop-blur-md ${className}`}>
+      <Download className="h-3 w-3 text-neon" aria-hidden /> {value} downloads
+    </span>
+  );
+}
+
+/** Marks a Future Watch product as available to acquire or license. */
+export function ForSaleTag({ className = "" }: { className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-1.5 rounded-full bg-violet/15 px-2.5 py-1 font-mono text-[0.625rem] uppercase tracking-wider text-[#c4b5fd] ring-1 ring-violet/35 ${className}`}>
+      <Tag className="h-3 w-3" aria-hidden /> For sale
     </span>
   );
 }
@@ -49,12 +67,17 @@ const btn =
 
 export function ProjectLinks({ p, size = "sm" }: { p: Project; size?: "sm" | "lg" }) {
   const pad = size === "lg" ? "!px-5 !py-3 !text-sm" : "";
-  const { live, play, appStore, github } = p.links;
+  const { live, liveLabel, demo, play, appStore, github } = p.links;
   return (
     <div className="flex flex-wrap items-center gap-2">
       {live && (
         <a href={live} target="_blank" rel="noreferrer" className={`${btn} ${pad} bg-white text-void hover:bg-neon`}>
-          {p.id === "al-noor" ? "Open live app" : "Live site"} <ArrowUpRight className="h-4 w-4" />
+          {liveLabel ?? "Visit website"} <ArrowUpRight className="h-4 w-4" />
+        </a>
+      )}
+      {demo && (
+        <a href={demo} target="_blank" rel="noreferrer" aria-label={`Open ${p.name}`} className={`${btn} ${pad} border border-neon/50 text-neon hover:border-neon hover:bg-neon/10`}>
+          Live link <ArrowUpRight className="h-4 w-4" />
         </a>
       )}
       {play && (

@@ -18,7 +18,7 @@ export default function OG() {
         <div style={{ fontSize: 26, letterSpacing: 8, color: "#22d3ee", textTransform: "uppercase" }}>Portfolio</div>
         <div style={{ fontSize: 120, fontWeight: 800, letterSpacing: -4, marginTop: 20, lineHeight: 1 }}>{site.name}</div>
         <div style={{ fontSize: 40, marginTop: 28, color: "#a78bfa" }}>{site.role}</div>
-        <div style={{ fontSize: 28, marginTop: 40, color: "rgba(255,255,255,0.6)" }}>{`${stats.projects} projects · ${stats.play} Google Play apps · web, AI & data`}</div>
+        <div style={{ fontSize: 28, marginTop: 40, color: "rgba(255,255,255,0.6)" }}>{`${stats.products} products · ${stats.services} services · web, AI & data`}</div>
       </div>
     ),
     size,

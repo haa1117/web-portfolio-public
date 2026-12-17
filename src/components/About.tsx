@@ -24,7 +24,8 @@ const TERMINAL = [
   { k: "education", v: `"BS Data Science, GIKI"` },
   { k: "builds", v: `["mobile apps", "tv apps", "web platforms", "ai & data"]` },
   { k: "platforms", v: `["Android", "iOS", "Android TV", "Apple TV"]` },
-  { k: "projects", v: `${stats.projects}` },
+  { k: "products", v: `${stats.products}` },
+  { k: "services", v: `${stats.services}` },
   { k: "on_google_play", v: `${stats.play}` },
 ];
 
@@ -65,8 +66,8 @@ function Terminal() {
 
 export function About() {
   const metrics = [
-    { n: stats.projects, s: "", label: "Projects", sub: "Apps, web platforms, AI & data and business systems" },
-    { n: stats.play, s: "", label: "On Google Play", sub: "Mobile and Android TV apps with public store listings" },
+    { n: stats.products, s: "", label: "Products", sub: "Our own apps and games, in the stores or coming soon" },
+    { n: stats.services, s: "", label: "Services", sub: "Client projects, websites, AI, data and business work" },
     { n: stats.platforms, s: "", label: "Platforms", sub: "Android · iOS · Android TV · Apple TV" },
     { n: stats.websites, s: "", label: "Websites shipped", sub: "Product, studio, corporate and launch sites" },
   ];

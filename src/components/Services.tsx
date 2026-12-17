@@ -1,5 +1,5 @@
 "use client";
-import { ArrowUpRight, BarChart3, Bot, Brain, Building2, Cloud, Gamepad2, Globe2, LayoutTemplate, Smartphone, Tv, Wrench, Workflow, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, BarChart3, Bot, Brain, Building2, Cloud, Gamepad2, Globe2, LayoutTemplate, Megaphone, Smartphone, Tv, Wrench, Workflow, type LucideIcon } from "lucide-react";
 import { projects } from "@/lib/data";
 import { Reveal, SectionHeading } from "./Reveal";
 
@@ -10,6 +10,8 @@ type Service = {
   offers: string[];
   /** project ids (or "hik-textiles") where this kind of work has already been delivered */
   proof: string[];
+  /** "We do this ourselves" note, shown as a highlighted callout. */
+  practice?: string;
 };
 
 const SERVICES: Service[] = [
@@ -97,11 +99,24 @@ const SERVICES: Service[] = [
     offers: ["Manual & automated testing", "Bug fixing", "Performance tuning", "Code review & audits", "Legacy upgrades", "Project rescue", "Monthly maintenance", "Technical docs"],
     proof: ["pulsebp", "kalendra-ai"],
   },
+  {
+    title: "App marketing: ASO, localisation & campaigns",
+    icon: Megaphone,
+    blurb: "Everything that happens after the build: store-listing optimisation (ASO), localisation into the languages your users speak, and launch, update and paid-install campaigns set up and measured end to end.",
+    offers: ["App Store Optimisation (ASO)", "Keyword research", "Store listing experiments", "Screenshots & preview video", "Localisation", "Google Ads app campaigns", "Apple Search Ads", "Launch & update campaigns", "Attribution & analytics", "Ratings & review strategy"],
+    proof: ["tranquil", "animal-ringtone", "volume-booster", "slim-track", "resetta", "2d-turbo-racing"],
+    practice: "Not a side offer: we run store-listing optimisation, localisation and campaigns on our own published apps as a regular part of shipping them, and the same playbook goes to your product.",
+  },
 ];
 
 const ALSO = ["WordPress & Shopify", "WooCommerce & ecommerce", "Desktop apps (Electron, .NET, Flutter)", "Real-time chat & video", "Security reviews", "Git & GitHub setup"];
 
 const nameOf = (id: string) => projects.find((p) => p.id === id)?.name ?? id;
+/** Proof chips keep our own products and work for others apart. */
+const proofGroups = (ids: string[]) =>
+  ([["product", "Our products"], ["service", "Work for others"]] as const)
+    .map(([kind, label]) => ({ label, ids: ids.filter((id) => projects.find((p) => p.id === id)?.kind === kind) }))
+    .filter((g) => g.ids.length > 0);
 
 /** Flagships scroll to their Featured block; everything else opens in the project library. */
 function openProject(id: string) {
@@ -112,14 +127,14 @@ function openProject(id: string) {
 
 export function Services() {
   return (
-    <section id="services" className="relative px-5 py-28 md:px-10 md:py-40">
+    <section id="capabilities" className="relative px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="04"
-          eyebrow="Services"
+          eyebrow="What I do"
           title="What I can build for you."
           gradientFrom={3}
-          blurb="Available for freelance and contract work on Upwork, Freelancer or direct. Each area lists what I offer and, under “Already delivered in”, the projects here where that work has been done."
+          blurb="Available for freelance and contract work on Upwork, Freelancer or direct. Each area lists what I offer and, under “Already delivered in”, where that work has been done."
         />
 
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
@@ -133,6 +148,7 @@ export function Services() {
                   </span>
                   <h3 className="mt-5 font-display text-xl font-bold leading-tight text-white">{s.title}</h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-white/65">{s.blurb}</p>
+                  {s.practice && <p className="mt-4 rounded-xl border border-neon/25 bg-neon/[0.06] px-3.5 py-3 text-[0.8125rem] leading-relaxed text-white/75">{s.practice}</p>}
                   <ul className="mt-4 flex flex-wrap gap-1.5">
                     {s.offers.map((o) => (
                       <li key={o} className="rounded-md bg-white/[0.06] px-2 py-1 font-mono text-[0.6875rem] text-white/75 ring-1 ring-white/[0.08]">{o}</li>
@@ -140,8 +156,11 @@ export function Services() {
                   </ul>
                   <div className="mt-auto pt-5">
                     <h4 className="border-t border-white/10 pt-4 font-mono text-[0.625rem] uppercase tracking-[0.22em] text-white/55">Already delivered in</h4>
-                    <ul className="mt-3 flex flex-wrap gap-2">
-                      {s.proof.map((id) => (
+                    {proofGroups(s.proof).map((g) => (
+                    <div key={g.label} className="mt-3">
+                    <p className="mb-2 font-mono text-[0.625rem] uppercase tracking-wider text-white/40">{g.label}</p>
+                    <ul className="flex flex-wrap gap-2">
+                      {g.ids.map((id) => (
                         <li key={id}>
                           <button
                             onClick={() => openProject(id)}
@@ -152,6 +171,8 @@ export function Services() {
                         </li>
                       ))}
                     </ul>
+                    </div>
+                    ))}
                   </div>
                 </article>
               </Reveal>

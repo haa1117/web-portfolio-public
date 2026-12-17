@@ -14,7 +14,7 @@ export function Education() {
   return (
     <section id="education" className="relative px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="08" eyebrow="Education" title="Data science foundations, applied." gradientFrom={2} blurb="A BS in Data Science, a final-year AI + IoT project, and earlier data and ML work behind the shipped products above." />
+        <SectionHeading index="10" eyebrow="Education" title="Data science foundations, applied." gradientFrom={2} blurb="A BS in Data Science, a final-year AI + IoT project, and earlier data and ML work behind the shipped products above." />
 
         <div className="grid gap-5 lg:grid-cols-[1.35fr_1fr]">
           <Reveal>
