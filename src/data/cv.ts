@@ -129,7 +129,7 @@ export const agroScan: AcademicProject = {
   body: "An AI-powered IoT system for agricultural monitoring and water management. Soil-moisture, air, humidity and temperature sensors feed real-time data into machine-learning models that analyse and optimise farming practices, supporting land productivity, resource efficiency (25% water savings) and sustainability.",
   tags: ["AI", "IoT", "Machine learning", "Agriculture", "Sustainability"],
   github: "https://github.com/haa1117/agro-scan-public",
-  note: "The public repository is a web reference implementation of the crop-scanning idea (colour-based image analysis on demo data). It does not contain the IoT or machine-learning system.",
+  note: "The public repository is a web reference implementation of the crop-scanning idea (colour-based image analysis on sample data). It does not contain the IoT or machine-learning system.",
 };
 
 export const earlierProjects: AcademicProject[] = [

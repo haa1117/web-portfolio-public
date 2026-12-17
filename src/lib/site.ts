@@ -38,7 +38,8 @@ export const nav = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "featured", label: "Featured" },
-  { id: "projects", label: "Projects" },
+  { id: "products", label: "Products" },
+  { id: "client-work", label: "Services" },
   { id: "skills", label: "Skills" },
   { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
@@ -46,6 +47,7 @@ export const nav = [
 
 /** Sections reachable from the command palette and in-page links but not shown in the top bar. */
 export const moreSections = [
-  { id: "services", label: "Services" },
+  { id: "capabilities", label: "What I can build" },
+  { id: "for-sale", label: "Products for sale" },
   { id: "websites", label: "Websites" },
 ] as const;
