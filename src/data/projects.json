@@ -43,7 +43,7 @@
     "github": "https://github.com/haa1117/2d-turbo-racing-public",
     "play": "https://play.google.com/store/apps/details?id=co.futurewatch.turborg2d.racing",
     "appStore": "https://apps.apple.com/pk/app/turbo-racing-arcade-car-game/id6764758733",
-    "demo": "https://fw-global-orpin.vercel.app/demos/2d-turbo-racing/race/index.html"
+    "demo": "https://fw-demo-2d-turbo-racing.vercel.app/race"
    },
    "media": {
     "icon": "/projects/2d-turbo-racing/icon.webp",
@@ -105,7 +105,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/animal-ringtone-public",
-    "play": "https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone"
+    "play": "https://play.google.com/store/apps/details?id=com.animalringtones.sounds.ringtone",
+    "demo": "https://fw-demo-animal-ringtones.vercel.app"
    },
    "media": {
     "icon": "/projects/animal-ringtone/icon.webp",
@@ -159,7 +160,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/securelock-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.applocker"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.applocker",
+    "demo": "https://fw-demo-securelock.vercel.app"
    },
    "media": {
     "icon": "/projects/securelock/icon.webp",
@@ -231,7 +233,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/sleep-sounds-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.sleepsounds"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.sleepsounds",
+    "demo": "https://fw-demo-sleep-sounds.vercel.app"
    },
    "media": {
     "icon": "/projects/sleep-sounds/icon.webp",
@@ -280,7 +283,7 @@
    "links": {
     "github": "https://github.com/haa1117/directions-public",
     "play": "https://play.google.com/store/apps/details?id=com.futurewatch.arrow_escape",
-    "demo": "https://fw-global-orpin.vercel.app/demos/directions/index.html"
+    "demo": "https://fw-demo-directions.vercel.app"
    },
    "media": {
     "icon": "/projects/directions/icon.webp",
@@ -354,7 +357,8 @@
    "links": {
     "github": "https://github.com/haa1117/doc-reader-public",
     "play": "https://play.google.com/store/apps/details?id=com.docreader.pro",
-    "appStore": "https://apps.apple.com/pk/app/docreader-pro-pdf-doc-view/id6786748623"
+    "appStore": "https://apps.apple.com/pk/app/docreader-pro-pdf-doc-view/id6786748623",
+    "demo": "https://fw-demo-docreader-pro.vercel.app"
    },
    "media": {
     "icon": "/projects/doc-reader/icon.webp",
@@ -403,7 +407,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/draw-music-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.drawmusic"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.drawmusic",
+    "demo": "https://fw-demo-draw-music.vercel.app"
    },
    "media": {
     "icon": "/projects/draw-music/icon.webp",
@@ -471,7 +476,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/fluentta-ai-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.fluenta"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.fluenta",
+    "demo": "https://fw-demo-fluentta-ai.vercel.app"
    },
    "media": {
     "icon": "/projects/fluentta-ai/icon.webp",
@@ -520,7 +526,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/footprint-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.carbonfootprint"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.carbonfootprint",
+    "demo": "https://fw-demo-footprint.vercel.app"
    },
    "media": {
     "icon": "/projects/footprint/icon.webp",
@@ -592,7 +599,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/smart-transfer-public",
-    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.smarttransfer"
+    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.smarttransfer",
+    "demo": "https://fw-demo-smart-transfer.vercel.app"
    },
    "media": {
     "icon": "/projects/smart-transfer/icon.webp",
@@ -654,7 +662,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/hangman-public",
-    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.hangman"
+    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.hangman",
+    "demo": "https://fw-demo-hangman.vercel.app/tv"
    },
    "media": {
     "icon": "/projects/hangman/icon.webp",
@@ -710,7 +719,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/heads-up-to-go-public",
-    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.headsuptogo"
+    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.headsuptogo",
+    "demo": "https://fw-demo-heads-up-to-go.vercel.app"
    },
    "media": {
     "icon": "/projects/heads-up-to-go/icon.webp",
@@ -779,7 +789,8 @@
    "flagship": true,
    "links": {
     "github": "https://github.com/haa1117/hearthboard-public",
-    "play": "https://play.google.com/store/apps/details?id=com.hearthboard.hearthboard"
+    "play": "https://play.google.com/store/apps/details?id=com.hearthboard.hearthboard",
+    "demo": "https://fw-demo-hearthboard.vercel.app/tv"
    },
    "media": {
     "icon": "/projects/hearthboard/icon.webp",
@@ -857,7 +868,8 @@
    "links": {
     "github": "https://github.com/haa1117/kalendra-ai-public",
     "play": "https://play.google.com/store/apps/details?id=com.calendai.calendai",
-    "appStore": "https://apps.apple.com/pk/app/kalendra-ai-calendar-assistant/id6754331667"
+    "appStore": "https://apps.apple.com/pk/app/kalendra-ai-calendar-assistant/id6754331667",
+    "demo": "https://fw-demo-kalendra-ai.vercel.app"
    },
    "media": {
     "icon": "/projects/kalendra-ai/icon.webp",
@@ -932,7 +944,8 @@
    "links": {
     "github": "https://github.com/haa1117/ledgerwise-public",
     "play": "https://play.google.com/store/apps/details?id=com.ledgerwise.app",
-    "appStore": "https://apps.apple.com/pk/app/ledger-wise/id6756644842"
+    "appStore": "https://apps.apple.com/pk/app/ledger-wise/id6756644842",
+    "demo": "https://fw-demo-ledgerwise.vercel.app"
    },
    "media": {
     "icon": "/projects/ledgerwise/icon.webp",
@@ -990,7 +1003,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/loan-emi-public",
-    "play": "https://play.google.com/store/apps/details?id=co.futurewatch.emicalculator"
+    "play": "https://play.google.com/store/apps/details?id=co.futurewatch.emicalculator",
+    "demo": "https://fw-demo-loan-emi.vercel.app"
    },
    "media": {
     "icon": "/projects/loan-emi/icon.webp",
@@ -1053,7 +1067,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/minesweeper-public",
-    "appStore": "https://apps.apple.com/pk/app/minesweeper-puzzle-game/id6766427737"
+    "appStore": "https://apps.apple.com/pk/app/minesweeper-puzzle-game/id6766427737",
+    "demo": "https://fw-demo-minesweeper.vercel.app/mobile"
    },
    "media": {
     "icon": "/projects/minesweeper/icon.webp",
@@ -1100,7 +1115,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/mosquito-smash-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.buzzoff"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.buzzoff",
+    "demo": "https://fw-demo-mosquito-smash.vercel.app"
    },
    "media": {
     "icon": "/projects/mosquito-smash/icon.webp",
@@ -1164,7 +1180,8 @@
    "links": {
     "github": "https://github.com/haa1117/pulse-burnout-public",
     "play": "https://play.google.com/store/apps/details?id=app.pulse.daily",
-    "appStore": "https://apps.apple.com/pk/app/pulse-burnout-stress-check/id6770918012"
+    "appStore": "https://apps.apple.com/pk/app/pulse-burnout-stress-check/id6770918012",
+    "demo": "https://fw-demo-pulse.vercel.app"
    },
    "media": {
     "icon": "/projects/pulse-burnout/icon.webp",
@@ -1222,7 +1239,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/pulsebp-public",
-    "play": "https://play.google.com/store/apps/details?id=co.futurewatch.pulsebp"
+    "play": "https://play.google.com/store/apps/details?id=co.futurewatch.pulsebp",
+    "demo": "https://fw-demo-pulsebp.vercel.app"
    },
    "media": {
     "icon": "/projects/pulsebp/icon.webp",
@@ -1284,7 +1302,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/quietfan-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.fansounds"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.fansounds",
+    "demo": "https://fw-demo-quietfan.vercel.app"
    },
    "media": {
     "icon": "/projects/quietfan/icon.webp",
@@ -1347,7 +1366,8 @@
    "links": {
     "github": "https://github.com/haa1117/resetta-public",
     "play": "https://play.google.com/store/apps/details?id=com.futurewatch.resetta",
-    "appStore": "https://apps.apple.com/pk/app/resetta-daily-stress-mood/id6785867348"
+    "appStore": "https://apps.apple.com/pk/app/resetta-daily-stress-mood/id6785867348",
+    "demo": "https://fw-demo-resetta.vercel.app"
    },
    "media": {
     "icon": "/projects/resetta/icon.webp",
@@ -1408,7 +1428,8 @@
    "links": {
     "github": "https://github.com/haa1117/slim-track-public",
     "play": "https://play.google.com/store/apps/details?id=com.futurewatch.slimtrack",
-    "appStore": "https://apps.apple.com/pk/app/slim-track-weight-loss-bmi/id6781175781"
+    "appStore": "https://apps.apple.com/pk/app/slim-track-weight-loss-bmi/id6781175781",
+    "demo": "https://fw-demo-slimtrack.vercel.app"
    },
    "media": {
     "icon": "/projects/slim-track/icon.webp",
@@ -1459,7 +1480,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/smart-stud-finder-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.stud_finder"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.stud_finder",
+    "demo": "https://fw-demo-smart-stud-finder-detector.vercel.app"
    },
    "media": {
     "icon": "/projects/smart-stud-finder-detector/icon.webp",
@@ -1521,7 +1543,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/speaker-cleaner-public",
-    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.speakercleaner"
+    "play": "https://play.google.com/store/apps/details?id=co.fwglobal.speakercleaner",
+    "demo": "https://fw-demo-speaker-cleaner.vercel.app"
    },
    "media": {
     "icon": "/projects/speaker-cleaner/icon.webp",
@@ -1583,7 +1606,8 @@
    "links": {
     "github": "https://github.com/haa1117/tranquil-public",
     "play": "https://play.google.com/store/apps/details?id=com.tranquil.androidtv",
-    "appStore": "https://apps.apple.com/pk/app/tranquil-sleep-relax/id6772150691"
+    "appStore": "https://apps.apple.com/pk/app/tranquil-sleep-relax/id6772150691",
+    "demo": "https://fw-demo-tranquil.vercel.app/tv"
    },
    "media": {
     "icon": "/projects/tranquil/icon.webp",
@@ -1632,7 +1656,8 @@
    "links": {
     "github": "https://github.com/haa1117/volume-booster-public",
     "play": "https://play.google.com/store/apps/details?id=com.volume.soundbooster",
-    "appStore": "https://apps.apple.com/pk/app/volume-booster-sound-equalizer/id6786739677"
+    "appStore": "https://apps.apple.com/pk/app/volume-booster-sound-equalizer/id6786739677",
+    "demo": "https://fw-demo-volume-booster.vercel.app"
    },
    "media": {
     "icon": "/projects/volume-booster/icon.webp",
@@ -1685,7 +1710,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/world-of-words-public",
-    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.wordverse"
+    "play": "https://play.google.com/store/apps/details?id=com.futurewatch.wordverse",
+    "demo": "https://fw-demo-world-of-words.vercel.app"
    },
    "media": {
     "icon": "/projects/world-of-words/icon.webp",
@@ -1757,7 +1783,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/would-you-rather-public",
-    "play": "https://play.google.com/store/apps/details?id=com.wouldyourather.would_you_rather_tv"
+    "play": "https://play.google.com/store/apps/details?id=com.wouldyourather.would_you_rather_tv",
+    "demo": "https://fw-demo-would-you-rather-tv.vercel.app"
    },
    "media": {
     "icon": "/projects/would-you-rather/icon.webp",
@@ -1800,7 +1827,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/yogalates-public",
-    "play": "https://play.google.com/store/apps/details?id=com.yoglates.yogalates_female_workout"
+    "play": "https://play.google.com/store/apps/details?id=com.yoglates.yogalates_female_workout",
+    "demo": "https://fw-demo-yogalates.vercel.app"
    },
    "media": {
     "icon": "/projects/yogalates/icon.webp",
@@ -1862,7 +1890,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/bruh-box-public"
+    "github": "https://github.com/haa1117/bruh-box-public",
+    "demo": "https://fw-demo-bruh-box.vercel.app"
    },
    "media": {
     "icon": "/projects/bruh-box/icon.webp",
@@ -1924,7 +1953,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/photo-editor-public"
+    "github": "https://github.com/haa1117/photo-editor-public",
+    "demo": "https://fw-demo-air-art.vercel.app"
    },
    "media": {
     "icon": "/projects/photo-editor/icon.webp",
@@ -1981,7 +2011,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/whistle-panic-public"
+    "github": "https://github.com/haa1117/whistle-panic-public",
+    "demo": "https://fw-demo-whistle-panic.vercel.app"
    },
    "media": {
     "icon": "/projects/whistle-panic/icon.webp",
@@ -2037,7 +2068,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/ludo-pow-public"
+    "github": "https://github.com/haa1117/ludo-pow-public",
+    "demo": "https://fw-demo-ludo-pow.vercel.app"
    },
    "media": {
     "icon": "/projects/ludo-pow/icon.webp",
@@ -2092,7 +2124,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/ghost-detector-public"
+    "github": "https://github.com/haa1117/ghost-detector-public",
+    "demo": "https://fw-demo-ghost-detector.vercel.app"
    },
    "media": {
     "icon": "/projects/ghost-detector/icon.webp",
@@ -2358,7 +2391,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/2d-mario-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/2d-mario/index.html"
+    "demo": "https://fw-demo-2d-mario.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2418,7 +2451,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/agro-scan-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/agro-scan/index.html"
+    "demo": "https://fw-demo-agro-scan.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2478,7 +2511,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/ai-lms-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/ai-lms/index.html"
+    "demo": "https://fw-demo-ai-lms.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2536,7 +2569,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/ai-metrics-visualizer-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/ai-metrics-visualizer/index.html"
+    "demo": "https://fw-demo-ai-metrics-visualizer.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2596,7 +2629,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/ai-voice-assistant-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/ai-voice-assistant/index.html"
+    "demo": "https://fw-demo-ai-voice-assistant.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2655,7 +2688,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/chatbotx-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/chatbotx/index.html"
+    "demo": "https://fw-demo-chatbotx.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2715,7 +2748,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/code-spark-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/code-spark/index.html"
+    "demo": "https://fw-demo-code-spark.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2775,7 +2808,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/docu-scan-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/docu-scan/index.html"
+    "demo": "https://fw-demo-docu-scan.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2834,7 +2867,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/edul-insights-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/edul-insights/index.html"
+    "demo": "https://fw-demo-edul-insights.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2894,7 +2927,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/event-nest-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/event-nest/index.html"
+    "demo": "https://fw-demo-event-nest.vercel.app"
    },
    "media": {
     "icon": null,
@@ -2954,7 +2987,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/fin-flow-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/fin-flow/index.html"
+    "demo": "https://fw-demo-fin-flow.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3014,7 +3047,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/fleet-track-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/fleet-track/index.html"
+    "demo": "https://fw-demo-fleet-track.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3075,7 +3108,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/price-matic-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/price-matic/index.html"
+    "demo": "https://fw-demo-price-matic.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3132,7 +3165,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/research-assistant-x-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/research-assistant-x/index.html"
+    "demo": "https://fw-demo-research-assistant-x.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3192,7 +3225,7 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/modern-dashboard-public",
-    "demo": "https://fw-global-orpin.vercel.app/demos/vizboard/index.html"
+    "demo": "https://fw-demo-vizboard.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3253,7 +3286,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/mood-screen-public"
+    "github": "https://github.com/haa1117/mood-screen-public",
+    "demo": "https://fw-demo-mood-screen.vercel.app/tv"
    },
    "media": {
     "icon": "/projects/mood-screen/icon.webp",
@@ -3312,7 +3346,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/truth-or-lie-public"
+    "github": "https://github.com/haa1117/truth-or-lie-public",
+    "demo": "https://fw-demo-truth-or-lie-tv.vercel.app"
    },
    "media": {
     "icon": "/projects/truth-or-lie/icon.webp",
@@ -3356,7 +3391,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/world-clock-public"
+    "github": "https://github.com/haa1117/world-clock-public",
+    "demo": "https://fw-demo-world-clock-tv.vercel.app"
    },
    "media": {
     "icon": "/projects/world-clock/icon.webp",
@@ -3519,7 +3555,8 @@
    "links": {
     "github": "https://github.com/haa1117/inside-the-boathouse-public",
     "live": "https://insidetheboathouse.com",
-    "liveLabel": "Visit the platform"
+    "liveLabel": "Visit the platform",
+    "demo": "https://fw-demo-inside-the-boathouse.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3559,7 +3596,8 @@
    "flagship": false,
    "links": {
     "github": "https://github.com/haa1117/lumen-touch-public",
-    "play": "https://play.google.com/store/apps/details?id=com.lumentouch.app"
+    "play": "https://play.google.com/store/apps/details?id=com.lumentouch.app",
+    "demo": "https://fw-demo-lumen-touch-app.vercel.app"
    },
    "media": {
     "icon": "/projects/lumen-touch/icon.webp",
@@ -3668,7 +3706,8 @@
    "links": {
     "github": "https://github.com/haa1117/vault-public",
     "live": "https://app.vaultchallenges.com",
-    "liveLabel": "Open the app"
+    "liveLabel": "Open the app",
+    "demo": "https://fw-demo-vault-app.vercel.app"
    },
    "media": {
     "icon": "/projects/vault/icon.webp",
@@ -3769,7 +3808,8 @@
    "links": {
     "github": "https://github.com/haa1117/vango-public",
     "live": "https://vango-7a661.web.app/app/",
-    "liveLabel": "Open web app"
+    "liveLabel": "Open web app",
+    "demo": "https://fw-demo-vango-app.vercel.app"
    },
    "media": {
     "icon": null,
@@ -3864,7 +3904,8 @@
    "highlights": [],
    "flagship": false,
    "links": {
-    "github": "https://github.com/haa1117/medireport-public"
+    "github": "https://github.com/haa1117/medireport-public",
+    "demo": "https://fw-medireport.vercel.app"
    },
    "media": {
     "icon": "/projects/medireport/icon.webp",
