@@ -4,6 +4,7 @@ import { Command, Menu, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { nav, site } from "@/lib/site";
+import { remWidth } from "@/lib/media";
 import { useBootDelay } from "@/hooks/useBootDelay";
 import { scrollToId, useScrollLock } from "./motion/scroll";
 
@@ -56,14 +57,14 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
         className="fixed inset-x-0 top-[max(1rem,env(safe-area-inset-top))] z-[110] flex justify-center px-4"
       >
         <nav
-          className={`glass flex items-center bg-void/75 gap-1 rounded-full py-1.5 pl-3 pr-1.5 transition-all duration-500 ${
+          className={`glass flex items-center !bg-void/75 gap-1 rounded-full py-1.5 pl-3 pr-1.5 transition-all duration-500 ${
             scrolled ? "shadow-[0_8px_40px_rgba(0,0,0,0.5),0_0_0_1px_rgba(34,211,238,0.12)]" : ""
           }`}
         >
-          <a href="#home" onClick={(e) => { e.preventDefault(); go("home"); }} className="mr-2 flex items-center gap-2 pr-2" aria-label="Home">
+          <a href="#home" onClick={(e) => { e.preventDefault(); go("home"); }} className="tap mr-1 flex items-center gap-2 pr-2" aria-label="Home">
             <span className="relative flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-neon/30 to-violet/30 font-display text-xs font-bold text-white ring-1 ring-white/15">
               <span className="absolute inset-0 overflow-hidden rounded-full">
-                <Image src="/hassan.webp" alt={site.name} width={64} height={64} className="h-full w-full origin-[48%_27%] translate-y-[16%] scale-[1.6] object-cover" />
+                <Image src="/hassan.webp" alt={site.name} width={64} height={64} sizes={remWidth(3.25)} className="h-full w-full origin-[48%_27%] translate-y-[16%] scale-[1.6] object-cover" />
               </span>
               <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-lime shadow-[0_0_8px_#a3e635]" />
             </span>
@@ -75,7 +76,7 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
                 <a
                   href={`#${n.id}`}
                   onClick={(e) => { e.preventDefault(); go(n.id); }}
-                  className={`relative z-10 block px-3.5 py-2 text-[13px] font-medium transition-colors ${
+                  className={`tap-h relative z-10 flex items-center px-3.5 py-2 text-[13px] font-medium transition-colors ${
                     active === n.id ? "text-white" : "text-white/55 hover:text-white"
                   }`}
                 >
@@ -94,12 +95,12 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
 
           <button
             onClick={onPalette}
-            className="ml-1 hidden items-center gap-1.5 rounded-full border border-white/10 px-3 py-2 font-mono text-[11px] text-white/60 transition hover:border-neon/50 hover:text-white lg:flex"
+            className="tap-h ml-1 hidden items-center gap-1.5 rounded-full border border-white/10 px-3 py-2 font-mono text-[11px] text-white/60 transition hover:border-neon/50 hover:text-white lg:flex"
             aria-label="Open command palette"
           >
             <Command className="h-3 w-3" /> K
           </button>
-          <button onClick={() => setOpen(true)} className="flex h-9 w-9 items-center justify-center rounded-full text-white lg:hidden" aria-label="Open menu">
+          <button onClick={() => setOpen(true)} className="tap flex items-center justify-center rounded-full text-white lg:hidden" aria-label="Open menu">
             <Menu className="h-5 w-5" />
           </button>
         </nav>
@@ -115,13 +116,13 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
             exit={{ clipPath: "circle(0% at 90% 5%)" }}
             transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
           >
-            <button onClick={() => setOpen(false)} className="ml-auto flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white" aria-label="Close menu">
+            <button onClick={() => setOpen(false)} className="tap ml-auto flex items-center justify-center rounded-full border border-white/15 text-white" aria-label="Close menu">
               <X className="h-5 w-5" />
             </button>
             <ul className="my-auto flex flex-col gap-1 py-6">
               {nav.map((n, i) => (
                 <motion.li key={n.id} initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2 + i * 0.05 }}>
-                  <button onClick={() => go(n.id)} className="flex w-full items-baseline gap-4 py-2 text-left font-display text-4xl font-bold text-white [@media(max-height:560px)]:py-1 [@media(max-height:560px)]:text-2xl">
+                  <button onClick={() => go(n.id)} className="tap-h flex w-full items-baseline gap-4 py-2 text-left font-display text-4xl font-bold text-white [@media(max-height:560px)]:py-1 [@media(max-height:560px)]:text-2xl">
                     <span className="font-mono text-xs text-neon">{String(i + 1).padStart(2, "0")}</span>
                     {n.label}
                   </button>

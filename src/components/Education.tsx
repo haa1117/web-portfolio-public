@@ -27,12 +27,12 @@ export function Education() {
                 </div>
                 <h3 className="mt-5 font-display text-2xl font-bold text-white sm:text-3xl">{giki.degree}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-white/65">{giki.school}</p>
-                <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Key coursework</p>
+                <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.25em] text-white/40">Key coursework</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {courses.map((c) => <span key={c} className={chip}>{c}</span>)}
                 </div>
                 {giki.courses.length > COURSES_SHOWN && (
-                  <button onClick={() => setAll(!all)} aria-expanded={all} className="mt-4 font-mono text-xs text-neon underline-offset-4 hover:underline">
+                  <button onClick={() => setAll(!all)} aria-expanded={all} className="tap-h mt-1 font-mono text-xs text-neon underline-offset-4 hover:underline">
                     {all ? "Show fewer" : `Show all ${giki.courses.length} courses`}
                   </button>
                 )}
@@ -70,7 +70,7 @@ export function Education() {
                 </div>
                 <div className="space-y-4">
                   {agroScan.github && (
-                    <a href={agroScan.github} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white transition hover:border-neon hover:text-neon">
+                    <a href={agroScan.github} target="_blank" rel="noreferrer" className="tap-h group inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white transition hover:border-neon hover:text-neon">
                       <GithubIcon className="h-4 w-4" /> Public repository <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" aria-hidden />
                     </a>
                   )}
@@ -84,10 +84,10 @@ export function Education() {
               <Reveal key={p.name} delay={i * 0.06}>
                 <TiltCard max={5} glow="rgba(167,139,250,0.14)" className="glass h-full rounded-2xl p-6">
                   <div className="relative z-10">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-violet">{p.tag}</p>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-violet">{p.tag}</p>
                     <h4 className="mt-2 font-display text-lg font-bold text-white">{p.name}</h4>
                     <p className="mt-3 text-sm leading-relaxed text-white/60">{p.body}</p>
-                    <div className="mt-4 flex flex-wrap gap-1.5">{p.tags.map((t) => <span key={t} className="rounded-full border border-white/10 px-2.5 py-0.5 font-mono text-[10px] text-white/55">{t}</span>)}</div>
+                    <div className="mt-4 flex flex-wrap gap-1.5">{p.tags.map((t) => <span key={t} className="rounded-full border border-white/10 px-2.5 py-0.5 font-mono text-[11px] text-white/55">{t}</span>)}</div>
                   </div>
                 </TiltCard>
               </Reveal>

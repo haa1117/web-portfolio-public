@@ -84,7 +84,7 @@ export function DepthMeter() {
         className="pointer-events-none fixed right-3 top-1/2 z-[100] hidden -translate-y-1/2 flex-col items-end gap-4 lg:flex min-[1600px]:right-8 min-[1600px]:flex-row min-[1600px]:items-stretch"
       >
         <div className="flex flex-col items-end justify-center text-right font-mono">
-          <span className="text-[0.625rem] uppercase tracking-[0.3em] text-white/40">Depth</span>
+          <span className="text-[11px] uppercase tracking-[0.3em] text-white/40">Depth</span>
           <span className="mt-1 text-base tabular-nums leading-none text-white min-[1600px]:text-xl">
             <span ref={readout}>0000</span>
             <span className="ml-1 text-xs text-white/40">m</span>
@@ -107,7 +107,7 @@ export function DepthMeter() {
               onClick={() => scrollToId(s.id)}
               aria-label={`Go to ${s.name}`}
               aria-current={i === active ? "true" : undefined}
-              className="group pointer-events-auto absolute left-1/2 flex h-5 w-5 -translate-x-1/2 -translate-y-1/2 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
+              className="group pointer-events-auto absolute left-1/2 flex h-3 w-5 -translate-x-1/2 pointer-coarse:pointer-events-none -translate-y-1/2 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
               style={{ top: `${ticks[i] * 100}%` }}
             >
               <span className={`block h-px transition-all duration-300 ${i === active ? "w-3 bg-lime" : "w-1.5 bg-white/35 group-hover:w-3 group-hover:bg-white/80"}`} />

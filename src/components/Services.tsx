@@ -152,20 +152,20 @@ export function Services() {
                   {s.practice && <p className="mt-4 rounded-xl border border-neon/25 bg-neon/[0.06] px-3.5 py-3 text-[0.8125rem] leading-relaxed text-white/75">{s.practice}</p>}
                   <ul className="mt-4 flex flex-wrap gap-1.5">
                     {s.offers.map((o) => (
-                      <li key={o} className="rounded-md bg-white/[0.06] px-2 py-1 font-mono text-[0.6875rem] text-white/75 ring-1 ring-white/[0.08]">{o}</li>
+                      <li key={o} className="rounded-md bg-white/[0.06] px-2 py-1 font-mono text-[11px] text-white/75 ring-1 ring-white/[0.08]">{o}</li>
                     ))}
                   </ul>
                   <div className="mt-auto pt-5">
-                    <h4 className="border-t border-white/10 pt-4 font-mono text-[0.625rem] uppercase tracking-[0.22em] text-white/55">Already delivered in</h4>
+                    <h4 className="border-t border-white/10 pt-4 font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">Already delivered in</h4>
                     {proofGroups(s.proof).map((g) => (
                     <div key={g.label} className="mt-3">
-                    <p className="mb-2 font-mono text-[0.625rem] uppercase tracking-wider text-white/40">{g.label}</p>
+                    <p className="mb-2 font-mono text-[11px] uppercase tracking-wider text-white/40">{g.label}</p>
                     <ul className="flex flex-wrap gap-2">
                       {g.ids.map((id) => (
                         <li key={id}>
                           <button
                             onClick={() => openProject(id)}
-                            className="inline-flex items-center gap-1 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-white/80 transition hover:border-neon hover:text-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
+                            className="tap-h inline-flex items-center gap-1 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-white/80 transition hover:border-neon hover:text-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
                           >
                             {nameOf(id)} <ArrowUpRight className="h-3 w-3" aria-hidden />
                           </button>

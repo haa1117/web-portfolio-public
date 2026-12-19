@@ -47,7 +47,7 @@ export function Cursor() {
       />
       <motion.div
         aria-hidden
-        className="pointer-events-none fixed left-0 top-0 z-[199] flex items-center justify-center rounded-full border border-neon/70 font-mono text-[9px] uppercase tracking-widest text-void"
+        className="pointer-events-none fixed left-0 top-0 z-[199] flex items-center justify-center rounded-full border border-neon/70 font-mono text-[11px] uppercase tracking-widest text-void"
         style={{ x: rx, y: ry, translateX: "-50%", translateY: "-50%" }}
         animate={{
           width: label ? 76 : hover ? 54 : 34,

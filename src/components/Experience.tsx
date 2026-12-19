@@ -32,14 +32,14 @@ function Card({ job }: { job: Job }) {
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">{job.dates}</span>
           {job.current && (
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-lime/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-lime ring-1 ring-lime/30">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-lime/10 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-lime ring-1 ring-lime/30">
               <span className="h-1.5 w-1.5 rounded-full bg-lime" /> Current
             </span>
           )}
         </div>
         <h3 className={`mt-3 font-display font-bold text-white ${f ? "text-3xl sm:text-4xl" : "text-xl sm:text-2xl"}`}>
           {job.href ? (
-            <a href={job.href} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 transition hover:text-neon">
+            <a href={job.href} target="_blank" rel="noreferrer" className="tap-h group inline-flex items-center gap-2 transition hover:text-neon">
               {job.company}
               <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" aria-hidden />
             </a>

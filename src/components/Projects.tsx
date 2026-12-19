@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { flagships, groupLabel, groupOrder, library, type GroupId, type Kind, type Project } from "@/lib/data";
 import { useMounted } from "@/hooks/useMounted";
+import { CARD_SIZES, Q, remWidthFrom640 } from "@/lib/media";
 import { Chips, Cover, DownloadsChip, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { lockScroll } from "./motion/scroll";
 import { Stratum } from "./motion/Stratum";
@@ -47,7 +48,7 @@ function Card({ p, onOpen }: { p: Project; onOpen: (p: Project) => void }) {
   return (
     <article className="glass group relative flex h-full flex-col overflow-hidden rounded-2xl transition duration-300 hover:-translate-y-1 hover:border-neon/40 focus-within:border-neon/40">
       <button onClick={() => onOpen(p)} aria-label={`${p.name}: view details`} className="relative block text-left focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-neon">
-        <Cover p={p} sizes="(min-width:1280px) 400px, (min-width:768px) 33vw, 100vw" />
+        <Cover p={p} sizes={CARD_SIZES} />
         <StatusBadge status={p.status} className="absolute bottom-3 left-3 !bg-void/75" />
         <DownloadsChip value={p.downloads} className="absolute bottom-3 right-3 !bg-void/75" />
       </button>
@@ -65,7 +66,7 @@ function Card({ p, onOpen }: { p: Project; onOpen: (p: Project) => void }) {
         <div className="mt-5 flex items-center justify-between gap-2 border-t border-white/10 pt-4">
           <ProjectLinks p={p} />
         </div>
-        <button onClick={() => onOpen(p)} className="mt-1 inline-flex min-h-11 items-center self-start font-mono text-[0.6875rem] uppercase tracking-wider text-neon underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon">
+        <button onClick={() => onOpen(p)} className="tap-h mt-1 inline-flex items-center self-start font-mono text-[11px] uppercase tracking-wider text-neon underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon">
           Details &amp; screenshots
         </button>
       </div>
@@ -88,19 +89,19 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
   return (
     <motion.div className="fixed inset-0 z-[150] flex items-center justify-center bg-void/80 p-3 backdrop-blur-md sm:p-6" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={close}>
       <motion.div
-        data-lenis-prevent className="glass relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-void/90 p-6 shadow-[0_40px_140px_rgba(34,211,238,0.14)] sm:p-9"
+        data-lenis-prevent className="glass relative max-h-[92dvh] w-full max-w-3xl overflow-y-auto rounded-3xl !bg-void/95 p-6 shadow-[0_40px_140px_rgba(34,211,238,0.14)] sm:p-9"
         initial={{ y: 40, scale: 0.97, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }} exit={{ y: 30, opacity: 0 }}
         transition={{ type: "spring", stiffness: 300, damping: 30 }}
         onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={p.name}
       >
-        <button ref={closeRef} onClick={close} className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-void/70 text-white/80 transition hover:border-neon hover:text-neon" aria-label="Close details">
+        <button ref={closeRef} onClick={close} className="tap absolute right-3 top-3 z-10 flex items-center justify-center rounded-full border border-white/20 bg-void/70 text-white/80 transition hover:border-neon hover:text-neon" aria-label="Close details">
           <X className="h-4 w-4" />
         </button>
         <div className="flex items-center gap-4 pr-12">
           <ProjectIcon p={p} size={64} />
           <div className="min-w-0">
-            <h3 className="font-display text-2xl font-bold text-white sm:text-3xl">{p.name}</h3>
-            <p className="mt-1 font-mono text-[0.6875rem] uppercase tracking-widest text-neon">{groupLabel[p.group]}</p>
+            <h3 className="font-display text-xl font-bold leading-tight text-white min-[400px]:text-2xl sm:text-3xl">{p.name}</h3>
+            <p className="mt-1 font-mono text-[11px] uppercase tracking-widest text-neon">{groupLabel[p.group]}</p>
           </div>
         </div>
         <div className="mt-4 flex flex-wrap items-center gap-2">
@@ -115,19 +116,19 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         {gallery.length > 0 && (
           <div data-lenis-prevent className="mt-6 flex snap-x gap-3 overflow-x-auto pb-3" role="region" aria-label={`${p.name} screenshots`} tabIndex={0}>
             {gallery.map((g, i) => (
-              <Image key={g.src} src={g.src} alt={`${p.name} ${p.links.play ? "store graphic" : "screenshot"} ${i + 1}`} width={g.w} height={g.h} sizes="(min-width:768px) 420px, 80vw"
+              <Image key={g.src} src={g.src} alt={`${p.name} ${p.links.play ? "store graphic" : "screenshot"} ${i + 1}`} width={g.w} height={g.h} sizes={remWidthFrom640(14 * (g.w / g.h), 16 * (g.w / g.h))} quality={Q.cover}
                 className="h-56 w-auto max-w-none shrink-0 snap-start rounded-xl ring-1 ring-white/15 sm:h-64" style={{ height: undefined }} />
             ))}
           </div>
         )}
 
-        <h4 className="mt-6 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">Features</h4>
+        <h4 className="mt-6 font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">Features</h4>
         <ul className="mt-3 space-y-2">
           {p.features.map((f) => (
             <li key={f} className="flex gap-3 text-sm leading-snug text-white/70"><Check className="mt-0.5 h-4 w-4 shrink-0 text-neon" /> {f}</li>
           ))}
         </ul>
-        <h4 className="mt-6 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">Stack</h4>
+        <h4 className="mt-6 font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">Stack</h4>
         <div className="mt-3"><Chips items={p.stack} /></div>
         <div className="mt-8"><ProjectLinks p={p} size="lg" /></div>
       </motion.div>
@@ -192,18 +193,18 @@ export function Projects({ kind }: { kind: Kind }) {
           blurb={section.blurb}
         />
 
-        {/* plain wrapper (not Reveal) so the toolbar can actually stick while the library scrolls */}
+        {/* plain wrapper (not Reveal) so the toolbar can actually stick while the library scrolls. It only sticks from md up: on a phone it would take a third of the screen and sit under the nav pill. */}
         <div className="contents">
-          <div className="sticky top-20 z-30 -mx-2 mb-10 flex flex-col gap-3 rounded-2xl bg-void/80 px-2 py-3 backdrop-blur-xl md:flex-row md:items-center md:justify-between">
+          <div className="-mx-2 mb-10 flex flex-col gap-3 rounded-2xl px-2 py-3 [@media(min-width:768px)_and_(min-height:640px)]:sticky [@media(min-width:768px)_and_(min-height:640px)]:top-[calc(max(1rem,env(safe-area-inset-top))+4.25rem)] [@media(min-width:768px)_and_(min-height:640px)]:z-30 md:flex-row md:items-center md:justify-between md:bg-void/80 md:backdrop-blur-xl">
             <div role="group" aria-label={`Filter ${section.noun} by category`} className="flex flex-wrap gap-2">
               {tabs.map((t) => (
                 <button
                   key={t.id}
                   aria-pressed={filter === t.id}
                   onClick={() => setFilter(t.id)}
-                  className={`rounded-full px-4 py-2 text-[0.8125rem] font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon ${filter === t.id ? "bg-gradient-to-r from-neon to-violet text-void" : "border border-white/15 text-white/70 hover:border-white/40 hover:text-white"}`}
+                  className={`tap-h rounded-full px-4 py-2 text-[0.8125rem] font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon ${filter === t.id ? "bg-gradient-to-r from-neon to-violet text-void" : "border border-white/15 text-white/70 hover:border-white/40 hover:text-white"}`}
                 >
-                  {t.label} <span className={`ml-1 font-mono text-[0.625rem] ${filter === t.id ? "text-void/70" : "text-white/50"}`}>{t.n}</span>
+                  {t.label} <span className={`ml-1 font-mono text-[11px] ${filter === t.id ? "text-void/70" : "text-white/50"}`}>{t.n}</span>
                 </button>
               ))}
             </div>
@@ -212,7 +213,7 @@ export function Projects({ kind }: { kind: Kind }) {
               <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50" />
               <input
                 type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${section.noun}…`}
-                className="w-full rounded-full border border-white/15 bg-white/[0.04] py-2.5 pl-10 pr-4 text-sm text-white outline-none placeholder:text-white/40 focus:border-neon"
+                className="tap-h w-full rounded-full border border-white/15 bg-white/[0.04] py-2.5 pl-10 pr-4 text-base text-white outline-none sm:text-sm placeholder:text-white/40 focus:border-neon"
               />
             </label>
           </div>

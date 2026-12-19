@@ -77,7 +77,7 @@ export function CommandPalette({ open, setOpen }: { open: boolean; setOpen: (v: 
                 placeholder="Type a command or search…"
                 className="flex-1 bg-transparent text-sm text-white outline-none placeholder:text-white/35"
               />
-              <kbd className="rounded border border-white/15 px-1.5 py-0.5 font-mono text-[10px] text-white/50">esc</kbd>
+              <kbd className="rounded border border-white/15 px-1.5 py-0.5 font-mono text-[11px] text-white/50">esc</kbd>
             </div>
             <ul data-lenis-prevent className="max-h-[50vh] overflow-y-auto p-2">
               {filtered.length === 0 && <li className="px-3 py-6 text-center text-sm text-white/40">No results</li>}
@@ -92,7 +92,7 @@ export function CommandPalette({ open, setOpen }: { open: boolean; setOpen: (v: 
                   >
                     {i.icon === "hash" ? <Hash className="h-4 w-4 text-violet" /> : i.icon === "copy" ? <Copy className="h-4 w-4 text-lime" /> : <ArrowUpRight className="h-4 w-4 text-neon" />}
                     <span className="flex-1">{i.label}</span>
-                    <span className="font-mono text-[10px] text-white/35">{i.hint}</span>
+                    <span className="font-mono text-[11px] text-white/35">{i.hint}</span>
                     {idx === sel && <CornerDownLeft className="h-3.5 w-3.5 text-white/50" />}
                   </button>
                 </li>

@@ -26,7 +26,7 @@ export function Contact() {
     return () => window.removeEventListener("contact-prefill", on);
   }, []);
   const input =
-    "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-neon/70 focus:bg-white/[0.06] focus:shadow-[0_0_0_4px_rgba(34,211,238,0.1)]";
+    "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white outline-none sm:text-sm transition placeholder:text-white/30 focus:border-neon/70 focus:bg-white/[0.06] focus:shadow-[0_0_0_4px_rgba(34,211,238,0.1)]";
 
   // EmailJS credentials are the same service/template/key used by the Future Watch site contact form.
   const submit = async (e: React.FormEvent) => {
@@ -76,7 +76,7 @@ export function Contact() {
                   <Mail className="h-6 w-6" />
                 </span>
                 <span className="flex-1">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Email</span>
+                  <span className="block font-mono text-[11px] uppercase tracking-[0.25em] text-white/40">Email</span>
                   <span className="mt-1 block font-display text-lg font-semibold text-white">{site.email}</span>
                 </span>
                 <Copy className="h-4 w-4 text-white/40 transition group-hover:text-neon" />
@@ -87,7 +87,7 @@ export function Contact() {
                   <Download className="h-6 w-6" />
                 </span>
                 <span className="flex-1">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Résumé</span>
+                  <span className="block font-mono text-[11px] uppercase tracking-[0.25em] text-white/40">Résumé</span>
                   <span className="mt-1 block font-display text-lg font-semibold text-white">Download CV (PDF)</span>
                 </span>
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
@@ -98,14 +98,14 @@ export function Contact() {
                   <Briefcase className="h-6 w-6" />
                 </span>
                 <span className="flex-1">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Portfolio</span>
+                  <span className="block font-mono text-[11px] uppercase tracking-[0.25em] text-white/40">Portfolio</span>
                   <span className="mt-1 block font-display text-lg font-semibold text-white">{stats.products} products · {stats.services} services</span>
                 </span>
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
               </a>
 
               <div className="glass rounded-2xl p-3">
-                <span className="mb-1 block px-3 pt-2 font-mono text-[0.625rem] uppercase tracking-[0.25em] text-white/55">Find me online</span>
+                <span className="mb-1 block px-3 pt-2 font-mono text-[11px] uppercase tracking-[0.25em] text-white/55">Find me online</span>
                 <ul>
                   {SOCIALS.map(({ name, handle, href, Icon }) => (
                     <li key={name}>
@@ -138,22 +138,22 @@ export function Contact() {
                 <CheckCircle2 className="h-14 w-14 text-lime" aria-hidden />
                 <h3 className="mt-5 font-display text-2xl font-bold text-white">Message sent</h3>
                 <p className="mt-2 max-w-sm text-sm text-white/65">Thanks for reaching out. I&apos;ll reply to the email address you provided.</p>
-                <button onClick={() => setStatus("idle")} className="mt-6 rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white transition hover:border-neon hover:text-neon">Send another message</button>
+                <button onClick={() => setStatus("idle")} className="tap-h mt-6 rounded-full border border-white/20 px-5 py-2.5 text-sm font-medium text-white transition hover:border-neon hover:text-neon">Send another message</button>
               </div>
             ) : (
             <form onSubmit={submit} className="glass beam beam-on relative space-y-4 rounded-3xl p-7 sm:p-9">
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block">
-                  <span className="mb-2 block font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">Name</span>
+                  <span className="mb-2 block font-mono text-[11px] uppercase tracking-[0.22em] text-white/40">Name</span>
                   <input required className={input} placeholder="Your name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
                 </label>
                 <label className="block">
-                  <span className="mb-2 block font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">Email</span>
+                  <span className="mb-2 block font-mono text-[11px] uppercase tracking-[0.22em] text-white/40">Email</span>
                   <input required type="email" className={input} placeholder="you@company.com" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
                 </label>
               </div>
               <label className="block">
-                <span className="mb-2 block font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">Subject</span>
+                <span className="mb-2 block font-mono text-[11px] uppercase tracking-[0.22em] text-white/40">Subject</span>
                 <input required className={input} placeholder="What is this about?" value={form.subject} onChange={(e) => setForm({ ...form, subject: e.target.value })} />
               </label>
               <label aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden opacity-0">
@@ -161,7 +161,7 @@ export function Contact() {
                 <input tabIndex={-1} autoComplete="off" value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} />
               </label>
               <label className="block">
-                <span className="mb-2 block font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">Message</span>
+                <span className="mb-2 block font-mono text-[11px] uppercase tracking-[0.22em] text-white/40">Message</span>
                 <textarea required rows={6} className={`${input} resize-none`} placeholder="Tell me about your project…" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} />
               </label>
               <Magnetic strength={0.2}>

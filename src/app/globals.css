@@ -66,6 +66,11 @@
   color-scheme: dark;
 }
 
+/* Minimum 44 x 44 px touch target. Written in px, not rem: the root font size shrinks on very narrow screens
+   and grows on big monitors, and a target must stay 44 css px either way. */
+@utility tap { min-width: 44px; min-height: 44px; }
+@utility tap-h { min-height: 44px; }
+
 html {
   overflow-x: clip;
   scroll-behavior: smooth;
@@ -92,7 +97,7 @@ body {
 @media (min-width: 3000px) { html { font-size: 28px; } }
 @media (min-width: 4400px) { html { font-size: 36px; } }
 /* Very narrow screens (Galaxy Z Fold cover display, ~280px). */
-@media (max-width: 340px) { html { font-size: 14.5px; } }
+@media (max-width: 340px) { html { font-size: 15px; } }
 
 ::selection {
   background: rgba(34, 211, 238, 0.28);
