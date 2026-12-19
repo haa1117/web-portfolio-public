@@ -33,15 +33,6 @@ export function DownloadsChip({ value, className = "" }: { value?: string | null
   );
 }
 
-/** Marks a Future Watch product as available to acquire or license. */
-export function ForSaleTag({ className = "" }: { className?: string }) {
-  return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full bg-violet/15 px-2.5 py-1 font-mono text-[0.625rem] uppercase tracking-wider text-[#c4b5fd] ring-1 ring-violet/35 ${className}`}>
-      <Tag className="h-3 w-3" aria-hidden /> For sale
-    </span>
-  );
-}
-
 export const groupIcon: Record<GroupId, typeof Globe2> = {
   apps: Smartphone,
   games: Gamepad2,

@@ -13,7 +13,7 @@ import { toast } from "./Toaster";
 export function Contact() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "", company: "" });
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
-  // "Ask about buying" buttons elsewhere on the page pre-fill the subject and message, then scroll here.
+  // Other parts of the page can pre-fill the subject and message, then scroll here.
   useEffect(() => {
     const on = (e: Event) => {
       const d = (e as CustomEvent<{ subject?: string; message?: string }>).detail ?? {};
@@ -60,7 +60,7 @@ export function Contact() {
   return (
     <section id="contact" className="relative overflow-hidden px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHeading index="11" eyebrow="Contact" title="Let's build something remarkable." gradientFrom={2} blurb="Have a product idea, an app to ship or a site to elevate? Or want to buy or license one of our products? I'd love to hear about it." />
+        <SectionHeading index="11" eyebrow="Contact" title="Let's build something remarkable." gradientFrom={2} blurb="Have a product idea, an app to ship or a site to elevate? I'd love to hear about it." />
 
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
@@ -97,7 +97,7 @@ export function Contact() {
                 </span>
                 <span className="flex-1">
                   <span className="block font-mono text-[10px] uppercase tracking-[0.25em] text-white/40">Portfolio</span>
-                  <span className="mt-1 block font-display text-lg font-semibold text-white">{stats.products} products · {stats.services} services · {stats.forSale} for sale</span>
+                  <span className="mt-1 block font-display text-lg font-semibold text-white">{stats.products} products · {stats.services} services</span>
                 </span>
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
               </a>
@@ -125,7 +125,7 @@ export function Contact() {
                   <span className="absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-lime" />
                   <span className="relative inline-flex h-3 w-3 rounded-full bg-lime" />
                 </span>
-                Open to project enquiries, collaborations and product sales
+                Open to project enquiries and collaborations
               </div>
             </div>
           </Reveal>

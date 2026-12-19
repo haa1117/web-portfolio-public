@@ -13,7 +13,6 @@ import { Nav } from "./Nav";
 import { Education } from "./Education";
 import { ExperienceSection } from "./Experience";
 import { Featured } from "./Featured";
-import { ForSale } from "./ForSale";
 import { Projects } from "./Projects";
 import { Services } from "./Services";
 import { ParticleField } from "./ParticleField";
@@ -44,7 +43,6 @@ export function Shell() {
         <Services />
         <Marquee reverse />
         <Projects kind="product" />
-        <ForSale />
         <Projects kind="service" />
         <Websites />
         <Skills />

@@ -26,8 +26,6 @@ export type Project = {
   links: { github?: string; play?: string; appStore?: string; live?: string; liveLabel?: string; demo?: string };
   /** Google Play download count as Play shows it (e.g. "10K+"). Only set for apps with 5K+ downloads. */
   downloads?: string | null;
-  /** A Future Watch product that is available to buy or license. */
-  forSale?: boolean;
   media: { icon: string | null; hero: Img | null; shots: Img[] };
 };
 
@@ -55,8 +53,6 @@ export const stats = {
   play: products.filter((p) => p.links.play).length,
   /** Apps with a public Google Play download count (5K+). */
   downloads: products.filter((p) => p.downloads).length,
-  /** Future Watch products available to buy or license. */
-  forSale: products.filter((p) => p.forSale).length,
   platforms: 4,
   /** futurewatch.co, fwglobal.co, getkalendra.com and hiktextiles.com */
   websites: 4,
@@ -66,16 +62,4 @@ export const stats = {
 export const downloadsValue = (d?: string | null) => {
   const m = d?.match(/^(\d+)([KM])\+?$/i);
   return m ? Number(m[1]) * (m[2]!.toUpperCase() === "M" ? 1_000_000 : 1_000) : 0;
-};
-
-/** Everything that is for sale, most-downloaded first, then stable by name. */
-export const forSale = projects
-  .filter((p) => p.forSale)
-  .sort((a, b) => downloadsValue(b.downloads) - downloadsValue(a.downloads) || a.name.localeCompare(b.name));
-
-/** Where the "buy or license" button goes: the contact form, pre-filled for this product. */
-export const askToBuy = (name?: string) => {
-  if (typeof window === "undefined") return;
-  window.dispatchEvent(new CustomEvent("contact-prefill", { detail: { subject: name ? `Buying or licensing ${name}` : "Buying or licensing one of your products", message: name ? `Hi, I'm interested in acquiring or licensing ${name}. ` : "Hi, I'm interested in acquiring or licensing one of your products: " } }));
-  document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
 };

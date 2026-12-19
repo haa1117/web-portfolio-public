@@ -4,9 +4,9 @@ import { Check, Search, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { askToBuy, flagships, groupLabel, groupOrder, library, type GroupId, type Kind, type Project } from "@/lib/data";
+import { flagships, groupLabel, groupOrder, library, type GroupId, type Kind, type Project } from "@/lib/data";
 import { useMounted } from "@/hooks/useMounted";
-import { Chips, Cover, DownloadsChip, ForSaleTag, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { Chips, Cover, DownloadsChip, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const SECTIONS: Record<Kind, { id: string; index: string; eyebrow: string; noun: string; title: (n: number) => string; blurb: string; groups: Partial<Record<GroupId, string>> }> = {
@@ -48,7 +48,6 @@ function Card({ p, onOpen }: { p: Project; onOpen: (p: Project) => void }) {
         <Cover p={p} sizes="(min-width:1280px) 400px, (min-width:768px) 33vw, 100vw" />
         <StatusBadge status={p.status} className="absolute bottom-3 left-3 !bg-void/75" />
         <DownloadsChip value={p.downloads} className="absolute bottom-3 right-3 !bg-void/75" />
-        {p.forSale && <ForSaleTag className="absolute left-3 top-3 !bg-void/75 backdrop-blur-md" />}
       </button>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center gap-3">
@@ -105,7 +104,6 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <StatusBadge status={p.status} />
           <DownloadsChip value={p.downloads} />
-          {p.forSale && <ForSaleTag />}
           <Chips items={p.platforms} tone="platform" />
         </div>
         <p className="mt-5 text-base font-medium text-white/90">{p.tagline}</p>
@@ -129,17 +127,6 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         </ul>
         <h4 className="mt-6 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">Stack</h4>
         <div className="mt-3"><Chips items={p.stack} /></div>
-        {p.forSale && (
-          <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-violet/30 bg-violet/10 p-5 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h4 className="font-display text-base font-bold text-white">Interested in buying {p.name}?</h4>
-              <p className="mt-1 text-sm leading-relaxed text-white/65">This is a Future Watch product and it is available to acquire, or to license for your own business. Get in touch and we&apos;ll talk it through.</p>
-            </div>
-            <button onClick={() => { close(); setTimeout(() => askToBuy(p.name), 250); }} className="inline-flex shrink-0 items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-void transition hover:bg-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon">
-              Ask about buying
-            </button>
-          </div>
-        )}
         <div className="mt-8"><ProjectLinks p={p} size="lg" /></div>
       </motion.div>
     </motion.div>

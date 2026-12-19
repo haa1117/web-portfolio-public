@@ -48,6 +48,5 @@ export const nav = [
 /** Sections reachable from the command palette and in-page links but not shown in the top bar. */
 export const moreSections = [
   { id: "capabilities", label: "What I can build" },
-  { id: "for-sale", label: "Products for sale" },
   { id: "websites", label: "Websites" },
 ] as const;

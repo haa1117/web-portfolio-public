@@ -4,7 +4,7 @@ import { Check, Link2 } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { flagships, type Project } from "@/lib/data";
-import { Chips, DownloadsChip, ForSaleTag, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { Chips, DownloadsChip, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const ACCENT: Record<string, string> = {
@@ -112,7 +112,6 @@ function FlagshipBlock({ p, i }: { p: Project; i: number }) {
               {p.id === "hik-textiles" ? "Website" : "Flagship"}
               <StatusBadge status={p.status} />
               <DownloadsChip value={p.downloads} />
-              {p.forSale && <ForSaleTag />}
             </div>
             <h3 id={`t-${p.id}`} className="font-display text-4xl font-bold tracking-tight text-white md:text-5xl">{p.name}</h3>
             <p className="mt-3 text-lg font-medium leading-snug text-white/85 md:text-xl">{p.tagline}</p>
