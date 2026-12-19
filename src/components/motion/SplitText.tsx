@@ -46,7 +46,7 @@ function units(text: string, by: "words" | "chars") {
 
 function Scrub({ text, as = "h2", className, by = "words" }: SplitTextProps) {
   const ref = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 92%", "start 50%"] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 92%", "start 62%"] });
   const list = units(text, by);
   const n = by === "chars" ? Array.from(text.replace(/ /g, "")).length : list.length;
   let k = 0;

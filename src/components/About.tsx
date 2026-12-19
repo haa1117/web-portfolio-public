@@ -1,23 +1,12 @@
 "use client";
-import { animate, motion, useInView } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { motion, useInView } from "framer-motion";
+import { useRef } from "react";
 import { site } from "@/lib/site";
 import { stats } from "@/lib/data";
+import { Counter } from "./motion/Counter";
 import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { TiltCard } from "./TiltCard";
-
-function CountUp({ to, suffix = "" }: { to: number; suffix?: string }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: false, margin: "-60px" });
-  const [v, setV] = useState(0);
-  useEffect(() => {
-    if (!inView) { setV(0); return; } // reset so the count replays on every pass
-    const c = animate(0, to, { duration: 2.2, ease: [0.22, 1, 0.36, 1], onUpdate: (x) => setV(Math.round(x)) });
-    return () => c.stop();
-  }, [inView, to]);
-  return <span ref={ref}>{v}{suffix}</span>;
-}
 
 const TERMINAL = [
   { k: "name", v: `"${site.name}"` },
@@ -104,7 +93,7 @@ export function About() {
               <TiltCard max={6} className="glass h-full rounded-2xl p-4 sm:p-6">
                 <div className="relative z-10">
                   <div className="font-display text-5xl sm:text-6xl font-bold tracking-tight text-gradient">
-                    <CountUp to={m.n} suffix={m.s} />
+                    <Counter to={m.n} suffix={m.s} />
                   </div>
                   <div className="mt-2 text-sm font-semibold text-white sm:mt-3">{m.label}</div>
                   <div className="mt-1 text-[11px] leading-relaxed text-white/45 sm:text-xs">{m.sub}</div>

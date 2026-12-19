@@ -28,6 +28,7 @@ export function TiltCard({
   const mx = useMotionValue(-300);
   const my = useMotionValue(-300);
   const spot = useMotionTemplate`radial-gradient(420px circle at ${mx}px ${my}px, ${glow}, transparent 60%)`;
+  const glare = useMotionTemplate`radial-gradient(260px circle at ${mx}px ${my}px, rgba(255,255,255,0.22), transparent 65%)`;
   const Comp = as === "article" ? motion.article : motion.div;
 
   return (
@@ -56,6 +57,11 @@ export function TiltCard({
         style={{ background: spot }}
       />
       {children}
+      <motion.div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 z-20 rounded-[inherit] opacity-0 mix-blend-soft-light transition-opacity duration-300 group-hover:opacity-100"
+        style={{ background: glare }}
+      />
     </Comp>
   );
 }

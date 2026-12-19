@@ -1,5 +1,5 @@
 "use client";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion, useScroll } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useRef } from "react";
 import { experience, type Experience as Job } from "@/data/cv";
@@ -65,7 +65,6 @@ function Card({ job }: { job: Job }) {
 export function ExperienceSection() {
   const ref = useRef<HTMLOListElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 60%"] });
-  const h = useSpring(scrollYProgress, { stiffness: 90, damping: 24 });
   return (
     <Stratum id="experience" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-4xl">
@@ -78,7 +77,7 @@ export function ExperienceSection() {
         />
         <div className="relative">
           <div className="absolute bottom-0 left-[9px] top-2 w-px bg-white/10 md:left-[11px]" />
-          <motion.div className="absolute left-[9px] top-2 w-px origin-top bg-gradient-to-b from-neon via-violet to-magenta shadow-[0_0_12px_#22d3ee] md:left-[11px]" style={{ height: "calc(100% - 0.5rem)", scaleY: h }} />
+          <motion.div className="absolute left-[9px] top-2 w-px origin-top bg-gradient-to-b from-neon via-violet to-magenta shadow-[0_0_12px_#22d3ee] md:left-[11px]" style={{ height: "calc(100% - 0.5rem)", scaleY: scrollYProgress }} />
           <ol ref={ref} className="space-y-8 md:space-y-10">
             {experience.map((job, i) => (
               <li key={job.company} className="relative pl-9 md:pl-14">
