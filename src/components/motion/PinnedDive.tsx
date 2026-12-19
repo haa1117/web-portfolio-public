@@ -4,22 +4,31 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 
 export type DiveMode = "pin" | "flow";
 
+/** True while a text field has focus, i.e. the on-screen keyboard may be open and is shrinking the viewport. */
+export function isTyping() {
+  const a = document.activeElement as HTMLElement | null;
+  return !!a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.tagName === "SELECT" || a.isContentEditable);
+}
+
 /**
  * "pin": a tall track with a sticky one-screen stage (desktop, tall enough, motion allowed).
  * "flow": ordinary stacked layout (phones, short or narrow windows, reduced motion).
- * null until the client knows, so SSR never guesses.
+ * null until the client knows, so SSR never guesses. The decision is frozen while a field is focused: an
+ * on-screen keyboard shrinks the viewport, and flipping layouts then would collapse the tracks above the form.
  */
 export function useDiveMode(): DiveMode | null {
   const [mode, setMode] = useState<DiveMode | null>(null);
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const decide = () => setMode(!reduce.matches && window.innerWidth >= 1024 && window.innerHeight >= 660 ? "pin" : "flow");
+    const decide = () => { if (!isTyping()) setMode(!reduce.matches && window.innerWidth >= 1024 && window.innerHeight >= 660 ? "pin" : "flow"); };
     decide();
     let t = 0;
     const onResize = () => { window.clearTimeout(t); t = window.setTimeout(decide, 150); };
+    const onBlur = () => { window.clearTimeout(t); t = window.setTimeout(decide, 400); };
     window.addEventListener("resize", onResize);
+    window.addEventListener("focusout", onBlur);
     reduce.addEventListener("change", decide);
-    return () => { window.clearTimeout(t); window.removeEventListener("resize", onResize); reduce.removeEventListener("change", decide); };
+    return () => { window.clearTimeout(t); window.removeEventListener("resize", onResize); window.removeEventListener("focusout", onBlur); reduce.removeEventListener("change", decide); };
   }, []);
   return mode;
 }
@@ -79,11 +88,14 @@ export function useStackEnabled() {
   const [on, setOn] = useState(false);
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const decide = () => setOn(!reduce.matches && window.innerWidth >= 768 && window.innerHeight >= 560);
+    const decide = () => { if (!isTyping()) setOn(!reduce.matches && window.innerWidth >= 768 && window.innerHeight >= 560); };
     decide();
+    let t = 0;
+    const onBlur = () => { window.clearTimeout(t); t = window.setTimeout(decide, 400); };
     window.addEventListener("resize", decide);
+    window.addEventListener("focusout", onBlur);
     reduce.addEventListener("change", decide);
-    return () => { window.removeEventListener("resize", decide); reduce.removeEventListener("change", decide); };
+    return () => { window.clearTimeout(t); window.removeEventListener("resize", decide); window.removeEventListener("focusout", onBlur); reduce.removeEventListener("change", decide); };
   }, []);
   return on;
 }
