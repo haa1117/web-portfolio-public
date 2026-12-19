@@ -4,6 +4,7 @@ import { Check, Link2 } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { flagships, type Project } from "@/lib/data";
+import { FEATURED_SIZES, Q, focusClass, isLandscape } from "@/lib/media";
 import { Chips, DownloadsChip, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Stratum } from "./motion/Stratum";
 import { StackCard, useStackArrivals, useStackEnabled } from "./motion/PinnedDive";
@@ -27,39 +28,47 @@ const FEATURED_GROUPS = [
   { title: "Services", list: flagships.filter((p) => p.kind === "service") },
 ];
 
-/** Desktop browser frame with a thumbnail switcher (web flagships). */
-function BrowserVisual({ p, accent }: { p: Project; accent: string }) {
+/**
+ * The main visual of a case study: the 16:10 cover with a thumbnail switcher for the other shots. Web
+ * projects get a browser frame; products show the cover on its own because it already contains the device.
+ */
+function GalleryVisual({ p, accent, chrome }: { p: Project; accent: string; chrome: boolean }) {
   const all = [p.media.hero!, ...p.media.shots];
   const multi = all.length > 1;
   const [i, setI] = useState(0);
   const cur = all[i];
+  const frame = (
+    <div className="relative" style={{ aspectRatio: `${cur.w} / ${cur.h}` }}>
+      <Image key={cur.src} src={cur.src} alt={`${p.name} ${i === 0 ? "cover" : `screenshot ${i} of ${all.length - 1}`}`} fill sizes={FEATURED_SIZES} quality={Q.cover} className="object-cover" />
+    </div>
+  );
   return (
     <div className="relative">
       <div className="absolute -inset-6 rounded-[40px] opacity-25 blur-3xl" style={{ background: accent }} />
       <div className="glass relative overflow-hidden rounded-2xl shadow-2xl">
-        <div className="flex items-center gap-2 border-b border-white/10 bg-black/40 px-4 py-3">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
-          <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
-          <span className="mx-auto flex max-w-[70%] items-center gap-2 truncate rounded-md bg-white/[0.06] px-4 py-1 font-mono text-[0.6875rem] text-white/65">
-            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-lime" /> {HOST[p.id]}
-          </span>
-        </div>
-        <div className="relative" style={{ aspectRatio: `${cur.w} / ${cur.h}` }}>
-          <Image key={cur.src} src={cur.src} alt={`${p.name} screenshot ${i + 1} of ${all.length}`} fill sizes="(min-width:1024px) 640px, 100vw" className="object-cover" />
-        </div>
+        {chrome && (
+          <div className="flex items-center gap-2 border-b border-white/10 bg-black/40 px-4 py-3">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
+            <span className="mx-auto flex max-w-[70%] items-center gap-2 truncate rounded-md bg-white/[0.06] px-4 py-1 font-mono text-[11px] text-white/65">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-lime" /> {HOST[p.id]}
+            </span>
+          </div>
+        )}
+        {frame}
       </div>
-      {multi && <ul className="relative mt-4 grid gap-2" style={{ gridTemplateColumns: `repeat(${Math.min(all.length, 5)}, minmax(0, 1fr))` }} aria-label={`${p.name} screenshots`}>
-        {all.map((s, k) => (
+      {multi && <ul className="relative mt-4 grid gap-2" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(44px, 1fr))" }} aria-label={`${p.name} screenshots`}>
+        {all.slice(0, 5).map((s, k) => (
           <li key={s.src}>
             <button
               onClick={() => setI(k)}
-              aria-label={`Show ${p.name} screenshot ${k + 1}`}
+              aria-label={k === 0 ? `Show ${p.name} cover` : `Show ${p.name} screenshot ${k}`}
               aria-pressed={k === i}
-              className={`relative block w-full overflow-hidden rounded-lg ring-1 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon ${k === i ? "opacity-100 ring-2" : "opacity-55 ring-white/15 hover:opacity-90"}`}
+              className={`tap-h relative block w-full overflow-hidden rounded-lg ring-1 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon ${k === i ? "opacity-100 ring-2" : "opacity-55 ring-white/15 hover:opacity-90"}`}
               style={{ aspectRatio: "16 / 10", ...(k === i ? { ["--tw-ring-color" as string]: accent } : {}) }}
             >
-              <Image src={s.src} alt="" fill sizes="120px" className="object-cover object-top" />
+              <Image src={s.src} alt="" fill sizes="(min-width:1920px) 7vw, (min-width:1024px) 9vw, 21vw" quality={Q.thumb} className={`object-cover ${focusClass(s)}`} />
             </button>
           </li>
         ))}
@@ -88,7 +97,7 @@ function PhoneVisual({ p, accent }: { p: Project; accent: string }) {
               className={`relative overflow-hidden rounded-2xl shadow-[0_24px_60px_rgba(0,0,0,0.55)] ring-1 ring-white/15 ${center ? "z-10 w-[40%]" : "w-[30%] mb-4 sm:mb-8"}`}
               style={{ aspectRatio: `${img.w} / ${img.h}` }}
             >
-              <Image src={img.src} alt={`${p.name} Google Play graphic ${k + 1}`} fill sizes="(min-width:1024px) 220px, 40vw" className="object-cover" />
+              <Image src={img.src} alt={`${p.name} Google Play graphic ${k + 1}`} fill sizes="(min-width:1024px) 17vw, 40vw" quality={Q.cover} className="object-cover" />
             </motion.div>
           );
         })}
@@ -105,10 +114,10 @@ function FlagshipBlock({ p, i, arrivals, stack }: { p: Project; i: number; arriv
     <StackCard id={`featured-${p.id}`} index={i} arrivals={arrivals} enabled={stack}>
       <article aria-labelledby={`t-${p.id}`} className="glass rounded-[28px] p-5 sm:p-8 lg:p-12" style={{ backgroundColor: "#070912" }}>
         <div className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${flip ? "lg:[&>*:first-child]:order-2" : ""}`}>
-          {web ? <BrowserVisual p={p} accent={accent} /> : <PhoneVisual p={p} accent={accent} />}
+          {p.media.hero && isLandscape(p.media.hero) ? <GalleryVisual p={p} accent={accent} chrome={web} /> : <PhoneVisual p={p} accent={accent} />}
 
           <div>
-            <div className="mb-4 flex flex-wrap items-center gap-3 font-mono text-[0.6875rem] uppercase tracking-[0.22em]" style={{ color: accent }}>
+            <div className="mb-4 flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: accent }}>
               <span className="text-white/50">0{i + 1}</span>
               <span className="h-px w-8" style={{ background: accent }} />
               {p.id === "hik-textiles" ? "Website" : "Flagship"}
@@ -127,7 +136,7 @@ function FlagshipBlock({ p, i, arrivals, stack }: { p: Project; i: number; arriv
               </p>
             )}
 
-            <h4 className="mt-7 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">What it does</h4>
+            <h4 className="mt-7 font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">What it does</h4>
             <ul className="mt-3 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
               {p.features.slice(0, 4).map((f) => (
                 <li key={f} className="flex gap-2.5 text-[0.8125rem] leading-snug text-white/70">
@@ -138,7 +147,7 @@ function FlagshipBlock({ p, i, arrivals, stack }: { p: Project; i: number; arriv
 
             {p.highlights.length > 0 && (
               <>
-                <h4 className="mt-7 font-mono text-[0.6875rem] uppercase tracking-[0.22em] text-white/55">Engineering highlights</h4>
+                <h4 className="mt-7 font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">Engineering highlights</h4>
                 <ul className="mt-3 space-y-2">
                   {p.highlights.slice(0, 3).map((h) => (
                     <li key={h} className="border-l-2 pl-3 text-[0.8125rem] leading-snug text-white/65" style={{ borderColor: `${accent}88` }}>{h}</li>

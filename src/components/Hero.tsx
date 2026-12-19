@@ -2,6 +2,7 @@
 import { motion, useMotionValue, useSpring, useTransform, type MotionValue } from "framer-motion";
 import { ArrowDown, ArrowUpRight, Briefcase, Download, Sparkles } from "lucide-react";
 import Image from "next/image";
+import { Q, remWidthFrom640 } from "@/lib/media";
 import { useEffect, useRef } from "react";
 import { site } from "@/lib/site";
 import { projects, stats } from "@/lib/data";
@@ -235,7 +236,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
             transition={{ delay: delay + 0.9, duration: 0.9, ease }}
             className="mt-6 flex items-center gap-4"
           >
-            <span className="font-mono text-[0.625rem] uppercase tracking-[0.25em] text-white/55">Find me on</span>
+            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/55">Find me on</span>
             <SocialIcons />
           </motion.div>
 
@@ -252,7 +253,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
             ].map(([n, l]) => (
               <div key={l as string}>
                 <dt className="font-display text-3xl font-bold text-white"><Counter to={n as number} /></dt>
-                <dd className="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-white/40">{l}</dd>
+                <dd className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-white/40">{l}</dd>
               </div>
             ))}
           </motion.dl>
@@ -274,7 +275,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
                 <div key={t} className="absolute left-1/2 top-1/2 h-0 w-0" style={{ transform: `rotate(${a}deg) translateY(calc(-1 * 43cqw))` }}>
                   <div style={{ transform: `rotate(${-a}deg)` }}>
                     <div className="animate-spin-reverse [animation-duration:55s]">
-                      <span className="glass -ml-8 -mt-3 block whitespace-nowrap rounded-full px-3 py-1 font-mono text-[10px] text-white/75 max-md:hidden">{t}</span>
+                      <span className="glass -ml-8 -mt-3 block whitespace-nowrap rounded-full px-3 py-1 font-mono text-[11px] text-white/75 max-md:hidden">{t}</span>
                     </div>
                   </div>
                 </div>
@@ -292,7 +293,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
               </div>
               <div className="absolute inset-[7px] overflow-hidden rounded-full ring-1 ring-white/20">
                 <div className="absolute inset-0 bg-gradient-to-br from-neon/20 via-violet/20 to-magenta/20" />
-                <Image src="/hassan.webp" alt={site.name} fill priority sizes="260px" className="origin-[48%_27%] translate-y-[6%] scale-[1.25] object-cover" />
+                <Image src="/hassan.webp" alt={site.name} fill priority sizes="(min-width:1024px) 40vw, 36vw" className="origin-[48%_27%] translate-y-[6%] scale-[1.25] object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-void/40 via-transparent to-neon/10 mix-blend-overlay" />
               </div>
             </div>
@@ -311,7 +312,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
               >
                 <div className="animate-float" style={{ animationDelay: `${i * -1.4}s` }}>
                   <div className="glass rounded-2xl p-1.5 shadow-[0_10px_40px_rgba(139,92,246,0.25)]">
-                    <Image src={a.media.icon!} alt={`${a.name} app icon`} width={56} height={56} className="h-12 w-12 rounded-xl sm:h-14 sm:w-14" />
+                    <Image src={a.media.icon!} alt={`${a.name} app icon`} width={56} height={56} sizes={remWidthFrom640(3, 3.5)} quality={Q.icon} className="h-12 w-12 rounded-xl sm:h-14 sm:w-14" />
                   </div>
                 </div>
               </motion.div>
@@ -339,7 +340,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
         animate={{ opacity: 1 }}
         transition={{ delay: delay + 1.6 }}
         style={{ opacity: hintOpacity }}
-        className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40 transition hover:text-neon xl:flex"
+        className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 font-mono text-[11px] uppercase tracking-[0.3em] text-white/40 transition hover:text-neon xl:flex"
         aria-label="Scroll down"
       >
         Scroll

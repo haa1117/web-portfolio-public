@@ -3,6 +3,7 @@ import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import { useRef } from "react";
+import { FEATURED_SIZES } from "@/lib/media";
 import { site } from "@/lib/site";
 import { GithubIcon } from "./icons";
 import { Stratum } from "./motion/Stratum";
@@ -75,7 +76,7 @@ function BrowserCard({ s, i }: { s: (typeof SITES)[number]; i: number }) {
             </div>
             <div className="relative aspect-[16/10] overflow-hidden">
               <motion.div style={{ y: imgY }} className="absolute inset-0 h-[112%] w-full">
-                <Image src={s.img} alt={`${s.name} website`} fill sizes="(min-width:1024px) 600px, 100vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]" />
+                <Image src={s.img} alt={`${s.name} website`} fill sizes={FEATURED_SIZES} className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]" />
               </motion.div>
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-void/50 via-transparent to-transparent" />
             </div>
@@ -100,7 +101,7 @@ function BrowserCard({ s, i }: { s: (typeof SITES)[number]; i: number }) {
             href={s.url}
             target="_blank"
             rel="noreferrer"
-            className="group/l inline-flex items-center gap-3 text-sm font-semibold text-white"
+            className="group/l tap-h inline-flex items-center gap-3 text-sm font-semibold text-white"
           >
             <span className="relative">
               Visit {s.host}
@@ -111,7 +112,7 @@ function BrowserCard({ s, i }: { s: (typeof SITES)[number]; i: number }) {
             </span>
           </a>
           {s.github && (
-            <a href={s.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/75 transition hover:border-white/40 hover:text-white">
+            <a href={s.github} target="_blank" rel="noreferrer" className="tap-h inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/75 transition hover:border-white/40 hover:text-white">
               <GithubIcon className="h-4 w-4" /> Source on GitHub
             </a>
           )}
