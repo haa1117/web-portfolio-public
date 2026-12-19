@@ -92,10 +92,10 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
   const px2 = useTransform(smx, [-1, 1], [26, -26]);
   const py2 = useTransform(smy, [-1, 1], [20, -20]);
 
-  // scroll-linked layers: pinned = dive through the viewer, flow = the original parallax fade
+  // scroll-linked layers: pinned = dive through the viewer, flow = the original parallax fade.
+  // No blur filter on the scaled group: a filter makes the browser scale a rasterised bitmap, so the avatar, icons and text go soft mid-dive.
   const groupScale = useTransform([p, fit], ([v, f]: number[]) => f * (pin ? 1 + 0.45 * span(v, 0.1, 0.62) : 1));
   const groupOpacity = useTransform(p, (v) => (pin ? 1 - span(v, 0.16, 0.52) : 1 - span(v, 0, 0.8)));
-  const groupFilter = useTransform(p, (v) => (pin && v > 0.18 ? `blur(${(10 * span(v, 0.18, 0.55)).toFixed(1)}px)` : "none"));
   const textY = useTransform(p, (v) => (pin ? -60 * span(v, 0.1, 0.6) : v * 140));
   const artScale = useTransform(p, (v) => (pin ? 1 + 1.25 * span(v, 0.08, 0.58) : 1));
   const artX = useTransform(p, (v) => (pin ? 150 * span(v, 0.08, 0.6) : 0));
@@ -128,7 +128,7 @@ function HeroScene({ delay, pin, p, mx, my }: { delay: number; pin: boolean; p: 
 
       <motion.div
         ref={content}
-        style={{ scale: groupScale, opacity: groupOpacity, filter: groupFilter }}
+        style={{ scale: groupScale, opacity: groupOpacity }}
         className={`relative mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] ${pin ? "pt-16" : ""}`}
       >
         <motion.div style={{ y: textY }} className="relative z-10">
