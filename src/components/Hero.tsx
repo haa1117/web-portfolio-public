@@ -55,8 +55,8 @@ function Ring({ p, i, c }: { p: MotionValue<number>; i: number; c: string }) {
 
 /** Chapter card shown in the tunnel between the hero and About. */
 function Chapter({ p }: { p: MotionValue<number> }) {
-  const opacity = useTransform(p, (v) => bell(span(v, 0.5, 0.97)));
-  const scale = useTransform(p, (v) => 0.78 + 0.5 * span(v, 0.5, 0.97));
+  const opacity = useTransform(p, (v) => span(v, 0.42, 0.68) * (1 - span(v, 0.86, 1)));
+  const scale = useTransform(p, (v) => 0.78 + 0.45 * span(v, 0.42, 1));
   return (
     <motion.div aria-hidden className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center" style={{ opacity, scale }}>
       <span className="font-mono text-xs uppercase tracking-[0.5em] text-lime">01 / Descending</span>

@@ -53,8 +53,8 @@ export function PinnedDive({
 
   if (mode === "pin") {
     return (
-      <section id={id} ref={ref} className={`relative ${className}`} style={{ height: `${trackSvh}svh`, marginBottom: "-100svh" }} onMouseMove={onMouseMove}>
-        {/* the next section overlaps the released stage (marginBottom), so there is no dead scroll after the pin ends */}
+      <section id={id} ref={ref} className={`relative ${className}`} style={{ height: `${trackSvh}svh`, marginBottom: "-45svh" }} onMouseMove={onMouseMove}>
+        {/* the next section overlaps the tail of the released stage (marginBottom), so there is little dead scroll after the pin ends */}
         {/* overflow-clip (not hidden): clipping without making a scroll container */}
         <div className={`sticky top-0 h-svh overflow-clip ${stageClassName}`}>{children(progress)}</div>
       </section>
