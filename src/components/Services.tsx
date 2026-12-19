@@ -142,7 +142,7 @@ export function Services() {
           {SERVICES.map((s, i) => {
             const Icon = s.icon;
             return (
-              <DepthIn key={s.title} index={i} className="h-full">
+              <DepthIn key={s.title} index={i} className="h-full min-w-0">
                 <article className="glass flex h-full flex-col rounded-2xl p-6 transition hover:border-neon/40">
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-neon/20 to-violet/20 text-neon ring-1 ring-white/10">
                     <Icon className="h-5 w-5" aria-hidden />

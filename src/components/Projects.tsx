@@ -174,7 +174,7 @@ export function Projects({ kind }: { kind: Kind }) {
   const grid = (list: Project[]) => (
     <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
       {list.map((p, i) => (
-        <DepthIn key={p.id} index={i} className="h-full">
+        <DepthIn key={p.id} index={i} className="h-full min-w-0">
           <Card p={p} onOpen={setOpen} />
         </DepthIn>
       ))}
