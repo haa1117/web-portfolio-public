@@ -1,6 +1,7 @@
 "use client";
 import { MotionConfig } from "framer-motion";
-import { useState } from "react";
+import dynamic from "next/dynamic";
+import { useEffect, useState } from "react";
 import { About } from "./About";
 import { Backdrop } from "./Backdrop";
 import { CommandPalette } from "./CommandPalette";
@@ -15,23 +16,30 @@ import { ExperienceSection } from "./Experience";
 import { Featured } from "./Featured";
 import { Projects } from "./Projects";
 import { Services } from "./Services";
-import { ParticleField } from "./ParticleField";
 import { Preloader } from "./Preloader";
-import { ScrollProgress } from "./ScrollProgress";
 import { Skills } from "./Skills";
 import { Toaster } from "./Toaster";
 import { Websites } from "./Websites";
+import { DepthMeter } from "./motion/DepthMeter";
 import { SmoothScroll } from "./motion/SmoothScroll";
+
+// The canvas is not needed for first paint: split it into its own chunk and mount it when the browser is idle.
+const DepthField = dynamic(() => import("./motion/DepthField"), { ssr: false });
 
 export function Shell() {
   const [palette, setPalette] = useState(false);
+  const [late, setLate] = useState(false);
+  useEffect(() => {
+    const t = window.setTimeout(() => setLate(true), 300);
+    return () => window.clearTimeout(t);
+  }, []);
   return (
     <MotionConfig reducedMotion="user">
       <SmoothScroll />
       <Preloader />
       <Backdrop />
-      <ParticleField />
-      <ScrollProgress />
+      {late && <DepthField />}
+      <DepthMeter />
       <Cursor />
       <Nav onPalette={() => setPalette(true)} />
       <CommandPalette open={palette} setOpen={setPalette} />
