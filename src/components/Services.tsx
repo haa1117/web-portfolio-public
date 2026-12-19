@@ -1,6 +1,7 @@
 "use client";
 import { ArrowUpRight, BarChart3, Bot, Brain, Building2, Cloud, Gamepad2, Globe2, LayoutTemplate, Megaphone, Smartphone, Tv, Wrench, Workflow, type LucideIcon } from "lucide-react";
 import { projects } from "@/lib/data";
+import { scrollToId } from "./motion/scroll";
 import { Reveal, SectionHeading } from "./Reveal";
 
 type Service = {
@@ -120,8 +121,7 @@ const proofGroups = (ids: string[]) =>
 
 /** Flagships scroll to their Featured block; everything else opens in the project library. */
 function openProject(id: string) {
-  const featured = document.getElementById(`featured-${id}`);
-  if (featured) featured.scrollIntoView({ behavior: "smooth", block: "center" });
+  if (document.getElementById(`featured-${id}`)) scrollToId(`featured-${id}`, -96);
   else window.dispatchEvent(new CustomEvent("open-project", { detail: id }));
 }
 
@@ -192,7 +192,7 @@ export function Services() {
             </div>
             <a
               href="#contact"
-              onClick={(e) => { e.preventDefault(); document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" }); }}
+              onClick={(e) => { e.preventDefault(); scrollToId("contact"); }}
               className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-void transition hover:bg-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
             >
               Send a brief <ArrowUpRight className="h-4 w-4" aria-hidden />

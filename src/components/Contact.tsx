@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { stats } from "@/lib/data";
 import { site } from "@/lib/site";
 import { Magnetic } from "./Magnetic";
+import { scrollToId } from "./motion/scroll";
 import { SOCIALS } from "./SocialLinks";
 import { Reveal, SectionHeading } from "./Reveal";
 import { toast } from "./Toaster";
@@ -91,7 +92,7 @@ export function Contact() {
                 <ArrowUpRight className="h-5 w-5 text-white/40 transition group-hover:rotate-45 group-hover:text-neon" />
               </a>
 
-              <a href="#products" onClick={(e) => { e.preventDefault(); document.getElementById("products")?.scrollIntoView({ behavior: "smooth" }); }} className="glass beam group flex items-center gap-5 rounded-2xl p-6">
+              <a href="#products" onClick={(e) => { e.preventDefault(); scrollToId("products"); }} className="glass beam group flex items-center gap-5 rounded-2xl p-6">
                 <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/[0.06] text-white ring-1 ring-white/15">
                   <Briefcase className="h-6 w-6" />
                 </span>

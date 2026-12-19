@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { stats } from "@/lib/data";
 import { site } from "@/lib/site";
+import { lockScroll } from "./motion/scroll";
 
 const LINES = [
   "boot  ▸ initialising hassan.alvi/portfolio",
@@ -25,7 +26,7 @@ export function Preloader() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (seen || reduce) { setShow(false); return; }
 
-    document.documentElement.style.overflow = "hidden";
+    const unlock = lockScroll();
     const start = performance.now();
     const DURATION = 2600;
     let raf = 0;
@@ -36,17 +37,14 @@ export function Preloader() {
       setLines(Math.min(LINES.length, 1 + Math.floor(eased * LINES.length)));
       if (p < 1) raf = requestAnimationFrame(tick);
       else setTimeout(() => {
+        unlock();
         setShow(false);
         try { sessionStorage.setItem("ri-boot", "1"); } catch {}
       }, 260);
     };
     raf = requestAnimationFrame(tick);
-    return () => { cancelAnimationFrame(raf); document.documentElement.style.overflow = ""; };
+    return () => { cancelAnimationFrame(raf); unlock(); };
   }, []);
-
-  useEffect(() => {
-    if (!show) document.documentElement.style.overflow = "";
-  }, [show]);
 
   return (
     <AnimatePresence>

@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, CornerDownLeft, Copy, Hash, Search } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { moreSections, nav, site } from "@/lib/site";
+import { scrollToId } from "./motion/scroll";
 import { toast } from "./Toaster";
 
 type Item = { id: string; label: string; hint: string; icon: "hash" | "link" | "copy"; run: () => void };
@@ -16,7 +17,7 @@ export function CommandPalette({ open, setOpen }: { open: boolean; setOpen: (v: 
     () => [
       ...[...nav, ...moreSections].map((n) => ({
         id: n.id, label: `Go to ${n.label}`, hint: "section", icon: "hash" as const,
-        run: () => document.getElementById(n.id)?.scrollIntoView({ behavior: "smooth" }),
+        run: () => scrollToId(n.id),
       })),
       { id: "cv", label: "Download CV", hint: "pdf", icon: "link", run: () => window.open(site.cv, "_blank") },
       { id: "gh", label: "Open GitHub profile", hint: "external", icon: "link", run: () => window.open(site.social.github, "_blank") },
@@ -78,7 +79,7 @@ export function CommandPalette({ open, setOpen }: { open: boolean; setOpen: (v: 
               />
               <kbd className="rounded border border-white/15 px-1.5 py-0.5 font-mono text-[10px] text-white/50">esc</kbd>
             </div>
-            <ul className="max-h-[50vh] overflow-y-auto p-2">
+            <ul data-lenis-prevent className="max-h-[50vh] overflow-y-auto p-2">
               {filtered.length === 0 && <li className="px-3 py-6 text-center text-sm text-white/40">No results</li>}
               {filtered.map((i, idx) => (
                 <li key={i.id}>

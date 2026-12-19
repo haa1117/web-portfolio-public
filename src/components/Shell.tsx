@@ -21,11 +21,13 @@ import { ScrollProgress } from "./ScrollProgress";
 import { Skills } from "./Skills";
 import { Toaster } from "./Toaster";
 import { Websites } from "./Websites";
+import { SmoothScroll } from "./motion/SmoothScroll";
 
 export function Shell() {
   const [palette, setPalette] = useState(false);
   return (
     <MotionConfig reducedMotion="user">
+      <SmoothScroll />
       <Preloader />
       <Backdrop />
       <ParticleField />

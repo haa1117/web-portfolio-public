@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { ArrowUp } from "lucide-react";
 import { site } from "@/lib/site";
+import { scrollToTop } from "./motion/scroll";
 import { SocialIcons } from "./SocialLinks";
 
 export function Footer() {
@@ -18,7 +19,7 @@ export function Footer() {
         <span className="hidden md:inline">Press <kbd className="rounded border border-white/15 px-1.5 py-0.5">⌘</kbd> <kbd className="rounded border border-white/15 px-1.5 py-0.5">K</kbd> to navigate</span>
         <motion.button
           whileHover={{ y: -4 }}
-          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          onClick={scrollToTop}
           className="flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-white/70 transition hover:border-neon hover:text-neon"
         >
           Back to top <ArrowUp className="h-3.5 w-3.5" />

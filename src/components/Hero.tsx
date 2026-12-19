@@ -9,6 +9,7 @@ import { useBootDelay } from "@/hooks/useBootDelay";
 import { useScramble } from "@/hooks/useScramble";
 import { useTyped } from "@/hooks/useTyped";
 import { Magnetic } from "./Magnetic";
+import { scrollToId } from "./motion/scroll";
 import { SocialIcons } from "./SocialLinks";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -131,7 +132,7 @@ function HeroInner({ delay }: { delay: number }) {
               <a
                 href="#featured"
                 data-cursor="View"
-                onClick={(e) => { e.preventDefault(); document.getElementById("featured")?.scrollIntoView({ behavior: "smooth" }); }}
+                onClick={(e) => { e.preventDefault(); scrollToId("featured"); }}
                 className="group relative flex items-center gap-2 overflow-hidden rounded-full bg-white px-7 py-4 text-sm font-semibold text-void"
               >
                 <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-neon to-violet transition-transform duration-500 group-hover:translate-x-0" />
@@ -142,7 +143,7 @@ function HeroInner({ delay }: { delay: number }) {
             <Magnetic>
               <a
                 href="#products"
-                onClick={(e) => { e.preventDefault(); document.getElementById("products")?.scrollIntoView({ behavior: "smooth" }); }}
+                onClick={(e) => { e.preventDefault(); scrollToId("products"); }}
                 className="glass flex items-center gap-2.5 rounded-full px-7 py-4 text-sm font-semibold text-white transition hover:border-neon/50"
               >
                 <Briefcase className="h-4 w-4" /> All products
@@ -262,7 +263,7 @@ function HeroInner({ delay }: { delay: number }) {
 
       <motion.a
         href="#about"
-        onClick={(e) => { e.preventDefault(); document.getElementById("about")?.scrollIntoView({ behavior: "smooth" }); }}
+        onClick={(e) => { e.preventDefault(); scrollToId("about"); }}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: delay + 1.6 }}

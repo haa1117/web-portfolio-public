@@ -7,6 +7,7 @@ import { createPortal } from "react-dom";
 import { flagships, groupLabel, groupOrder, library, type GroupId, type Kind, type Project } from "@/lib/data";
 import { useMounted } from "@/hooks/useMounted";
 import { Chips, Cover, DownloadsChip, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { lockScroll } from "./motion/scroll";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const SECTIONS: Record<Kind, { id: string; index: string; eyebrow: string; noun: string; title: (n: number) => string; blurb: string; groups: Partial<Record<GroupId, string>> }> = {
@@ -79,14 +80,14 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
     closeRef.current?.focus();
     const k = (e: KeyboardEvent) => e.key === "Escape" && close();
     window.addEventListener("keydown", k);
-    document.documentElement.style.overflow = "hidden";
-    return () => { window.removeEventListener("keydown", k); document.documentElement.style.overflow = ""; prev?.focus?.(); };
+    const unlock = lockScroll();
+    return () => { window.removeEventListener("keydown", k); unlock(); prev?.focus?.(); };
   }, [close]);
 
   return (
     <motion.div className="fixed inset-0 z-[150] flex items-center justify-center bg-void/80 p-3 backdrop-blur-md sm:p-6" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={close}>
       <motion.div
-        className="glass relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-void/90 p-6 shadow-[0_40px_140px_rgba(34,211,238,0.14)] sm:p-9"
+        data-lenis-prevent className="glass relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-void/90 p-6 shadow-[0_40px_140px_rgba(34,211,238,0.14)] sm:p-9"
         initial={{ y: 40, scale: 0.97, opacity: 0 }} animate={{ y: 0, scale: 1, opacity: 1 }} exit={{ y: 30, opacity: 0 }}
         transition={{ type: "spring", stiffness: 300, damping: 30 }}
         onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={p.name}
@@ -111,7 +112,7 @@ function Modal({ p, close }: { p: Project; close: () => void }) {
         {p.caveat && <p className="mt-4 rounded-xl border border-violet/30 bg-violet/10 px-4 py-3 text-sm leading-relaxed text-[#ddd6fe]">{p.caveat}</p>}
 
         {gallery.length > 0 && (
-          <div className="mt-6 flex snap-x gap-3 overflow-x-auto pb-3" role="region" aria-label={`${p.name} screenshots`} tabIndex={0}>
+          <div data-lenis-prevent className="mt-6 flex snap-x gap-3 overflow-x-auto pb-3" role="region" aria-label={`${p.name} screenshots`} tabIndex={0}>
             {gallery.map((g, i) => (
               <Image key={g.src} src={g.src} alt={`${p.name} ${p.links.play ? "store graphic" : "screenshot"} ${i + 1}`} width={g.w} height={g.h} sizes="(min-width:768px) 420px, 80vw"
                 className="h-56 w-auto max-w-none shrink-0 snap-start rounded-xl ring-1 ring-white/15 sm:h-64" style={{ height: undefined }} />

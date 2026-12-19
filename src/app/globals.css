@@ -69,9 +69,13 @@
 html {
   overflow-x: clip;
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
   scroll-padding-top: 90px;
   background: var(--color-void);
 }
+
+/* Lenis owns the easing while it runs, so native smooth scrolling must stay out of its way */
+html.lenis { scroll-behavior: auto !important; }
 
 body {
   background: var(--color-void);

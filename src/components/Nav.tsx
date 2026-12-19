@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { nav, site } from "@/lib/site";
 import { useBootDelay } from "@/hooks/useBootDelay";
+import { scrollToId, useScrollLock } from "./motion/scroll";
 
 export function Nav({ onPalette }: { onPalette: () => void }) {
   const [active, setActive] = useState("home");
@@ -38,13 +39,12 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
     return () => { window.removeEventListener("scroll", schedule); window.removeEventListener("resize", schedule); clearTimeout(t); if (raf) cancelAnimationFrame(raf); };
   }, []);
 
-  useEffect(() => {
-    document.documentElement.style.overflow = open ? "hidden" : "";
-  }, [open]);
+  useScrollLock(open);
 
   const go = (id: string) => {
     setOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    // let the menu release the scroll lock before the page starts moving
+    setTimeout(() => scrollToId(id), open ? 60 : 0);
   };
 
   return (
@@ -108,6 +108,7 @@ export function Nav({ onPalette }: { onPalette: () => void }) {
       <AnimatePresence>
         {open && (
           <motion.div
+            data-lenis-prevent
             className="fixed inset-0 z-[130] flex flex-col overflow-y-auto bg-void/95 px-8 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(1.5rem,env(safe-area-inset-top))] backdrop-blur-xl"
             initial={{ clipPath: "circle(0% at 90% 5%)" }}
             animate={{ clipPath: "circle(150% at 90% 5%)" }}
