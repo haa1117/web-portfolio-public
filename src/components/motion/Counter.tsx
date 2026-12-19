@@ -9,7 +9,7 @@ import { useEffect, useRef } from "react";
 export function Counter({ to, suffix = "", duration = 2.2, className }: { to: number; suffix?: string; duration?: number; className?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const reduce = useReducedMotion();
-  const inView = useInView(ref, { once: false, margin: "-60px" });
+  const inView = useInView(ref, { once: false, margin: "0px 0px -60px 0px" });
 
   useEffect(() => {
     const node = ref.current?.firstChild;
