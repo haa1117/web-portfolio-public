@@ -1,12 +1,13 @@
 "use client";
-import { motion } from "framer-motion";
+import { motion, type MotionValue } from "framer-motion";
 import { Check, Link2 } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { flagships, type Project } from "@/lib/data";
 import { Chips, DownloadsChip, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { Stratum } from "./motion/Stratum";
-import { Reveal, SectionHeading } from "./Reveal";
+import { StackCard, useStackArrivals, useStackEnabled } from "./motion/PinnedDive";
+import { SectionHeading } from "./Reveal";
 
 const ACCENT: Record<string, string> = {
   "kalendra-website": "#fb923c",
@@ -96,13 +97,13 @@ function PhoneVisual({ p, accent }: { p: Project; accent: string }) {
   );
 }
 
-function FlagshipBlock({ p, i }: { p: Project; i: number }) {
+function FlagshipBlock({ p, i, arrivals, stack }: { p: Project; i: number; arrivals: MotionValue<number>[]; stack: boolean }) {
   const accent = ACCENT[p.id] ?? "#22d3ee";
   const web = p.id === "kalendra-website" || p.id === "al-noor" || p.id === "hik-textiles";
   const flip = i % 2 === 1;
   return (
-    <Reveal>
-      <article id={`featured-${p.id}`} aria-labelledby={`t-${p.id}`} className="glass rounded-[28px] p-5 sm:p-8 lg:p-12">
+    <StackCard id={`featured-${p.id}`} index={i} arrivals={arrivals} enabled={stack}>
+      <article aria-labelledby={`t-${p.id}`} className="glass rounded-[28px] p-5 sm:p-8 lg:p-12" style={{ backgroundColor: "#070912" }}>
         <div className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${flip ? "lg:[&>*:first-child]:order-2" : ""}`}>
           {web ? <BrowserVisual p={p} accent={accent} /> : <PhoneVisual p={p} accent={accent} />}
 
@@ -154,7 +155,20 @@ function FlagshipBlock({ p, i }: { p: Project; i: number }) {
           </div>
         </div>
       </article>
-    </Reveal>
+    </StackCard>
+  );
+}
+
+function FlagshipGroup({ title, list }: { title: string; list: Project[] }) {
+  const stack = useStackEnabled();
+  const arrivals = useStackArrivals(list.length);
+  return (
+    <div className="mb-16 last:mb-0">
+      <h3 className="mb-6 font-display text-2xl font-bold text-white md:text-3xl">{title}</h3>
+      <div>
+        {list.map((p, i) => <FlagshipBlock key={p.id} p={p} i={i} arrivals={arrivals} stack={stack} />)}
+      </div>
+    </div>
   );
 }
 
@@ -169,14 +183,7 @@ export function Featured() {
           gradientFrom={2}
           blurb="Two of our own products, then work built for others: a launch site, a ledger system that replaced a spreadsheet and a corporate site for a yarn manufacturer."
         />
-        {FEATURED_GROUPS.map((g) => (
-          <div key={g.title} className="mb-16 last:mb-0">
-            <h3 className="mb-6 font-display text-2xl font-bold text-white md:text-3xl">{g.title}</h3>
-            <div className="space-y-8 md:space-y-12">
-              {g.list.map((p, i) => <FlagshipBlock key={p.id} p={p} i={i} />)}
-            </div>
-          </div>
-        ))}
+        {FEATURED_GROUPS.map((g) => <FlagshipGroup key={g.title} title={g.title} list={g.list} />)}
       </div>
     </Stratum>
   );
