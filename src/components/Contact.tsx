@@ -8,6 +8,7 @@ import { site } from "@/lib/site";
 import { Magnetic } from "./Magnetic";
 import { scrollToId } from "./motion/scroll";
 import { SOCIALS } from "./SocialLinks";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { toast } from "./Toaster";
 
@@ -59,7 +60,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="contact" className="overflow-hidden px-5 py-28 md:px-10 md:py-40" exit={false}>
       <div className="mx-auto max-w-7xl">
         <SectionHeading index="11" eyebrow="Contact" title="Let's build something remarkable." gradientFrom={2} blurb="Have a product idea, an app to ship or a site to elevate? I'd love to hear about it." />
 
@@ -180,6 +181,6 @@ export function Contact() {
           </Reveal>
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }

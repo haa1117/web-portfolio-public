@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { flagships, type Project } from "@/lib/data";
 import { Chips, DownloadsChip, ProjectLinks, StatusBadge } from "./ProjectBits";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const ACCENT: Record<string, string> = {
@@ -159,7 +160,7 @@ function FlagshipBlock({ p, i }: { p: Project; i: number }) {
 
 export function Featured() {
   return (
-    <section id="featured" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="featured" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="03"
@@ -177,6 +178,6 @@ export function Featured() {
           </div>
         ))}
       </div>
-    </section>
+    </Stratum>
   );
 }

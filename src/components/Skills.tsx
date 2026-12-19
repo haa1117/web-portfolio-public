@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { BrainCircuit, Cloud, Code, Database, Globe, Smartphone } from "lucide-react";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { TiltCard } from "./TiltCard";
 
@@ -45,7 +46,7 @@ const GROUPS = [
 
 export function Skills() {
   return (
-    <section id="skills" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="skills" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="09"
@@ -85,6 +86,6 @@ export function Skills() {
           ))}
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }

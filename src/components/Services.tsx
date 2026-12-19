@@ -2,6 +2,7 @@
 import { ArrowUpRight, BarChart3, Bot, Brain, Building2, Cloud, Gamepad2, Globe2, LayoutTemplate, Megaphone, Smartphone, Tv, Wrench, Workflow, type LucideIcon } from "lucide-react";
 import { projects } from "@/lib/data";
 import { scrollToId } from "./motion/scroll";
+import { Stratum } from "./motion/Stratum";
 import { DepthIn, Reveal, SectionHeading } from "./Reveal";
 
 type Service = {
@@ -127,7 +128,7 @@ function openProject(id: string) {
 
 export function Services() {
   return (
-    <section id="capabilities" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="capabilities" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="04"
@@ -200,6 +201,6 @@ export function Services() {
           </div>
         </Reveal>
       </div>
-    </section>
+    </Stratum>
   );
 }

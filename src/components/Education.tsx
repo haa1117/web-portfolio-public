@@ -3,6 +3,7 @@ import { ArrowUpRight, Award, GraduationCap, Trophy } from "lucide-react";
 import { useState } from "react";
 import { GithubIcon } from "./icons";
 import { aitchison, agroScan, COURSES_SHOWN, earlierProjects, giki, leadership } from "@/data/cv";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { TiltCard } from "./TiltCard";
 
@@ -12,7 +13,7 @@ export function Education() {
   const [all, setAll] = useState(false);
   const courses = all ? giki.courses : giki.courses.slice(0, COURSES_SHOWN);
   return (
-    <section id="education" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="education" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading index="10" eyebrow="Education" title="Data science foundations, applied." gradientFrom={2} blurb="A BS in Data Science, a final-year AI + IoT project, and earlier data and ML work behind the shipped products above." />
 
@@ -111,6 +112,6 @@ export function Education() {
           </Reveal>
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }

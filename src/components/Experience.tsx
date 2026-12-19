@@ -3,6 +3,7 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useRef } from "react";
 import { experience, type Experience as Job } from "@/data/cv";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { TiltCard } from "./TiltCard";
 
@@ -66,7 +67,7 @@ export function ExperienceSection() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 60%"] });
   const h = useSpring(scrollYProgress, { stiffness: 90, damping: 24 });
   return (
-    <section id="experience" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="experience" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-4xl">
         <SectionHeading
           index="02"
@@ -96,6 +97,6 @@ export function ExperienceSection() {
           </ol>
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }

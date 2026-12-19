@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useRef } from "react";
 import { site } from "@/lib/site";
 import { GithubIcon } from "./icons";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const SITES = [
@@ -123,7 +124,7 @@ function BrowserCard({ s, i }: { s: (typeof SITES)[number]; i: number }) {
 
 export function Websites() {
   return (
-    <section id="websites" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="websites" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index="08"
@@ -136,6 +137,6 @@ export function Websites() {
           {SITES.map((s, i) => <BrowserCard key={s.name} s={s} i={i} />)}
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }

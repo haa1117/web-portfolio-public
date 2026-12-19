@@ -8,6 +8,7 @@ import { flagships, groupLabel, groupOrder, library, type GroupId, type Kind, ty
 import { useMounted } from "@/hooks/useMounted";
 import { Chips, Cover, DownloadsChip, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { lockScroll } from "./motion/scroll";
+import { Stratum } from "./motion/Stratum";
 import { DepthIn, Reveal, SectionHeading } from "./Reveal";
 
 const SECTIONS: Record<Kind, { id: string; index: string; eyebrow: string; noun: string; title: (n: number) => string; blurb: string; groups: Partial<Record<GroupId, string>> }> = {
@@ -181,7 +182,7 @@ export function Projects({ kind }: { kind: Kind }) {
   );
 
   return (
-    <section id={section.id} className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id={section.id} className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           index={section.index}
@@ -241,6 +242,6 @@ export function Projects({ kind }: { kind: Kind }) {
         <p className="mt-16 text-center text-sm text-white/55">{flagships.filter((p) => p.kind === kind).map((p) => p.name).join(", ")}: featured above.</p>
         {mounted && createPortal(<AnimatePresence>{open && <Modal p={open} close={() => setOpen(null)} />}</AnimatePresence>, document.body)}
       </div>
-    </section>
+    </Stratum>
   );
 }

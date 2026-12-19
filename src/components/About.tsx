@@ -3,6 +3,7 @@ import { animate, motion, useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/lib/site";
 import { stats } from "@/lib/data";
+import { Stratum } from "./motion/Stratum";
 import { Reveal, SectionHeading } from "./Reveal";
 import { TiltCard } from "./TiltCard";
 
@@ -72,7 +73,7 @@ export function About() {
     { n: stats.websites, s: "", label: "Websites shipped", sub: "Product, studio, corporate and launch sites" },
   ];
   return (
-    <section id="about" className="relative px-5 py-28 md:px-10 md:py-40">
+    <Stratum id="about" className="px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <SectionHeading index="01" eyebrow="About" title="Data scientist by degree, product builder by practice." gradientFrom={3} />
         <div className="grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr]">
@@ -113,6 +114,6 @@ export function About() {
           ))}
         </div>
       </div>
-    </section>
+    </Stratum>
   );
 }
