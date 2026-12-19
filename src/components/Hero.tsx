@@ -29,10 +29,10 @@ function Mesh({ p, pin }: { p: MotionValue<number>; pin: boolean }) {
   const opacity = useTransform(p, (v) => (pin ? 1 - 0.8 * span(v, 0.1, 0.7) : 1));
   return (
     <motion.div aria-hidden className="pointer-events-none absolute inset-0" style={{ scale, opacity }}>
-      <div className="absolute -right-[8%] top-[6%] h-[54vmin] w-[54vmin] animate-aurora rounded-full bg-violet/25 blur-[110px]" />
-      <div className="absolute -left-[6%] bottom-[4%] h-[46vmin] w-[46vmin] animate-aurora rounded-full bg-neon/15 blur-[120px] [animation-delay:-7s] [animation-direction:alternate-reverse]" />
-      <div className="absolute bottom-[8%] right-[22%] h-[30vmin] w-[30vmin] animate-aurora rounded-full bg-lime/[0.07] blur-[110px] [animation-delay:-12s]" />
-      <div className="absolute right-[2%] top-1/2 aspect-square h-[78vmin] -translate-y-1/2 animate-spin-slow rounded-full bg-[conic-gradient(from_0deg,transparent_0deg,rgba(34,211,238,0.16)_70deg,transparent_140deg,rgba(139,92,246,0.18)_230deg,transparent_300deg)] opacity-70 blur-2xl [animation-duration:70s] max-lg:hidden" />
+      <div className="absolute -right-[8%] top-[6%] h-[78vmin] w-[78vmin] animate-aurora rounded-full bg-[radial-gradient(closest-side,rgba(139,92,246,0.3),transparent)]" />
+      <div className="absolute -left-[6%] bottom-[4%] h-[68vmin] w-[68vmin] animate-aurora rounded-full bg-[radial-gradient(closest-side,rgba(34,211,238,0.18),transparent)] [animation-delay:-7s] [animation-direction:alternate-reverse]" />
+      <div className="absolute bottom-[8%] right-[22%] h-[46vmin] w-[46vmin] animate-aurora rounded-full bg-[radial-gradient(closest-side,rgba(163,230,53,0.09),transparent)] [animation-delay:-12s]" />
+      <div className="absolute right-[2%] top-1/2 aspect-square h-[78vmin] -translate-y-1/2 animate-spin-slow rounded-full bg-[conic-gradient(from_0deg,transparent_0deg,rgba(34,211,238,0.16)_70deg,transparent_140deg,rgba(139,92,246,0.18)_230deg,transparent_300deg)] opacity-70 [mask-image:radial-gradient(closest-side,#000_40%,transparent)] [animation-duration:70s] max-lg:hidden" />
     </motion.div>
   );
 }
