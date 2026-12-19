@@ -2,7 +2,7 @@
 import { ArrowUpRight, BarChart3, Bot, Brain, Building2, Cloud, Gamepad2, Globe2, LayoutTemplate, Megaphone, Smartphone, Tv, Wrench, Workflow, type LucideIcon } from "lucide-react";
 import { projects } from "@/lib/data";
 import { scrollToId } from "./motion/scroll";
-import { Reveal, SectionHeading } from "./Reveal";
+import { DepthIn, Reveal, SectionHeading } from "./Reveal";
 
 type Service = {
   title: string;
@@ -141,7 +141,7 @@ export function Services() {
           {SERVICES.map((s, i) => {
             const Icon = s.icon;
             return (
-              <Reveal key={s.title} delay={(i % 3) * 0.06}>
+              <DepthIn key={s.title} index={i} className="h-full">
                 <article className="glass flex h-full flex-col rounded-2xl p-6 transition hover:border-neon/40">
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-neon/20 to-violet/20 text-neon ring-1 ring-white/10">
                     <Icon className="h-5 w-5" aria-hidden />
@@ -175,7 +175,7 @@ export function Services() {
                     ))}
                   </div>
                 </article>
-              </Reveal>
+              </DepthIn>
             );
           })}
         </div>

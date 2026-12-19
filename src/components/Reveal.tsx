@@ -1,6 +1,7 @@
 "use client";
-import { motion, type Variants } from "framer-motion";
+import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import { SplitText } from "./motion/SplitText";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -32,48 +33,28 @@ export function Reveal({
   );
 }
 
-/** Word-by-word masked reveal for headings. */
-export function SplitHeading({
-  text,
-  className,
-  gradientFrom,
-}: {
-  text: string;
-  className?: string;
-  /** word index from which the text uses the gradient */
-  gradientFrom?: number;
-}) {
-  const words = text.split(" ");
-  const container: Variants = {
-    hidden: {},
-    show: { transition: { staggerChildren: 0.07 } },
-  };
-  const word: Variants = {
-    hidden: { y: "110%", rotate: 4, opacity: 0 },
-    show: { y: 0, rotate: 0, opacity: 1, transition: { duration: 0.9, ease } },
-  };
+/**
+ * Card entrance with depth: each card tips up out of perspective, a row cascading by column.
+ * Transform + opacity only, so a long grid stays cheap.
+ */
+export function DepthIn({ children, index = 0, cols = 3, className }: { children: ReactNode; index?: number; cols?: number; className?: string }) {
   return (
-    <motion.h2
+    <motion.div
       className={className}
-      variants={container}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: false, margin: "-80px" }}
-      aria-label={text}
+      style={{ transformPerspective: 1100, transformOrigin: "50% 100%" }}
+      initial={{ opacity: 0, y: 56, rotateX: 14, scale: 0.95 }}
+      whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
+      viewport={{ once: false, margin: "0px 0px -6% 0px" }}
+      transition={{ duration: 0.9, delay: (index % cols) * 0.09, ease: [0.16, 1, 0.3, 1] }}
     >
-      {words.map((w, i) => (
-        <span key={i} className="inline-block overflow-hidden pb-[0.12em] align-bottom" aria-hidden>
-          <motion.span
-            variants={word}
-            className={`inline-block ${gradientFrom !== undefined && i >= gradientFrom ? "text-gradient-anim" : ""}`}
-          >
-            {w}
-            {i < words.length - 1 ? " " : ""}
-          </motion.span>
-        </span>
-      ))}
-    </motion.h2>
+      {children}
+    </motion.div>
   );
+}
+
+/** Word-by-word masked reveal for headings (kept for call sites that only need a heading). */
+export function SplitHeading({ text, className, gradientFrom }: { text: string; className?: string; gradientFrom?: number }) {
+  return <SplitText as="h2" text={text} className={className} gradientFrom={gradientFrom} />;
 }
 
 export function SectionHeading({
@@ -104,7 +85,8 @@ export function SectionHeading({
           <span>{eyebrow}</span>
         </div>
       </Reveal>
-      <SplitHeading
+      <SplitText
+        as="h2"
         text={title}
         gradientFrom={gradientFrom}
         className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-5xl md:text-6xl"

@@ -8,7 +8,7 @@ import { flagships, groupLabel, groupOrder, library, type GroupId, type Kind, ty
 import { useMounted } from "@/hooks/useMounted";
 import { Chips, Cover, DownloadsChip, ProjectIcon, ProjectLinks, StatusBadge } from "./ProjectBits";
 import { lockScroll } from "./motion/scroll";
-import { Reveal, SectionHeading } from "./Reveal";
+import { DepthIn, Reveal, SectionHeading } from "./Reveal";
 
 const SECTIONS: Record<Kind, { id: string; index: string; eyebrow: string; noun: string; title: (n: number) => string; blurb: string; groups: Partial<Record<GroupId, string>> }> = {
   product: {
@@ -172,17 +172,10 @@ export function Projects({ kind }: { kind: Kind }) {
 
   const grid = (list: Project[]) => (
     <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-      {list.map((p) => (
-        <motion.div
-          key={p.id}
-          className="h-full"
-          initial={{ opacity: 0, y: 32 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, margin: "-40px" }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        >
+      {list.map((p, i) => (
+        <DepthIn key={p.id} index={i} className="h-full">
           <Card p={p} onOpen={setOpen} />
-        </motion.div>
+        </DepthIn>
       ))}
     </div>
   );
