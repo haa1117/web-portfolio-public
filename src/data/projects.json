@@ -48,25 +48,40 @@
    "media": {
     "icon": "/projects/2d-turbo-racing/app-icon-0f351a24.webp",
     "hero": {
-     "src": "/projects/2d-turbo-racing/cover.webp",
+     "src": "/projects/2d-turbo-racing/cover-681c6272.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/2d-turbo-racing/w1.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/2d-turbo-racing/s1-04c5c839.webp",
+      "w": 1920,
+      "h": 938
      },
      {
-      "src": "/projects/2d-turbo-racing/w2.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/2d-turbo-racing/s2-d2412f4d.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/2d-turbo-racing/w3.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/2d-turbo-racing/s3-f37f6f9a.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/2d-turbo-racing/s4-9a15e202.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/2d-turbo-racing/s5-6e70b75d.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/2d-turbo-racing/s6-13d6b341.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -110,25 +125,35 @@
    "media": {
     "icon": "/projects/animal-ringtone/app-icon-0a3657e8.webp",
     "hero": {
-     "src": "/projects/animal-ringtone/cover.webp",
+     "src": "/projects/animal-ringtone/cover-15ec1cfc.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/animal-ringtone/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/animal-ringtone/s1-32a6a802.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/animal-ringtone/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/animal-ringtone/s2-b2c51021.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/animal-ringtone/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/animal-ringtone/s3-7c2b7856.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/animal-ringtone/s4-f6db28f5.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/animal-ringtone/s5-b56e6dbf.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -164,35 +189,35 @@
    "media": {
     "icon": "/projects/securelock/app-icon-2b74fdce.webp",
     "hero": {
-     "src": "/projects/securelock/cover.webp",
+     "src": "/projects/securelock/cover-4d333edb.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/securelock/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/securelock/s1-29184ace.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/securelock/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/securelock/s2-bfd7a8ed.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/securelock/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/securelock/s3-b6296fd2.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/securelock/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/securelock/s4-8cb69308.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/securelock/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/securelock/s5-b3a34b87.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -236,25 +261,35 @@
    "media": {
     "icon": "/projects/sleep-sounds/app-icon-ae05fdcb.webp",
     "hero": {
-     "src": "/projects/sleep-sounds/cover.webp",
+     "src": "/projects/sleep-sounds/cover-436b1897.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/sleep-sounds/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/sleep-sounds/s1-fe4d2e75.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/sleep-sounds/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/sleep-sounds/s2-16fd6e64.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/sleep-sounds/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/sleep-sounds/s3-8f170ef2.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/sleep-sounds/s4-8e1eb250.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/sleep-sounds/s5-1bb38f1b.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -288,35 +323,35 @@
    "media": {
     "icon": "/projects/directions/app-icon-baa81eec.webp",
     "hero": {
-     "src": "/projects/directions/cover.webp",
+     "src": "/projects/directions/cover-b36ae56e.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/directions/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/directions/s1-356f265c.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/directions/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/directions/s2-791cb836.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/directions/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/directions/s3-066b82db.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/directions/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/directions/s4-49dd8529.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/directions/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/directions/s5-4e0b54b3.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -362,25 +397,40 @@
    "media": {
     "icon": "/projects/doc-reader/app-icon.webp",
     "hero": {
-     "src": "/projects/doc-reader/cover.webp",
+     "src": "/projects/doc-reader/cover-a166d0b9.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/doc-reader/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/doc-reader/s1-d71cbf4e.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/doc-reader/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/doc-reader/s2-6956db7f.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/doc-reader/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/doc-reader/s3-0f997fe4.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/doc-reader/s4-ba9ae4e3.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/doc-reader/s5-13be95cf.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/doc-reader/s6-868155bc.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -415,35 +465,40 @@
    "media": {
     "icon": "/projects/draw-music/app-icon-e8183256.webp",
     "hero": {
-     "src": "/projects/draw-music/cover.webp",
+     "src": "/projects/draw-music/cover-567f87dc.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/draw-music/p1.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/draw-music/s1-62202f20.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/draw-music/p2.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/draw-music/s2-9cd81353.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/draw-music/p3.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/draw-music/s3-be7d9913.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/draw-music/p4.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/draw-music/s4-71f6426d.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/draw-music/p5.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/draw-music/s5-733f68ff.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/draw-music/s6-82c72fbc.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -487,25 +542,30 @@
    "media": {
     "icon": "/projects/fluentta-ai/app-icon-a39657e8.webp",
     "hero": {
-     "src": "/projects/fluentta-ai/cover.webp",
+     "src": "/projects/fluentta-ai/cover-96d2ae7b.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/fluentta-ai/s1.webp",
-      "w": 435,
-      "h": 900
+      "src": "/projects/fluentta-ai/s1-113922c9.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/fluentta-ai/s2.webp",
-      "w": 435,
-      "h": 900
+      "src": "/projects/fluentta-ai/s2-3959374b.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/fluentta-ai/s3.webp",
-      "w": 435,
-      "h": 900
+      "src": "/projects/fluentta-ai/s3-5df0f985.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/fluentta-ai/s4-8fabec4b.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -540,35 +600,35 @@
    "media": {
     "icon": "/projects/footprint/app-icon-362bfeab.webp",
     "hero": {
-     "src": "/projects/footprint/cover.webp",
+     "src": "/projects/footprint/cover-a247c12a.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/footprint/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/footprint/s1-7c60acb7.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/footprint/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/footprint/s2-c7562ac3.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/footprint/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/footprint/s3-358ccfba.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/footprint/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/footprint/s4-bbc130cf.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/footprint/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/footprint/s5-63ca2dcd.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -612,25 +672,30 @@
    "media": {
     "icon": "/projects/smart-transfer/app-icon.webp",
     "hero": {
-     "src": "/projects/smart-transfer/cover.webp",
+     "src": "/projects/smart-transfer/cover-07263e88.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/smart-transfer/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/smart-transfer/s1-c548cb23.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/smart-transfer/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/smart-transfer/s2-935e9197.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/smart-transfer/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/smart-transfer/s3-0aacc8b4.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/smart-transfer/s4-4caef845.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -674,25 +739,50 @@
    "media": {
     "icon": "/projects/hangman/app-icon-17b40df8.webp",
     "hero": {
-     "src": "/projects/hangman/cover.webp",
+     "src": "/projects/hangman/cover-5fb0cc91.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/hangman/w1.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/hangman/s1-deb0955d.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/hangman/w2.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/hangman/s2-734358c7.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/hangman/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/hangman/s3-92f4de71.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/hangman/s4-a068d25d.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/hangman/s5-ec6c4c13.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/hangman/s6-440d7e62.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/hangman/s7-7078f659.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/hangman/s8-e71a9708.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -735,25 +825,40 @@
    "media": {
     "icon": "/projects/heads-up-to-go/app-icon-928f14f1.webp",
     "hero": {
-     "src": "/projects/heads-up-to-go/cover.webp",
+     "src": "/projects/heads-up-to-go/cover-6a0c7145.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/heads-up-to-go/w1.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/heads-up-to-go/s1-3041644b.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/heads-up-to-go/w2.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/heads-up-to-go/s2-3b5a0446.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/heads-up-to-go/w3.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/heads-up-to-go/s3-ef0f96fe.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/heads-up-to-go/s4-198e9aa5.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/heads-up-to-go/s5-457ee9e6.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/heads-up-to-go/s6-176e4dec.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -804,35 +909,50 @@
    "media": {
     "icon": "/projects/hearthboard/app-icon.webp",
     "hero": {
-     "src": "/projects/hearthboard/cover.webp",
+     "src": "/projects/hearthboard/cover-c077f848.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/hearthboard/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/hearthboard/s1-28a11b2f.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/hearthboard/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/hearthboard/s2-133daf14.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/hearthboard/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/hearthboard/s3-662f9bbe.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/hearthboard/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/hearthboard/s4-a52a9b24.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/hearthboard/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/hearthboard/s5-c1a0870e.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/hearthboard/s6-69e59f65.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/hearthboard/s7-037ec735.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/hearthboard/s8-a6686ef5.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -886,35 +1006,40 @@
    "media": {
     "icon": "/projects/kalendra-ai/app-icon-f3858026.webp",
     "hero": {
-     "src": "/projects/kalendra-ai/cover.webp",
+     "src": "/projects/kalendra-ai/cover-5c7b8584.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/kalendra-ai/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/kalendra-ai/s1-3145ae07.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/kalendra-ai/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/kalendra-ai/s2-b853d7f5.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/kalendra-ai/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/kalendra-ai/s3-88e512b0.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/kalendra-ai/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/kalendra-ai/s4-a73339ad.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/kalendra-ai/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/kalendra-ai/s5-b55cc760.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/kalendra-ai/s6-7a3790df.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -961,25 +1086,40 @@
    "media": {
     "icon": "/projects/ledgerwise/app-icon-6b938076.webp",
     "hero": {
-     "src": "/projects/ledgerwise/cover.webp",
+     "src": "/projects/ledgerwise/cover-fd1f08a1.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/ledgerwise/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/ledgerwise/s1-4864a34c.webp",
+      "w": 1080,
+      "h": 2400
      },
      {
-      "src": "/projects/ledgerwise/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/ledgerwise/s2-9f5cea87.webp",
+      "w": 1080,
+      "h": 2400
      },
      {
-      "src": "/projects/ledgerwise/p3.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/ledgerwise/s3-b23d3ae2.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ledgerwise/s4-cda7cbb3.webp",
+      "w": 1080,
+      "h": 2400
+     },
+     {
+      "src": "/projects/ledgerwise/s5-795e5a55.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ledgerwise/s6-52427cad.webp",
+      "w": 1080,
+      "h": 2400
      }
     ]
    },
@@ -1023,25 +1163,35 @@
    "media": {
     "icon": "/projects/loan-emi/app-icon.webp",
     "hero": {
-     "src": "/projects/loan-emi/cover.webp",
+     "src": "/projects/loan-emi/cover-dc6373ce.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/loan-emi/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/loan-emi/s1-affb9b8a.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/loan-emi/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/loan-emi/s2-12ac1a00.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/loan-emi/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/loan-emi/s3-709478e7.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/loan-emi/s4-767a77d3.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/loan-emi/s5-1c8f1009.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1086,25 +1236,45 @@
    "media": {
     "icon": "/projects/minesweeper/app-icon-b43ce8fd.webp",
     "hero": {
-     "src": "/projects/minesweeper/cover.webp",
+     "src": "/projects/minesweeper/cover-2c2243be.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/minesweeper/w1.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/minesweeper/s1-f97fabb0.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/minesweeper/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/minesweeper/s2-b7554e3f.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/minesweeper/s2.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/minesweeper/s3-9e0f4c28.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/minesweeper/s4-0ad5997e.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/minesweeper/s5-c74ec08a.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/minesweeper/s6-0229e418.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/minesweeper/s7-94d54bbc.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -1143,30 +1313,35 @@
    "media": {
     "icon": "/projects/mosquito-smash/app-icon-f6ccb40e.webp",
     "hero": {
-     "src": "/projects/mosquito-smash/cover.webp",
+     "src": "/projects/mosquito-smash/cover-e5e61ba0.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/mosquito-smash/s1.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/mosquito-smash/s1-b17a2a1c.webp",
+      "w": 1200,
+      "h": 1500
      },
      {
-      "src": "/projects/mosquito-smash/s2.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/mosquito-smash/s2-b0119f89.webp",
+      "w": 1200,
+      "h": 1500
      },
      {
-      "src": "/projects/mosquito-smash/s3.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/mosquito-smash/s3-f9e2b555.webp",
+      "w": 1200,
+      "h": 1500
      },
      {
-      "src": "/projects/mosquito-smash/s4.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/mosquito-smash/s4-224fb374.webp",
+      "w": 1200,
+      "h": 1500
+     },
+     {
+      "src": "/projects/mosquito-smash/s5-5db48a10.webp",
+      "w": 1200,
+      "h": 1500
      }
     ]
    },
@@ -1211,25 +1386,30 @@
    "media": {
     "icon": "/projects/pulse-burnout/app-icon.webp",
     "hero": {
-     "src": "/projects/pulse-burnout/cover.webp",
+     "src": "/projects/pulse-burnout/cover-988a448c.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/pulse-burnout/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulse-burnout/s1-b0f653e2.webp",
+      "w": 1242,
+      "h": 2208
      },
      {
-      "src": "/projects/pulse-burnout/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulse-burnout/s2-bfb7d8d0.webp",
+      "w": 1242,
+      "h": 2208
      },
      {
-      "src": "/projects/pulse-burnout/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulse-burnout/s3-a9e071dc.webp",
+      "w": 1242,
+      "h": 2208
+     },
+     {
+      "src": "/projects/pulse-burnout/s4-8da34817.webp",
+      "w": 1242,
+      "h": 2208
      }
     ]
    },
@@ -1273,25 +1453,35 @@
    "media": {
     "icon": "/projects/pulsebp/app-icon-932c873a.webp",
     "hero": {
-     "src": "/projects/pulsebp/cover.webp",
+     "src": "/projects/pulsebp/cover-48fe9a80.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/pulsebp/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulsebp/s1-1c881b50.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/pulsebp/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulsebp/s2-4070a0a0.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/pulsebp/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/pulsebp/s3-660a7ee4.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/pulsebp/s4-ccd311fc.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/pulsebp/s5-1730588c.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1335,25 +1525,35 @@
    "media": {
     "icon": "/projects/quietfan/app-icon-9f4388a0.webp",
     "hero": {
-     "src": "/projects/quietfan/cover.webp",
+     "src": "/projects/quietfan/cover-e393c855.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/quietfan/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/quietfan/s1-d31602dd.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/quietfan/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/quietfan/s2-41098526.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/quietfan/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/quietfan/s3-366fc193.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/quietfan/s4-4cbdca7f.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/quietfan/s5-8945b58b.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1398,25 +1598,35 @@
    "media": {
     "icon": "/projects/resetta/app-icon-193eac69.webp",
     "hero": {
-     "src": "/projects/resetta/cover.webp",
+     "src": "/projects/resetta/cover-e9fc2a5e.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/resetta/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/resetta/s1-bc990acb.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/resetta/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/resetta/s2-4e252a8b.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/resetta/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/resetta/s3-25224bf7.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/resetta/s4-ed0471f5.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/resetta/s5-a30828b9.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1463,25 +1673,35 @@
    "media": {
     "icon": "/projects/slim-track/app-icon-9bdbead2.webp",
     "hero": {
-     "src": "/projects/slim-track/cover.webp",
+     "src": "/projects/slim-track/cover-1f6702c8.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/slim-track/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/slim-track/s1-f5479418.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/slim-track/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/slim-track/s2-7a0a8dab.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/slim-track/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/slim-track/s3-b6b5f5dc.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/slim-track/s4-7c118a87.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/slim-track/s5-e0a30d4b.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1514,25 +1734,35 @@
    "media": {
     "icon": "/projects/smart-stud-finder-detector/app-icon-92c8c128.webp",
     "hero": {
-     "src": "/projects/smart-stud-finder-detector/cover.webp",
+     "src": "/projects/smart-stud-finder-detector/cover-10525772.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/smart-stud-finder-detector/s2.webp",
-      "w": 540,
-      "h": 960
+      "src": "/projects/smart-stud-finder-detector/s1-08933efe.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/smart-stud-finder-detector/s3.webp",
-      "w": 540,
-      "h": 960
+      "src": "/projects/smart-stud-finder-detector/s2-1bd35e4e.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/smart-stud-finder-detector/s4.webp",
-      "w": 540,
-      "h": 960
+      "src": "/projects/smart-stud-finder-detector/s3-078855f2.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/smart-stud-finder-detector/s4-6e9b6f2a.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/smart-stud-finder-detector/s5-a29d7e75.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -1576,25 +1806,35 @@
    "media": {
     "icon": "/projects/speaker-cleaner/app-icon-671f5dc9.webp",
     "hero": {
-     "src": "/projects/speaker-cleaner/cover.webp",
+     "src": "/projects/speaker-cleaner/cover-13f058fd.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/speaker-cleaner/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/speaker-cleaner/s1-86cfe1a3.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/speaker-cleaner/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/speaker-cleaner/s2-77b62c37.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/speaker-cleaner/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/speaker-cleaner/s3-340ae7a5.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/speaker-cleaner/s4-572839dd.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/speaker-cleaner/s5-3bdbae7a.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1642,23 +1882,33 @@
    "media": {
     "icon": "/projects/tranquil/app-icon-0cd7a969.webp",
     "hero": {
-     "src": "/projects/tranquil/cover.webp",
+     "src": "/projects/tranquil/cover-4fff4494.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/tranquil/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/tranquil/s1-a0d0dc2d.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/tranquil/s2.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/tranquil/s2-39899c2c.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/tranquil/s3.webp",
+      "src": "/projects/tranquil/s3-bd5424ed.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/tranquil/s4-fe7feda0.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/tranquil/s5-06040d3b.webp",
       "w": 1170,
       "h": 2532
      }
@@ -1707,25 +1957,35 @@
    "media": {
     "icon": "/projects/volume-booster/app-icon.webp",
     "hero": {
-     "src": "/projects/volume-booster/cover.webp",
+     "src": "/projects/volume-booster/cover-0383ba08.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/volume-booster/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/volume-booster/s1-c5f9d08b.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/volume-booster/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/volume-booster/s2-0f77d0d9.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/volume-booster/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/volume-booster/s3-c829d77f.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/volume-booster/s4-23c56d58.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/volume-booster/s5-8bb097ed.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1760,35 +2020,35 @@
    "media": {
     "icon": "/projects/world-of-words/app-icon-0acbeb68.webp",
     "hero": {
-     "src": "/projects/world-of-words/cover.webp",
+     "src": "/projects/world-of-words/cover-3de3306d.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/world-of-words/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/world-of-words/s1-eb3184b5.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/world-of-words/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/world-of-words/s2-a2b743d7.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/world-of-words/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/world-of-words/s3-6bcbe1b7.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/world-of-words/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/world-of-words/s4-5944d0a0.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/world-of-words/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/world-of-words/s5-bc67bac1.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1832,25 +2092,40 @@
    "media": {
     "icon": "/projects/would-you-rather/app-icon-83231b0c.webp",
     "hero": {
-     "src": "/projects/would-you-rather/cover.webp",
+     "src": "/projects/would-you-rather/cover-9de8de41.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/would-you-rather/w1.webp",
-      "w": 1100,
-      "h": 619
+      "src": "/projects/would-you-rather/s1-d027d256.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/would-you-rather/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/would-you-rather/s2-65d08f6d.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/would-you-rather/s2.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/would-you-rather/s3-9d270a39.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/would-you-rather/s4-0eb5bf8b.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/would-you-rather/s5-524a92c4.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/would-you-rather/s6-dde136fb.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -1885,35 +2160,50 @@
    "media": {
     "icon": "/projects/yogalates/app-icon-e797cd35.webp",
     "hero": {
-     "src": "/projects/yogalates/cover.webp",
+     "src": "/projects/yogalates/cover-fa49f64a.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/yogalates/p1.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/yogalates/s1-77431125.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/yogalates/p2.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/yogalates/s2-103084a1.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/yogalates/p3.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/yogalates/s3-87dd7f9e.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/yogalates/p4.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/yogalates/s4-fae37714.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/yogalates/p5.webp",
-      "w": 563,
-      "h": 1000
+      "src": "/projects/yogalates/s5-894fb0c1.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/yogalates/s6-933b9b49.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/yogalates/s7-0b69c915.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/yogalates/s8-45ca8e2a.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -1947,35 +2237,40 @@
    "media": {
     "icon": "/projects/bruh-box/app-icon-e0ccdbf6.webp",
     "hero": {
-     "src": "/projects/bruh-box/cover.webp",
+     "src": "/projects/bruh-box/cover-15b009e6.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/bruh-box/p1.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/bruh-box/s1-4e89f78d.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/bruh-box/p2.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/bruh-box/s2-04eda0e1.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/bruh-box/p3.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/bruh-box/s3-fb9f1d4a.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/bruh-box/p4.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/bruh-box/s4-550c8507.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/bruh-box/p5.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/bruh-box/s5-5303e88a.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/bruh-box/s6-7c375327.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2013,30 +2308,40 @@
    "media": {
     "icon": "/projects/photo-editor/app-icon-f5ac9948.webp",
     "hero": {
-     "src": "/projects/photo-editor/cover.webp",
+     "src": "/projects/photo-editor/cover-29c6d235.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/photo-editor/s1.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/photo-editor/s1-8cc03d5b.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/photo-editor/s2.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/photo-editor/s2-683acc43.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/photo-editor/s3.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/photo-editor/s3-3781d123.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/photo-editor/s4.webp",
-      "w": 450,
-      "h": 1000
+      "src": "/projects/photo-editor/s4-92bcc84e.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/photo-editor/s5-aee80efc.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/photo-editor/s6-1229efa1.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2074,30 +2379,35 @@
    "media": {
     "icon": "/projects/whistle-panic/app-icon-879c1985.webp",
     "hero": {
-     "src": "/projects/whistle-panic/cover.webp",
+     "src": "/projects/whistle-panic/cover-9b816027.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/whistle-panic/s1.webp",
-      "w": 390,
-      "h": 844
+      "src": "/projects/whistle-panic/s1-ce654e94.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/whistle-panic/s2.webp",
-      "w": 390,
-      "h": 844
+      "src": "/projects/whistle-panic/s2-e932e7a1.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/whistle-panic/s3.webp",
-      "w": 390,
-      "h": 844
+      "src": "/projects/whistle-panic/s3-02b8eeae.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/whistle-panic/s4.webp",
-      "w": 390,
-      "h": 844
+      "src": "/projects/whistle-panic/s4-b401ee25.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/whistle-panic/s5-1075cd60.webp",
+      "w": 1080,
+      "h": 1920
      }
     ]
    },
@@ -2134,25 +2444,40 @@
    "media": {
     "icon": "/projects/ludo-pow/app-icon-742f712c.webp",
     "hero": {
-     "src": "/projects/ludo-pow/cover.webp",
+     "src": "/projects/ludo-pow/cover-669deb12.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/ludo-pow/s2.webp",
-      "w": 1400,
-      "h": 788
+      "src": "/projects/ludo-pow/s1-e098b69e.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/ludo-pow/s3.webp",
-      "w": 1400,
-      "h": 788
+      "src": "/projects/ludo-pow/s2-0b8ad703.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/ludo-pow/s4.webp",
-      "w": 1400,
-      "h": 788
+      "src": "/projects/ludo-pow/s3-9537b23d.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ludo-pow/s4-de61a3a3.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ludo-pow/s5-58df9519.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ludo-pow/s6-8c3f60ae.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2189,30 +2514,40 @@
    "media": {
     "icon": "/projects/ghost-detector/app-icon-3cd1dc71.webp",
     "hero": {
-     "src": "/projects/ghost-detector/cover.webp",
+     "src": "/projects/ghost-detector/cover-16491ee6.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/ghost-detector/s1.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/ghost-detector/s1-c0983745.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/ghost-detector/s2.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/ghost-detector/s2-22d0ca77.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/ghost-detector/s3.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/ghost-detector/s3-a7f346be.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/ghost-detector/s4.webp",
-      "w": 540,
-      "h": 675
+      "src": "/projects/ghost-detector/s4-975fe824.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/ghost-detector/s5-3dc645b6.webp",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "src": "/projects/ghost-detector/s6-a2eb84f7.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2268,24 +2603,44 @@
     },
     "shots": [
      {
-      "src": "/projects/kalendra-website/s1.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/kalendra-website/s1-693f429a.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/kalendra-website/s2.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/kalendra-website/s2-941b331a.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/kalendra-website/s3.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/kalendra-website/s3-10dc6d29.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/kalendra-website/s4.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/kalendra-website/s4-6e32441c.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/kalendra-website/s5-dd599259.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/kalendra-website/s6-31d19e4d.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/kalendra-website/s7-d97a5961.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/kalendra-website/s8-2b114396.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2337,30 +2692,45 @@
    "media": {
     "icon": "/projects/al-noor/app-icon.webp",
     "hero": {
-     "src": "/projects/al-noor/cover.webp",
+     "src": "/projects/al-noor/cover-fb44a597.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/al-noor/s1.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/al-noor/s1-6bda0cd9.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/al-noor/s2.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/al-noor/s2-b90eae19.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/al-noor/s3.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/al-noor/s3-8a7a601a.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/al-noor/s4.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/al-noor/s4-086dfb52.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/al-noor/s5-90755537.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/al-noor/s6-a00b8469.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/al-noor/s7-98f61c1f.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2408,19 +2778,44 @@
     },
     "shots": [
      {
-      "src": "/projects/hik-textiles/s1.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/hik-textiles/s1-d567de33.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/hik-textiles/s2.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/hik-textiles/s2-b762c7a1.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/hik-textiles/s3.webp",
-      "w": 1000,
-      "h": 625
+      "src": "/projects/hik-textiles/s3-6e898cdc.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/hik-textiles/s4-b093aaf9.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/hik-textiles/s5-77932e50.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/hik-textiles/s6-cc4d9c20.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/hik-textiles/s7-1aea2a9b.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/hik-textiles/s8-e5076172.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -2458,25 +2853,35 @@
    "media": {
     "icon": "/projects/2d-mario/app-icon.webp",
     "hero": {
-     "src": "/projects/2d-mario/cover.webp",
+     "src": "/projects/2d-mario/cover-ac28808f.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/2d-mario/s1.webp",
-      "w": 900,
-      "h": 528
+      "src": "/projects/2d-mario/s1-fb092639.webp",
+      "w": 2000,
+      "h": 1176
      },
      {
-      "src": "/projects/2d-mario/s2.webp",
-      "w": 900,
-      "h": 528
+      "src": "/projects/2d-mario/s2-77ca246f.webp",
+      "w": 2000,
+      "h": 1176
      },
      {
-      "src": "/projects/2d-mario/s3.webp",
-      "w": 900,
-      "h": 528
+      "src": "/projects/2d-mario/s3-4e375d8c.webp",
+      "w": 2000,
+      "h": 1176
+     },
+     {
+      "src": "/projects/2d-mario/s4-961f8545.webp",
+      "w": 2000,
+      "h": 1176
+     },
+     {
+      "src": "/projects/2d-mario/s5-9ea3767f.webp",
+      "w": 2000,
+      "h": 1176
      }
     ]
    },
@@ -2524,19 +2929,34 @@
     },
     "shots": [
      {
-      "src": "/projects/agro-scan/s1.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/agro-scan/s1-d716b159.webp",
+      "w": 2000,
+      "h": 1779
      },
      {
-      "src": "/projects/agro-scan/s2.webp",
-      "w": 900,
-      "h": 597
+      "src": "/projects/agro-scan/s2-42fe617c.webp",
+      "w": 2000,
+      "h": 1374
      },
      {
-      "src": "/projects/agro-scan/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/agro-scan/s3-62fc806a.webp",
+      "w": 2000,
+      "h": 1326
+     },
+     {
+      "src": "/projects/agro-scan/s4-241ac1fe.webp",
+      "w": 2000,
+      "h": 1389
+     },
+     {
+      "src": "/projects/agro-scan/s5-90b6cf1d.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/agro-scan/s6-5615e0e9.webp",
+      "w": 2000,
+      "h": 1528
      }
     ]
    },
@@ -2584,19 +3004,39 @@
     },
     "shots": [
      {
-      "src": "/projects/ai-lms/s1.webp",
-      "w": 900,
-      "h": 741
+      "src": "/projects/ai-lms/s1-f00a6770.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/ai-lms/s2.webp",
-      "w": 900,
-      "h": 742
+      "src": "/projects/ai-lms/s2-8e0fd71f.webp",
+      "w": 2000,
+      "h": 1650
      },
      {
-      "src": "/projects/ai-lms/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-lms/s3-021091ae.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-lms/s4-fbbf81fc.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-lms/s5-33ab6eb5.webp",
+      "w": 2000,
+      "h": 1736
+     },
+     {
+      "src": "/projects/ai-lms/s6-14d7c1c0.webp",
+      "w": 2000,
+      "h": 1646
+     },
+     {
+      "src": "/projects/ai-lms/s7-475365cb.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2642,19 +3082,24 @@
     },
     "shots": [
      {
-      "src": "/projects/ai-metrics-visualizer/s1.webp",
-      "w": 701,
-      "h": 900
+      "src": "/projects/ai-metrics-visualizer/s1-75c0c8ec.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/ai-metrics-visualizer/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-metrics-visualizer/s2-be757411.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/ai-metrics-visualizer/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-metrics-visualizer/s3-483f2e99.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-metrics-visualizer/s4-d59f87a8.webp",
+      "w": 2000,
+      "h": 2569
      }
     ]
    },
@@ -2702,19 +3147,34 @@
     },
     "shots": [
      {
-      "src": "/projects/ai-voice-assistant/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-voice-assistant/s1-45f0580d.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/ai-voice-assistant/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-voice-assistant/s2-72a761fb.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/ai-voice-assistant/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/ai-voice-assistant/s3-0c3e9445.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-voice-assistant/s4-7e59509f.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-voice-assistant/s5-60635337.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/ai-voice-assistant/s6-ca0dbb6f.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2761,19 +3221,29 @@
     },
     "shots": [
      {
-      "src": "/projects/chatbotx/s1.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/chatbotx/s1-9b2ffcf9.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/chatbotx/s2.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/chatbotx/s2-a684a9a6.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/chatbotx/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/chatbotx/s3-05b124de.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/chatbotx/s4-9970b8a0.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/chatbotx/s5-12b27a23.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2821,19 +3291,34 @@
     },
     "shots": [
      {
-      "src": "/projects/code-spark/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/code-spark/s1-93107997.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/code-spark/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/code-spark/s2-0ebc1a06.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/code-spark/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/code-spark/s3-7dfbbf9f.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/code-spark/s4-d0b7286b.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/code-spark/s5-a30da30e.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/code-spark/s6-da14b40a.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2881,19 +3366,29 @@
     },
     "shots": [
      {
-      "src": "/projects/docu-scan/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/docu-scan/s1-9160f0a3.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/docu-scan/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/docu-scan/s2-f6c20ce6.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/docu-scan/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/docu-scan/s3-a782360a.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/docu-scan/s4-6f0d0289.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/docu-scan/s5-c203e6f6.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -2940,19 +3435,29 @@
     },
     "shots": [
      {
-      "src": "/projects/edul-insights/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/edul-insights/s1-f9304925.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/edul-insights/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/edul-insights/s2-73b38ecf.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/edul-insights/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/edul-insights/s3-c12fcbcd.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/edul-insights/s4-911723ba.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/edul-insights/s5-891533b0.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -3000,19 +3505,34 @@
     },
     "shots": [
      {
-      "src": "/projects/event-nest/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/event-nest/s1-4e866362.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/event-nest/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/event-nest/s2-ef607c86.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/event-nest/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/event-nest/s3-74b7d1e6.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/event-nest/s4-415a91dd.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/event-nest/s5-77dd712d.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/event-nest/s6-ba24510d.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -3054,25 +3574,40 @@
    "media": {
     "icon": "/projects/fin-flow/app-icon-fcaed679.webp",
     "hero": {
-     "src": "/projects/fin-flow/cover.webp",
+     "src": "/projects/fin-flow/cover-556c582b.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/fin-flow/s1.webp",
-      "w": 900,
-      "h": 652
+      "src": "/projects/fin-flow/s1-5feb67cb.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/fin-flow/s2.webp",
-      "w": 900,
-      "h": 443
+      "src": "/projects/fin-flow/s2-22ca3730.webp",
+      "w": 2000,
+      "h": 1449
      },
      {
-      "src": "/projects/fin-flow/s3.webp",
-      "w": 900,
-      "h": 618
+      "src": "/projects/fin-flow/s3-3186043c.webp",
+      "w": 2000,
+      "h": 1374
+     },
+     {
+      "src": "/projects/fin-flow/s4-ad0fcafa.webp",
+      "w": 2000,
+      "h": 906
+     },
+     {
+      "src": "/projects/fin-flow/s5-bca4c3af.webp",
+      "w": 2000,
+      "h": 985
+     },
+     {
+      "src": "/projects/fin-flow/s6-5d9edbfb.webp",
+      "w": 2000,
+      "h": 1374
      }
     ]
    },
@@ -3120,19 +3655,29 @@
     },
     "shots": [
      {
-      "src": "/projects/fleet-track/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/fleet-track/s1-72d5eb17.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/fleet-track/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/fleet-track/s2-8b38051b.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/fleet-track/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/fleet-track/s3-5edfce21.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fleet-track/s4-754b39db.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fleet-track/s5-b2561b97.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -3181,19 +3726,44 @@
     },
     "shots": [
      {
-      "src": "/projects/price-matic/s1.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/price-matic/s1-3ec067cb.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/price-matic/s2.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/price-matic/s2-13d6c369.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/price-matic/s3.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/price-matic/s3-5622b3e3.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/price-matic/s4-797cde0a.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/price-matic/s5-88af885c.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/price-matic/s6-be35541c.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/price-matic/s7-8411ef1d.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/price-matic/s8-d6eca42f.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3242,19 +3812,29 @@
     },
     "shots": [
      {
-      "src": "/projects/research-assistant-x/s1.webp",
-      "w": 894,
-      "h": 900
+      "src": "/projects/research-assistant-x/s1-317c338e.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/research-assistant-x/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/research-assistant-x/s2-5380104c.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/research-assistant-x/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/research-assistant-x/s3-9fadf648.webp",
+      "w": 2000,
+      "h": 2014
+     },
+     {
+      "src": "/projects/research-assistant-x/s4-5b316a83.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/research-assistant-x/s5-f1bcbc72.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -3302,19 +3882,44 @@
     },
     "shots": [
      {
-      "src": "/projects/modern-dashboard/s1.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/modern-dashboard/s1-f1b229d5.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/modern-dashboard/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/modern-dashboard/s2-c1b78ff6.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/modern-dashboard/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/modern-dashboard/s3-11053708.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/modern-dashboard/s4-f9cc413e.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/modern-dashboard/s5-27a75fae.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/modern-dashboard/s6-d0bafa36.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/modern-dashboard/s7-28144d95.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/modern-dashboard/s8-1e144bca.webp",
+      "w": 2000,
+      "h": 1250
      }
     ]
    },
@@ -3358,25 +3963,50 @@
    "media": {
     "icon": "/projects/mood-screen/app-icon-45fde0df.webp",
     "hero": {
-     "src": "/projects/mood-screen/cover.webp",
+     "src": "/projects/mood-screen/cover-ea56675b.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/mood-screen/s1.webp",
-      "w": 415,
-      "h": 900
+      "src": "/projects/mood-screen/s1-aa9e1819.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/mood-screen/s2.webp",
-      "w": 415,
-      "h": 900
+      "src": "/projects/mood-screen/s2-1e2d5f72.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/mood-screen/s3.webp",
-      "w": 900,
-      "h": 506
+      "src": "/projects/mood-screen/s3-fb1b1f8f.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/mood-screen/s4-e8ad8d6d.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/mood-screen/s5-fcbb35f3.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/mood-screen/s6-3c1b082c.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/mood-screen/s7-6d4ba53e.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/mood-screen/s8-7dcc3b7a.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3418,25 +4048,50 @@
    "media": {
     "icon": "/projects/truth-or-lie/app-icon-0883b4e6.webp",
     "hero": {
-     "src": "/projects/truth-or-lie/cover.webp",
+     "src": "/projects/truth-or-lie/cover-5866716c.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/truth-or-lie/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/truth-or-lie/s1-6545fbe3.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/truth-or-lie/s2.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/truth-or-lie/s2-9441ede9.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/truth-or-lie/s3.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/truth-or-lie/s3-92c02fb1.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/truth-or-lie/s4-b4940ccf.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/truth-or-lie/s5-254c27ef.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/truth-or-lie/s6-4485e9cd.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/truth-or-lie/s7-b75ef5df.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/truth-or-lie/s8-98468e64.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -3479,25 +4134,30 @@
    "media": {
     "icon": "/projects/world-clock/app-icon-51ddc08e.webp",
     "hero": {
-     "src": "/projects/world-clock/cover.webp",
+     "src": "/projects/world-clock/cover-acdcb955.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/world-clock/s1.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/world-clock/s1-1fa4857a.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/world-clock/s2.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/world-clock/s2-d93303de.webp",
+      "w": 1920,
+      "h": 1080
      },
      {
-      "src": "/projects/world-clock/s3.webp",
-      "w": 1600,
-      "h": 900
+      "src": "/projects/world-clock/s3-83adbaa9.webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "src": "/projects/world-clock/s4-8d1be1df.webp",
+      "w": 1920,
+      "h": 1080
      }
     ]
    },
@@ -3546,19 +4206,44 @@
     },
     "shots": [
      {
-      "src": "/projects/future-watch/s1.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/future-watch/s1-fa938067.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/future-watch/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/future-watch/s2-b19640aa.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/future-watch/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/future-watch/s3-d85bded4.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/future-watch/s4-abadc735.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/future-watch/s5-ec3ef533.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/future-watch/s6-2fbf7d32.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/future-watch/s7-1f904c6b.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/future-watch/s8-244ea343.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3601,25 +4286,50 @@
    "media": {
     "icon": "/projects/fw-global/app-icon-eb153916.webp",
     "hero": {
-     "src": "/projects/fw-global/cover.webp",
+     "src": "/projects/fw-global/cover-7cc0f697.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/fw-global/s1.webp",
-      "w": 431,
-      "h": 900
+      "src": "/projects/fw-global/s1-c3100497.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/fw-global/s2.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/fw-global/s2-9f6642d5.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/fw-global/s3.webp",
-      "w": 900,
-      "h": 562
+      "src": "/projects/fw-global/s3-b545d003.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fw-global/s4-0006e0d4.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fw-global/s5-9392abf6.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fw-global/s6-8f0083d4.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fw-global/s7-1dae77ab.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/fw-global/s8-a83ab54f.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3659,25 +4369,50 @@
    "media": {
     "icon": "/projects/inside-the-boathouse/app-icon-a03763cb.webp",
     "hero": {
-     "src": "/projects/inside-the-boathouse/cover.webp",
+     "src": "/projects/inside-the-boathouse/cover-2e3dddf8.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/inside-the-boathouse/s2.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/inside-the-boathouse/s1-f832a3e9.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/inside-the-boathouse/s3.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/inside-the-boathouse/s2-436e2268.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/inside-the-boathouse/s4.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/inside-the-boathouse/s3-3e67eea2.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s4-a3db1962.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s5-9f6837d5.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s6-168aec1c.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s7-79c47389.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s8-d98f00dc.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3716,30 +4451,40 @@
    "media": {
     "icon": "/projects/lumen-touch/app-icon-89b6eab8.webp",
     "hero": {
-     "src": "/projects/lumen-touch/cover.webp",
+     "src": "/projects/lumen-touch/cover-2bc26292.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/lumen-touch/s1.webp",
-      "w": 540,
-      "h": 960
+      "src": "/projects/lumen-touch/s1-76c1de5b.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/lumen-touch/s2.webp",
-      "w": 540,
-      "h": 960
+      "src": "/projects/lumen-touch/s2-0e0d59b4.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/lumen-touch/s3.webp",
-      "w": 540,
-      "h": 1023
+      "src": "/projects/lumen-touch/s3-1d2809fa.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/lumen-touch/s4.webp",
-      "w": 540,
-      "h": 1023
+      "src": "/projects/lumen-touch/s4-91ad7f6f.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/lumen-touch/s5-2011afeb.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/lumen-touch/s6-69a9beb2.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3783,19 +4528,34 @@
     },
     "shots": [
      {
-      "src": "/projects/lumen-touch-website/s2.webp",
-      "w": 1400,
-      "h": 875
+      "src": "/projects/lumen-touch-website/s1-6ceb1b7a.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/lumen-touch-website/s3.webp",
-      "w": 540,
-      "h": 1169
+      "src": "/projects/lumen-touch-website/s2-36b751fa.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/lumen-touch-website/s4.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/lumen-touch-website/s3-dde0b937.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/lumen-touch-website/s4-1b4b682f.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/lumen-touch-website/s5-e1b79e5e.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/lumen-touch-website/s6-86680680.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3835,25 +4595,40 @@
    "media": {
     "icon": "/projects/vault/app-icon-3a1390ed.webp",
     "hero": {
-     "src": "/projects/vault/cover.webp",
+     "src": "/projects/vault/cover-c4369a65.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/vault/s1.webp",
-      "w": 540,
-      "h": 1274
+      "src": "/projects/vault/s1-917ff50d.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/vault/s2.webp",
-      "w": 540,
-      "h": 1080
+      "src": "/projects/vault/s2-f2fcc8d5.webp",
+      "w": 1170,
+      "h": 2760
      },
      {
-      "src": "/projects/vault/s3.webp",
-      "w": 540,
-      "h": 1171
+      "src": "/projects/vault/s3-9aa89466.webp",
+      "w": 1170,
+      "h": 2340
+     },
+     {
+      "src": "/projects/vault/s4-2cc7b353.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vault/s5-038ea687.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vault/s6-b1eb106c.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3893,19 +4668,44 @@
     },
     "shots": [
      {
-      "src": "/projects/vault-website/s1.webp",
-      "w": 540,
-      "h": 1274
+      "src": "/projects/vault-website/s1-760fa098.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/vault-website/s2.webp",
-      "w": 540,
-      "h": 1080
+      "src": "/projects/vault-website/s2-4e277c25.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/vault-website/s3.webp",
-      "w": 540,
-      "h": 1171
+      "src": "/projects/vault-website/s3-461da6ef.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vault-website/s4-4645022e.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vault-website/s5-31df553b.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vault-website/s6-54b146e4.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vault-website/s7-043a157c.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vault-website/s8-a875028f.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -3945,30 +4745,40 @@
    "media": {
     "icon": "/projects/vango/app-icon-912f0636.webp",
     "hero": {
-     "src": "/projects/vango/cover.webp",
+     "src": "/projects/vango/cover-64f64858.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/vango/s1.webp",
-      "w": 508,
-      "h": 1100
+      "src": "/projects/vango/s1-859419d6.webp",
+      "w": 1080,
+      "h": 1920
      },
      {
-      "src": "/projects/vango/s2.webp",
-      "w": 508,
-      "h": 1100
+      "src": "/projects/vango/s2-f182ef1a.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/vango/s3.webp",
-      "w": 508,
-      "h": 1100
+      "src": "/projects/vango/s3-c5a9be9f.webp",
+      "w": 1170,
+      "h": 2532
      },
      {
-      "src": "/projects/vango/s4.webp",
-      "w": 495,
-      "h": 1045
+      "src": "/projects/vango/s4-2d7a1cbd.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vango/s5-05542f9f.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vango/s6-4d97b589.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -4005,25 +4815,50 @@
    "media": {
     "icon": "/projects/vango-website/app-icon.webp",
     "hero": {
-     "src": "/projects/vango-website/cover.webp",
+     "src": "/projects/vango-website/cover-ef4276ba.webp",
      "w": 2400,
      "h": 1500
     },
     "shots": [
      {
-      "src": "/projects/vango-website/s2.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/vango-website/s1-e1e331a5.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/vango-website/s3.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/vango-website/s2-dccfab59.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/vango-website/s4.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/vango-website/s3-67b7d860.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vango-website/s4-2bc2adde.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vango-website/s5-879ac964.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vango-website/s6-6f6b56d5.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/vango-website/s7-7f949597.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/vango-website/s8-2896f597.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -4067,19 +4902,34 @@
     },
     "shots": [
      {
-      "src": "/projects/medireport/s2.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/medireport/s1-9ffb0856.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/medireport/s3.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/medireport/s2-c217e46d.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/medireport/s4.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/medireport/s3-bc86d935.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/medireport/s4-da19937a.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/medireport/s5-3854d36a.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/medireport/s6-038c6f1e.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
@@ -4128,19 +4978,44 @@
     },
     "shots": [
      {
-      "src": "/projects/acctvinza/s2.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/acctvinza/s1-b5928417.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/acctvinza/s3.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/acctvinza/s2-581a8e0c.webp",
+      "w": 2000,
+      "h": 1250
      },
      {
-      "src": "/projects/acctvinza/s4.webp",
-      "w": 1600,
-      "h": 1000
+      "src": "/projects/acctvinza/s3-c808f616.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/acctvinza/s4-894662e0.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/acctvinza/s5-2719ca2a.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/acctvinza/s6-5c6f4492.webp",
+      "w": 2000,
+      "h": 1250
+     },
+     {
+      "src": "/projects/acctvinza/s7-b5d80cb2.webp",
+      "w": 1170,
+      "h": 2532
+     },
+     {
+      "src": "/projects/acctvinza/s8-3831df1b.webp",
+      "w": 1170,
+      "h": 2532
      }
     ]
    },
