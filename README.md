@@ -37,7 +37,9 @@ scroll progress bar · reduced-motion support.
 - Product names, taglines and store links follow the store listings. Coming-soon products have no store or web links.
 - `links.demo` points to the hosted build served by the Future Watch website's build; its files are not copied into this repo. The current address is a preview deployment and needs updating when the website is deployed.
 - Every GitHub link points to `https://github.com/haa1117/<repo>-public`; create new showcase repos before deploying.
-- Images are optimised WebP in `public/projects/<slug>/` (`icon`, `hero`, phone shots `p1…`, screenshots `s1…`).
+- Images are WebP in `public/projects/<slug>/`: `cover.webp` (2400 x 1500, 16:10, `media.hero`; the frame is always 16:10 so a cover is never cropped), `app-icon.webp` (512 or 1024 square, `media.icon`; drawn at 40-64 px and served at the right size by `next/image`), then gallery shots (`p1…` phone, `s1…` screenshots). Record each file's real `w`/`h` in `projects.json` so frames reserve their space.
+- A project without a cover shows its phone shots or, failing that, an accent gradient with its icon. Replaced images get a **new file name**: `next/image` caches optimised variants per URL, so overwriting a file in place would keep serving the old picture. `images.deviceSizes` / `imageSizes` / `qualities` in `next.config.ts` and the `sizes` helpers in `src/lib/media.ts` are tuned for 1x to 3x displays; add a quality to `qualities` before using it on an `<Image>`.
+- Touch targets use the `tap` / `tap-h` utilities (44 px minimum, in px so very narrow screens and big monitors keep them).
 
 ## Contact form
 
