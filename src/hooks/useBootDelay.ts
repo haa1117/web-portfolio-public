@@ -8,7 +8,7 @@ export function useBootDelay() {
     let seen = false;
     try { seen = sessionStorage.getItem("ri-boot") === "1"; } catch {}
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setD(seen || reduce ? 0.1 : 3.0);
+    setD(seen || reduce ? 0.1 : 2.45);
   }, []);
   return d;
 }

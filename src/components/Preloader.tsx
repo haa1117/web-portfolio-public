@@ -1,5 +1,5 @@
 "use client";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, animate, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { stats } from "@/lib/data";
 import { site } from "@/lib/site";
@@ -27,23 +27,25 @@ export function Preloader() {
     if (seen || reduce) { setShow(false); return; }
 
     const unlock = lockScroll();
-    const start = performance.now();
-    const DURATION = 2600;
-    let raf = 0;
-    const tick = (t: number) => {
-      const p = Math.min(1, (t - start) / DURATION);
-      const eased = 1 - Math.pow(1 - p, 3);
-      setPct(Math.round(eased * 100));
-      setLines(Math.min(LINES.length, 1 + Math.floor(eased * LINES.length)));
-      if (p < 1) raf = requestAnimationFrame(tick);
-      else setTimeout(() => {
-        unlock();
-        setShow(false);
-        try { sessionStorage.setItem("ri-boot", "1"); } catch {}
-      }, 260);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => { cancelAnimationFrame(raf); unlock(); };
+    let timer = 0;
+    // count 0 -> 100 over 1.9s, hold briefly, then the exit flies the camera through the logo into the hero
+    const count = animate(0, 100, {
+      duration: 1.9,
+      ease: [0.4, 0, 0.6, 1],
+      onUpdate: (v) => {
+        setPct(Math.round(v));
+        setLines(Math.min(LINES.length, 1 + Math.floor((v / 100) * LINES.length)));
+      },
+      onComplete: () => {
+        timer = window.setTimeout(() => {
+          window.dispatchEvent(new Event("dive:arrive"));
+          unlock();
+          setShow(false);
+          try { sessionStorage.setItem("ri-boot", "1"); } catch {}
+        }, 250);
+      },
+    });
+    return () => { count.stop(); window.clearTimeout(timer); unlock(); };
   }, []);
 
   return (
@@ -52,13 +54,17 @@ export function Preloader() {
         <motion.div
           key="boot"
           className="fixed inset-0 z-[300] flex flex-col items-center justify-center bg-void"
-          exit={{ clipPath: "inset(0 0 100% 0)" }}
-          transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.9, ease: [0.4, 0, 0.2, 1] }}
         >
           <div className="bg-grid absolute inset-0 opacity-60" />
           <div className="absolute left-1/2 top-1/2 h-[46vw] w-[46vw] max-h-[560px] max-w-[560px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/20 blur-[120px]" />
 
-          <div className="relative flex flex-col items-center">
+          <motion.div
+            className="relative flex flex-col items-center"
+            exit={{ scale: 4.5, opacity: 0, filter: "blur(10px)" }}
+            transition={{ duration: 0.9, ease: [0.5, 0, 0.75, 0] }}
+          >
             <div className="relative mb-10 flex h-28 w-28 items-center justify-center">
               <svg className="absolute inset-0 animate-spin-slow" viewBox="0 0 100 100">
                 <circle cx="50" cy="50" r="46" fill="none" stroke="url(#g)" strokeWidth="1.5" strokeDasharray="6 10" />
@@ -100,7 +106,7 @@ export function Preloader() {
               </div>
               <span className="w-10 text-right font-mono text-xs tabular-nums text-white/70">{pct}%</span>
             </div>
-          </div>
+          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>
