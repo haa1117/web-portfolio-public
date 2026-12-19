@@ -46,11 +46,11 @@
     "demo": "https://fw-demo-2d-turbo-racing.vercel.app/race"
    },
    "media": {
-    "icon": "/projects/2d-turbo-racing/icon.webp",
+    "icon": "/projects/2d-turbo-racing/app-icon.webp",
     "hero": {
-     "src": "/projects/2d-turbo-racing/hero.webp",
-     "w": 1280,
-     "h": 626
+     "src": "/projects/2d-turbo-racing/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -108,11 +108,11 @@
     "demo": "https://fw-demo-animal-ringtones.vercel.app"
    },
    "media": {
-    "icon": "/projects/animal-ringtone/icon.webp",
+    "icon": "/projects/animal-ringtone/app-icon.webp",
     "hero": {
-     "src": "/projects/animal-ringtone/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/animal-ringtone/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -164,9 +164,9 @@
    "media": {
     "icon": "/projects/securelock/icon.webp",
     "hero": {
-     "src": "/projects/securelock/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/securelock/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -234,8 +234,12 @@
     "demo": "https://fw-demo-sleep-sounds.vercel.app"
    },
    "media": {
-    "icon": "/projects/sleep-sounds/icon.webp",
-    "hero": null,
+    "icon": "/projects/sleep-sounds/app-icon.webp",
+    "hero": {
+     "src": "/projects/sleep-sounds/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/sleep-sounds/p1.webp",
@@ -284,9 +288,9 @@
    "media": {
     "icon": "/projects/directions/icon.webp",
     "hero": {
-     "src": "/projects/directions/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/directions/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -356,8 +360,12 @@
     "demo": "https://fw-demo-docreader-pro.vercel.app"
    },
    "media": {
-    "icon": "/projects/doc-reader/icon.webp",
-    "hero": null,
+    "icon": "/projects/doc-reader/app-icon.webp",
+    "hero": {
+     "src": "/projects/doc-reader/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/doc-reader/p1.webp",
@@ -406,7 +414,11 @@
    },
    "media": {
     "icon": "/projects/draw-music/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/draw-music/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/draw-music/p1.webp",
@@ -473,8 +485,12 @@
     "demo": "https://fw-demo-fluentta-ai.vercel.app"
    },
    "media": {
-    "icon": "/projects/fluentta-ai/icon.webp",
-    "hero": null,
+    "icon": "/projects/fluentta-ai/app-icon.webp",
+    "hero": {
+     "src": "/projects/fluentta-ai/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/fluentta-ai/s1.webp",
@@ -524,9 +540,9 @@
    "media": {
     "icon": "/projects/footprint/icon.webp",
     "hero": {
-     "src": "/projects/footprint/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/footprint/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -594,11 +610,11 @@
     "demo": "https://fw-demo-smart-transfer.vercel.app"
    },
    "media": {
-    "icon": "/projects/smart-transfer/icon.webp",
+    "icon": "/projects/smart-transfer/app-icon.webp",
     "hero": {
-     "src": "/projects/smart-transfer/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/smart-transfer/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -656,11 +672,11 @@
     "demo": "https://fw-demo-hangman.vercel.app/tv"
    },
    "media": {
-    "icon": "/projects/hangman/icon.webp",
+    "icon": "/projects/hangman/app-icon.webp",
     "hero": {
-     "src": "/projects/hangman/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/hangman/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -672,6 +688,11 @@
       "src": "/projects/hangman/w2.webp",
       "w": 1100,
       "h": 619
+     },
+     {
+      "src": "/projects/hangman/s1.webp",
+      "w": 1600,
+      "h": 900
      }
     ]
    },
@@ -712,11 +733,11 @@
     "demo": "https://fw-demo-heads-up-to-go.vercel.app"
    },
    "media": {
-    "icon": "/projects/heads-up-to-go/icon.webp",
+    "icon": "/projects/heads-up-to-go/app-icon.webp",
     "hero": {
-     "src": "/projects/heads-up-to-go/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/heads-up-to-go/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -781,8 +802,12 @@
     "demo": "https://fw-demo-hearthboard.vercel.app/tv"
    },
    "media": {
-    "icon": "/projects/hearthboard/icon.webp",
-    "hero": null,
+    "icon": "/projects/hearthboard/app-icon.webp",
+    "hero": {
+     "src": "/projects/hearthboard/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/hearthboard/p1.webp",
@@ -859,11 +884,11 @@
     "demo": "https://fw-demo-kalendra-ai.vercel.app"
    },
    "media": {
-    "icon": "/projects/kalendra-ai/icon.webp",
+    "icon": "/projects/kalendra-ai/app-icon.webp",
     "hero": {
-     "src": "/projects/kalendra-ai/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/kalendra-ai/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -934,8 +959,12 @@
     "demo": "https://fw-demo-ledgerwise.vercel.app"
    },
    "media": {
-    "icon": "/projects/ledgerwise/icon.webp",
-    "hero": null,
+    "icon": "/projects/ledgerwise/app-icon.webp",
+    "hero": {
+     "src": "/projects/ledgerwise/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/ledgerwise/p1.webp",
@@ -992,11 +1021,11 @@
     "demo": "https://fw-demo-loan-emi.vercel.app"
    },
    "media": {
-    "icon": "/projects/loan-emi/icon.webp",
+    "icon": "/projects/loan-emi/app-icon.webp",
     "hero": {
-     "src": "/projects/loan-emi/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/loan-emi/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1055,17 +1084,27 @@
     "demo": "https://fw-demo-minesweeper.vercel.app/mobile"
    },
    "media": {
-    "icon": "/projects/minesweeper/icon.webp",
+    "icon": "/projects/minesweeper/app-icon.webp",
     "hero": {
-     "src": "/projects/minesweeper/hero.webp",
-     "w": 1280,
-     "h": 675
+     "src": "/projects/minesweeper/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
       "src": "/projects/minesweeper/w1.webp",
       "w": 1100,
       "h": 619
+     },
+     {
+      "src": "/projects/minesweeper/s1.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/minesweeper/s2.webp",
+      "w": 1600,
+      "h": 900
      }
     ]
    },
@@ -1103,7 +1142,11 @@
    },
    "media": {
     "icon": "/projects/mosquito-smash/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/mosquito-smash/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/mosquito-smash/s1.webp",
@@ -1166,8 +1209,12 @@
     "demo": "https://fw-demo-pulse.vercel.app"
    },
    "media": {
-    "icon": "/projects/pulse-burnout/icon.webp",
-    "hero": null,
+    "icon": "/projects/pulse-burnout/app-icon.webp",
+    "hero": {
+     "src": "/projects/pulse-burnout/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/pulse-burnout/p1.webp",
@@ -1224,11 +1271,11 @@
     "demo": "https://fw-demo-pulsebp.vercel.app"
    },
    "media": {
-    "icon": "/projects/pulsebp/icon.webp",
+    "icon": "/projects/pulsebp/app-icon.webp",
     "hero": {
-     "src": "/projects/pulsebp/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/pulsebp/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1286,11 +1333,11 @@
     "demo": "https://fw-demo-quietfan.vercel.app"
    },
    "media": {
-    "icon": "/projects/quietfan/icon.webp",
+    "icon": "/projects/quietfan/app-icon.webp",
     "hero": {
-     "src": "/projects/quietfan/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/quietfan/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1349,8 +1396,12 @@
     "demo": "https://fw-demo-resetta.vercel.app"
    },
    "media": {
-    "icon": "/projects/resetta/icon.webp",
-    "hero": null,
+    "icon": "/projects/resetta/app-icon.webp",
+    "hero": {
+     "src": "/projects/resetta/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/resetta/p1.webp",
@@ -1410,11 +1461,11 @@
     "demo": "https://fw-demo-slimtrack.vercel.app"
    },
    "media": {
-    "icon": "/projects/slim-track/icon.webp",
+    "icon": "/projects/slim-track/app-icon.webp",
     "hero": {
-     "src": "/projects/slim-track/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/slim-track/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1463,9 +1514,9 @@
    "media": {
     "icon": "/projects/smart-stud-finder-detector/icon.webp",
     "hero": {
-     "src": "/projects/smart-stud-finder-detector/s1.webp",
-     "w": 1080,
-     "h": 608
+     "src": "/projects/smart-stud-finder-detector/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1523,8 +1574,12 @@
     "demo": "https://fw-demo-speaker-cleaner.vercel.app"
    },
    "media": {
-    "icon": "/projects/speaker-cleaner/icon.webp",
-    "hero": null,
+    "icon": "/projects/speaker-cleaner/app-icon.webp",
+    "hero": {
+     "src": "/projects/speaker-cleaner/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/speaker-cleaner/p1.webp",
@@ -1585,13 +1640,29 @@
     "demo": "https://fw-demo-tranquil.vercel.app/tv"
    },
    "media": {
-    "icon": "/projects/tranquil/icon.webp",
+    "icon": "/projects/tranquil/app-icon.webp",
     "hero": {
-     "src": "/projects/tranquil/hero.webp",
-     "w": 1280,
-     "h": 720
+     "src": "/projects/tranquil/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/tranquil/s1.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/tranquil/s2.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/tranquil/s3.webp",
+      "w": 1170,
+      "h": 2532
+     }
+    ]
    },
    "downloads": "5K+",
    "kind": "product"
@@ -1634,11 +1705,11 @@
     "demo": "https://fw-demo-volume-booster.vercel.app"
    },
    "media": {
-    "icon": "/projects/volume-booster/icon.webp",
+    "icon": "/projects/volume-booster/app-icon.webp",
     "hero": {
-     "src": "/projects/volume-booster/hero.webp",
-     "w": 1280,
-     "h": 720
+     "src": "/projects/volume-booster/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1689,9 +1760,9 @@
    "media": {
     "icon": "/projects/world-of-words/icon.webp",
     "hero": {
-     "src": "/projects/world-of-words/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/world-of-words/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1759,17 +1830,27 @@
     "demo": "https://fw-demo-would-you-rather-tv.vercel.app"
    },
    "media": {
-    "icon": "/projects/would-you-rather/icon.webp",
+    "icon": "/projects/would-you-rather/app-icon.webp",
     "hero": {
-     "src": "/projects/would-you-rather/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/would-you-rather/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
       "src": "/projects/would-you-rather/w1.webp",
       "w": 1100,
       "h": 619
+     },
+     {
+      "src": "/projects/would-you-rather/s1.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/would-you-rather/s2.webp",
+      "w": 1600,
+      "h": 900
      }
     ]
    },
@@ -1804,9 +1885,9 @@
    "media": {
     "icon": "/projects/yogalates/icon.webp",
     "hero": {
-     "src": "/projects/yogalates/hero.webp",
-     "w": 1024,
-     "h": 500
+     "src": "/projects/yogalates/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -1865,7 +1946,11 @@
    },
    "media": {
     "icon": "/projects/bruh-box/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/bruh-box/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/bruh-box/p1.webp",
@@ -1927,7 +2012,11 @@
    },
    "media": {
     "icon": "/projects/photo-editor/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/photo-editor/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/photo-editor/s1.webp",
@@ -1984,7 +2073,11 @@
    },
    "media": {
     "icon": "/projects/whistle-panic/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/whistle-panic/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/whistle-panic/s1.webp",
@@ -2041,9 +2134,9 @@
    "media": {
     "icon": "/projects/ludo-pow/icon.webp",
     "hero": {
-     "src": "/projects/ludo-pow/s1.webp",
-     "w": 1400,
-     "h": 788
+     "src": "/projects/ludo-pow/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2095,7 +2188,11 @@
    },
    "media": {
     "icon": "/projects/ghost-detector/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/ghost-detector/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/ghost-detector/s1.webp",
@@ -2163,11 +2260,11 @@
     "live": "https://getkalendra.com/"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/kalendra-website/app-icon.webp",
     "hero": {
-     "src": "/projects/kalendra-website/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/kalendra-website/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2238,11 +2335,11 @@
     "liveLabel": "Open web app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/al-noor/app-icon.webp",
     "hero": {
-     "src": "/projects/al-noor/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/al-noor/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2303,11 +2400,11 @@
     "live": "https://hiktextiles.com"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/hik-textiles/app-icon.webp",
     "hero": {
-     "src": "/projects/hik-textiles/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/hik-textiles/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2359,11 +2456,11 @@
     "demo": "https://fw-demo-2d-mario.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/2d-mario/app-icon.webp",
     "hero": {
-     "src": "/projects/2d-mario/hero.webp",
-     "w": 1200,
-     "h": 704
+     "src": "/projects/2d-mario/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2419,11 +2516,11 @@
     "demo": "https://fw-demo-agro-scan.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/agro-scan/app-icon.webp",
     "hero": {
-     "src": "/projects/agro-scan/hero.webp",
-     "w": 1400,
-     "h": 962
+     "src": "/projects/agro-scan/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2479,11 +2576,11 @@
     "demo": "https://fw-demo-ai-lms.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/ai-lms/app-icon.webp",
     "hero": {
-     "src": "/projects/ai-lms/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/ai-lms/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2537,11 +2634,11 @@
     "demo": "https://fw-demo-ai-metrics-visualizer.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/ai-metrics-visualizer/app-icon.webp",
     "hero": {
-     "src": "/projects/ai-metrics-visualizer/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/ai-metrics-visualizer/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2597,11 +2694,11 @@
     "demo": "https://fw-demo-ai-voice-assistant.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/ai-voice-assistant/app-icon.webp",
     "hero": {
-     "src": "/projects/ai-voice-assistant/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/ai-voice-assistant/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2656,11 +2753,11 @@
     "demo": "https://fw-demo-chatbotx.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/chatbotx/app-icon.webp",
     "hero": {
-     "src": "/projects/chatbotx/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/chatbotx/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2716,11 +2813,11 @@
     "demo": "https://fw-demo-code-spark.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/code-spark/app-icon.webp",
     "hero": {
-     "src": "/projects/code-spark/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/code-spark/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2776,11 +2873,11 @@
     "demo": "https://fw-demo-docu-scan.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/docu-scan/app-icon.webp",
     "hero": {
-     "src": "/projects/docu-scan/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/docu-scan/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2835,11 +2932,11 @@
     "demo": "https://fw-demo-edul-insights.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/edul-insights/app-icon.webp",
     "hero": {
-     "src": "/projects/edul-insights/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/edul-insights/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2895,11 +2992,11 @@
     "demo": "https://fw-demo-event-nest.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/event-nest/app-icon.webp",
     "hero": {
-     "src": "/projects/event-nest/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/event-nest/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -2955,11 +3052,11 @@
     "demo": "https://fw-demo-fin-flow.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/fin-flow/app-icon.webp",
     "hero": {
-     "src": "/projects/fin-flow/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/fin-flow/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3015,11 +3112,11 @@
     "demo": "https://fw-demo-fleet-track.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/fleet-track/app-icon.webp",
     "hero": {
-     "src": "/projects/fleet-track/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/fleet-track/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3076,8 +3173,12 @@
     "demo": "https://fw-demo-price-matic.vercel.app"
    },
    "media": {
-    "icon": null,
-    "hero": null,
+    "icon": "/projects/price-matic/app-icon.webp",
+    "hero": {
+     "src": "/projects/price-matic/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/price-matic/s1.webp",
@@ -3133,11 +3234,11 @@
     "demo": "https://fw-demo-research-assistant-x.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/research-assistant-x/app-icon.webp",
     "hero": {
-     "src": "/projects/research-assistant-x/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/research-assistant-x/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3193,11 +3294,11 @@
     "demo": "https://fw-demo-vizboard.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/modern-dashboard/app-icon.webp",
     "hero": {
-     "src": "/projects/modern-dashboard/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/modern-dashboard/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3255,11 +3356,11 @@
     "demo": "https://fw-demo-mood-screen.vercel.app/tv"
    },
    "media": {
-    "icon": "/projects/mood-screen/icon.webp",
+    "icon": "/projects/mood-screen/app-icon.webp",
     "hero": {
-     "src": "/projects/mood-screen/hero.webp",
-     "w": 1400,
-     "h": 788
+     "src": "/projects/mood-screen/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3315,13 +3416,29 @@
     "demo": "https://fw-demo-truth-or-lie-tv.vercel.app"
    },
    "media": {
-    "icon": "/projects/truth-or-lie/icon.webp",
+    "icon": "/projects/truth-or-lie/app-icon.webp",
     "hero": {
-     "src": "/projects/truth-or-lie/hero.webp",
-     "w": 1280,
-     "h": 720
+     "src": "/projects/truth-or-lie/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/truth-or-lie/s1.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/truth-or-lie/s2.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/truth-or-lie/s3.webp",
+      "w": 1600,
+      "h": 900
+     }
+    ]
    },
    "kind": "service"
   },
@@ -3360,13 +3477,29 @@
     "demo": "https://fw-demo-world-clock-tv.vercel.app"
    },
    "media": {
-    "icon": "/projects/world-clock/icon.webp",
+    "icon": "/projects/world-clock/app-icon.webp",
     "hero": {
-     "src": "/projects/world-clock/hero.webp",
-     "w": 1280,
-     "h": 720
+     "src": "/projects/world-clock/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/world-clock/s1.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/world-clock/s2.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "src": "/projects/world-clock/s3.webp",
+      "w": 1600,
+      "h": 900
+     }
+    ]
    },
    "kind": "service"
   },
@@ -3405,11 +3538,11 @@
     "live": "https://futurewatch.co"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/future-watch/app-icon.webp",
     "hero": {
-     "src": "/projects/future-watch/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/future-watch/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3466,11 +3599,11 @@
     "live": "https://fwglobal.co"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/fw-global/app-icon.webp",
     "hero": {
-     "src": "/projects/fw-global/hero.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/fw-global/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3524,13 +3657,29 @@
     "demo": "https://fw-demo-inside-the-boathouse.vercel.app"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/inside-the-boathouse/app-icon.webp",
     "hero": {
-     "src": "/projects/inside-the-boathouse/s1.webp",
-     "w": 1348,
-     "h": 926
+     "src": "/projects/inside-the-boathouse/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/inside-the-boathouse/s2.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s3.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/inside-the-boathouse/s4.webp",
+      "w": 1600,
+      "h": 1000
+     }
+    ]
    },
    "kind": "service"
   },
@@ -3566,7 +3715,11 @@
    },
    "media": {
     "icon": "/projects/lumen-touch/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/lumen-touch/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/lumen-touch/s1.webp",
@@ -3622,11 +3775,11 @@
     "liveLabel": "Visit website"
    },
    "media": {
-    "icon": "/projects/lumen-touch-website/icon.webp",
+    "icon": "/projects/lumen-touch-website/app-icon.webp",
     "hero": {
-     "src": "/projects/lumen-touch-website/s1.webp",
-     "w": 1400,
-     "h": 875
+     "src": "/projects/lumen-touch-website/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
     "shots": [
      {
@@ -3638,6 +3791,11 @@
       "src": "/projects/lumen-touch-website/s3.webp",
       "w": 540,
       "h": 1169
+     },
+     {
+      "src": "/projects/lumen-touch-website/s4.webp",
+      "w": 1600,
+      "h": 1000
      }
     ]
    },
@@ -3676,7 +3834,11 @@
    },
    "media": {
     "icon": "/projects/vault/icon.webp",
-    "hero": null,
+    "hero": {
+     "src": "/projects/vault/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/vault/s1.webp",
@@ -3723,8 +3885,12 @@
     "liveLabel": "Visit the website"
    },
    "media": {
-    "icon": "/projects/vault-website/icon.webp",
-    "hero": null,
+    "icon": "/projects/vault-website/app-icon.webp",
+    "hero": {
+     "src": "/projects/vault-website/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/vault-website/s1.webp",
@@ -3777,8 +3943,12 @@
     "demo": "https://fw-demo-vango-app.vercel.app"
    },
    "media": {
-    "icon": null,
-    "hero": null,
+    "icon": "/projects/vango/app-icon.webp",
+    "hero": {
+     "src": "/projects/vango/cover.webp",
+     "w": 2400,
+     "h": 1500
+    },
     "shots": [
      {
       "src": "/projects/vango/s1.webp",
@@ -3833,13 +4003,29 @@
     "liveLabel": "Visit website"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/vango-website/app-icon.webp",
     "hero": {
-     "src": "/projects/vango-website/s1.webp",
-     "w": 1400,
-     "h": 771
+     "src": "/projects/vango-website/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/vango-website/s2.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/vango-website/s3.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/vango-website/s4.webp",
+      "w": 1600,
+      "h": 1000
+     }
+    ]
    },
    "kind": "service"
   },
@@ -3873,13 +4059,29 @@
     "demo": "https://fw-medireport.vercel.app"
    },
    "media": {
-    "icon": "/projects/medireport/icon.webp",
+    "icon": "/projects/medireport/app-icon.webp",
     "hero": {
-     "src": "/projects/medireport/s1.webp",
-     "w": 1400,
-     "h": 245
+     "src": "/projects/medireport/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/medireport/s2.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/medireport/s3.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/medireport/s4.webp",
+      "w": 1600,
+      "h": 1000
+     }
+    ]
    },
    "kind": "service"
   },
@@ -3918,13 +4120,29 @@
     "liveLabel": "Visit the site"
    },
    "media": {
-    "icon": null,
+    "icon": "/projects/acctvinza/app-icon.webp",
     "hero": {
-     "src": "/projects/acctvinza/s1.webp",
-     "w": 1400,
-     "h": 719
+     "src": "/projects/acctvinza/cover.webp",
+     "w": 2400,
+     "h": 1500
     },
-    "shots": []
+    "shots": [
+     {
+      "src": "/projects/acctvinza/s2.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/acctvinza/s3.webp",
+      "w": 1600,
+      "h": 1000
+     },
+     {
+      "src": "/projects/acctvinza/s4.webp",
+      "w": 1600,
+      "h": 1000
+     }
+    ]
    },
    "kind": "service"
   }
