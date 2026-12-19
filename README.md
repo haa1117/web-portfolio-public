@@ -17,11 +17,10 @@ npm run build && npm start
 | Name, role, bio, email, social links, CV path | `src/lib/site.ts` |
 | Work experience, education, academic projects, leadership (from the CV) | `src/data/cv.ts` |
 | Downloadable CV | `public/Hassan-Ali-Alvi-CV.pdf` |
-| 67 entries in two groups, 35 products and 32 services (5 featured): copy, links, status, downloads, for-sale flag | `src/data/projects.json` (types in `src/lib/data.ts`) |
+| 67 entries in two groups, 35 products and 32 services (5 featured): copy, links, status, downloads | `src/data/projects.json` (types in `src/lib/data.ts`) |
 | Project images (Play Store graphics, repo screenshots, optimised WebP) | `public/projects/<repo-slug>/` |
 | Website screenshots | `public/sites/` |
 | Capability areas (13, incl. ASO, localisation & campaigns; offers and which entries prove each) | `src/components/Services.tsx` |
-| Products for sale section | `src/components/ForSale.tsx` |
 | Skills groups | `src/components/Skills.tsx` |
 | Experience / Education sections | `src/components/Experience.tsx`, `Education.tsx` |
 
@@ -34,7 +33,7 @@ scroll progress bar · reduced-motion support.
 ## Updating projects
 
 - Add or edit an entry in `src/data/projects.json`: `group` is one of `apps | games | ai | biz | web`, `kind` is `product` (our own apps: `status` `store` or `soon`) or `service` (work for others: `status` `null`, never labelled), and `flagship: true` moves it to the Featured section.
-- `downloads` (e.g. `"10K+"`) is the Google Play count as the Future Watch website shows it, set only for apps with 5K+ downloads. `forSale: true` marks a Future Watch product that is available to buy or license (it appears in the *For sale* section, on its card and in its detail view).
+- `downloads` (e.g. `"10K+"`) is the Google Play count as the Future Watch website shows it, set only for apps with 5K+ downloads.
 - Product names, taglines and store links follow the store listings. Coming-soon products have no store or web links.
 - `links.demo` points to the hosted build served by the Future Watch website's build; its files are not copied into this repo. The current address is a preview deployment and needs updating when the website is deployed.
 - Every GitHub link points to `https://github.com/haa1117/<repo>-public`; create new showcase repos before deploying.
